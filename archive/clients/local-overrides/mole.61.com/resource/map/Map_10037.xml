@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Map>
 	<NpcList>
 	</NpcList>
@@ -8,6 +8,6 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10148" Face="正常" Msg="谢谢你，{$username}，又找到了一颗黑暗种子，送你一些礼物以表谢意！我们一定要阻止零的阴谋！" Option="Đúng vậy! Tuyệt đối không để hắn đạt được mục đích!" Cmd="act" Param="getItemOne" AddTaskOption="1" />
+		<Talk ID="1" NpcID="10148" Face="正常" Msg="Cảm ơn {$username}! Bạn lại tìm được một Hạt Giống Bóng Tối. Đây là chút quà cảm ơn; chúng ta nhất định phải ngăn âm mưu của Zero!" Option="Đúng vậy! Tuyệt đối không để hắn đạt được mục đích!" Cmd="act" Param="getItemOne" AddTaskOption="1" />
 	</Talks>
 </Map>

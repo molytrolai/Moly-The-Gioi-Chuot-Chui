@@ -33,13 +33,15 @@ class AccountSystemTest(unittest.TestCase):
     def test_admin_account_initialized(self) -> None:
         admin = self.mgr.get_account(DEFAULT_MOLY_ADMIN_ID)
         self.assertIsNotNone(admin)
-        self.assertEqual(admin["nickname"], "Moly Admin")
+        self.assertEqual(admin["nickname"], "Admin Tổng")
         self.assertIn(admin["vip_level"], [8, 19])
         self.assertTrue(admin["is_admin"])
-        # Check wildcard authentication
-        ok, profile = self.mgr.authenticate(DEFAULT_MOLY_ADMIN_ID, "any-password")
+        # Check admin authentication
+        ok, profile = self.mgr.authenticate(DEFAULT_MOLY_ADMIN_ID, "Molyvietnam@2026")
         self.assertTrue(ok)
         self.assertIsNotNone(profile)
+        fail_admin, _ = self.mgr.authenticate(DEFAULT_MOLY_ADMIN_ID, "wrong-admin-pwd")
+        self.assertFalse(fail_admin)
 
     def test_create_and_authenticate_player(self) -> None:
         new_acc = self.mgr.create_account(
@@ -120,7 +122,7 @@ class AccountSystemTest(unittest.TestCase):
         tasks = self.mgr.get_tasks(user_id)
         self.assertIn("1", tasks)
         lamu = self.mgr.get_lamu(user_id)
-        self.assertEqual(lamu["name"], "Bé LaMu")
+        self.assertEqual(lamu["name"], "Bé Đậu Đậu")
         self.assertEqual(lamu["level"], 1)
 
         # Update task state

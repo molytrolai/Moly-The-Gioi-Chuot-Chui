@@ -56,6 +56,16 @@ public class MainActivity extends Activity {
 
         webView.setWebViewClient(new WebViewClient() {
             @Override
+            public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
+                String url = request != null && request.getUrl() != null ? request.getUrl().toString() : "";
+                if (url.startsWith("https://molyvn.onrender.com") || url.startsWith("file:///android_asset/") || url.startsWith("https://accounts.google.com/")) {
+                    view.loadUrl(url);
+                    return true;
+                }
+                return false;
+            }
+
+            @Override
             public void onReceivedError(WebView view, int errorCode, String description, String failingUrl) {
                 if (failingUrl != null && (failingUrl.equals(ONLINE_URL) || failingUrl.startsWith("https://molyvn.onrender.com/play"))) {
                     view.loadUrl(OFFLINE_URL);

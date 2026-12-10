@@ -3463,6 +3463,17 @@
       forceScale: true,
       allowFullscreen: true,
       quality: "high",
+      fontSources: [
+        "/static/fonts/arial.ttf",
+        "/static/fonts/arialbd.ttf",
+        "/static/fonts/tahoma.ttf",
+        "/static/fonts/tahomabd.ttf"
+      ],
+      defaultFonts: {
+        sans: ["Arial", "Tahoma", "Noto Sans"],
+        serif: ["Arial", "Tahoma", "Noto Sans"],
+        typewriter: ["Arial", "Tahoma", "Noto Sans"]
+      },
       socketProxy: [
         { host: "127.0.0.1", port: 1863, proxyUrl: `${wsProto}//${wsHost}/ws/1863` },
         { host: "127.0.0.1", port: 3200, proxyUrl: `${wsProto}//${wsHost}/ws/3200` },
@@ -3611,6 +3622,15 @@
           openSmcModal();
         }
       }
+      window.molyOpenHash = function(hash) {
+        if (!hash) return false;
+        const normalized = String(hash).startsWith("#") ? String(hash) : ("#" + String(hash));
+        if (window.location.hash !== normalized) {
+          window.location.hash = normalized;
+        }
+        handlePlayHashRoute();
+        return true;
+      };
       window.addEventListener("hashchange", handlePlayHashRoute);
       setTimeout(handlePlayHashRoute, 400);
 

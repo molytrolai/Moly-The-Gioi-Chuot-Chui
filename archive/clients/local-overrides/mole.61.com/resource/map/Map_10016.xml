@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Map>
 	<NpcList>
 	 
@@ -32,8 +32,8 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="100" NpcID="10277" Face="正常" Msg="摩尔王国永远不会缺少真正的勇士，摩尔王国的精神永远不会消失！我说得对吗？" Option="嗯，我举双手赞成！" Cmd="s" Param="101" />
-		<Talk ID="101" NpcID="10277" Face="正常" Msg="哈哈，看来你也是一个勇士，勇士接受我的礼物吧！" Option="非常感谢！" Cmd="act" Param="WorshipNPC_over" />
+		<Talk ID="100" NpcID="10277" Face="正常" Msg="Vương quốc Moly sẽ luôn có những dũng sĩ chân chính. Tinh thần ấy sẽ không bao giờ mất đi! Bạn thấy đúng không?" Option="Đúng vậy, tôi hoàn toàn đồng ý!" Cmd="s" Param="101" />
+		<Talk ID="101" NpcID="10277" Face="正常" Msg="Ha ha, xem ra bạn cũng là một dũng sĩ. Hãy nhận món quà này nhé!" Option="Cảm ơn nhiều!" Cmd="act" Param="WorshipNPC_over" />
 		
 	</Talks>
 </Map>

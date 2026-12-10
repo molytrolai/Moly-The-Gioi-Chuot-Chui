@@ -69,6 +69,18 @@
       letterbox: "on",
       allowScriptAccess: true,
       scale: "showAll",
+      quality: "high",
+      fontSources: [
+        "./static/fonts/arial.ttf",
+        "./static/fonts/arialbd.ttf",
+        "./static/fonts/tahoma.ttf",
+        "./static/fonts/tahomabd.ttf"
+      ],
+      defaultFonts: {
+        sans: ["Arial", "Tahoma", "Noto Sans"],
+        serif: ["Arial", "Tahoma", "Noto Sans"],
+        typewriter: ["Arial", "Tahoma", "Noto Sans"]
+      },
       socketProxy: [
         { host: "127.0.0.1", port: 1863, proxyUrl: `wss://${SERVER_HOST}/ws/1863` },
         { host: "127.0.0.1", port: 3200, proxyUrl: `wss://${SERVER_HOST}/ws/3200` },

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Map>
 	<NpcList>
 		
@@ -17,6 +17,6 @@
 	
 	<Talks>
 		
-		<Talk ID="2" NpcID="10002" Face="正常" Msg="你好！" Option="Nhận đồng phục đội " Cmd="act" Param="startTask" AddTaskOption="1" />
+		<Talk ID="2" NpcID="10002" Face="正常" Msg="Xin chào!" Option="Nhận đồng phục đội " Cmd="act" Param="startTask" AddTaskOption="1" />
 	</Talks>
 </Map>

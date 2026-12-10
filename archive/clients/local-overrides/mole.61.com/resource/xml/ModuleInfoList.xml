@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModuleList>
+	<Module ID="10001" Name="Bí Ẩn Thành Phố Biển" ModuleName="Task460SeeCluePanel" ModuleType="p" />
+	<Module ID="10002" Name="Tiến Trình Khám Phá Vương Quốc Người Cá" ModuleName="MermaidCountrySchedulePanel" ModuleType="p" />
+	<Module ID="10003" Name="Manh Mối Về Hải Yêu" ModuleName="MermaidCountryCluePanel" ModuleType="p" />
+	<Module ID="10004" Name="Đổi Quà Khám Phá Vương Quốc Người Cá" ModuleName="MermaidCountrySwapPanel" ModuleType="p" />
+	<Module ID="10005" Name="Những Trò Chơi Chúng Ta Từng Chơi" ModuleName="BeforeGamePanel" ModuleType="p" />
+	<Module ID="10006" Name="Hồ Sơ Nhiệm Vụ" ModuleName="TaskFilesPanel" ModuleType="p" />
+	<Module ID="10007" Name="Biển Hy Vọng" ModuleName="Task489Panel" ModuleType="p" />
+	<Module ID="10008" Name="Tù Nhân Trong Thần Điện" ModuleName="Task399SpinPanel" ModuleType="p" />
+	<Module ID="10009" Name="Nỗi Lo Của Kula" ModuleName="TaskPackGame" ModuleType="g" />
+	<Module ID="10010" Name="Lời Hẹn Của Hoàng Tử" ModuleName="PrincerConventionUi" ModuleType="p" />
+	<Module ID="10011" Name="Cổng Không Thời Gian 2" ModuleName="TimeGateTwoUi" ModuleType="p" />
+	<Module ID="10012" Name="Khảo Sát Người Chơi Trở Lại" ModuleName="FlybackSurveyPanel" ModuleType="p" />
+	<Module ID="10013" Name="Trò Chơi Trái Tim Đại Dương" ModuleName="SeaHeartUi" ModuleType="p" />
+	<Module ID="10014" Name="Trò Chơi Tìm Vi Khuẩn" ModuleName="TidePanel" ModuleType="p" />
+	<Module ID="10015" Name="Huy Hiệu Cao Thủ Game" ModuleName="DaBadges" ModuleType="p" />
+	<Module ID="10016" Name="Vòng Vây Hải Yêu 1" ModuleName="SpinLobsterUi" ModuleType="p" />
+	<Module ID="10017" Name="Vòng Vây Hải Yêu 2" ModuleName="RunAwayUi" ModuleType="p" />
+	<Module ID="10018" Name="Vòng Vây Hải Yêu 3" ModuleName="OctopusEatUi" ModuleType="p" />
+	<Module ID="10019" Name="Trận Bảo Vệ Diệt Khuẩn Đầu Tiên" ModuleName="TaiziGame" ModuleType="p" />
+	<Module ID="10020" Name="Kho Báu 1" ModuleName="GoldMapUi" ModuleType="p" />
+	<Module ID="10021" Name="Kho Báu 2" ModuleName="SpinGemUi" ModuleType="p" />
+	<Module ID="10022" Name="Khảo Sát Sức Khỏe" ModuleName="TaiZiSearchUi" ModuleType="p" />
+	<Module ID="10023" Name="Tìm Đồ Trong Nhà Hàng KFC" ModuleName="KFCSearchUi" ModuleType="p" />
+	<Module ID="10024" Name="Phong Cách Nhà Rực Rỡ" ModuleName="ShinePresentPanel" ModuleType="p" />
+	<Module ID="10025" Name="Thú Nhỏ Nhổ Gai" ModuleName="AnimalThornsPullPanel" ModuleType="p" />
+	<Module ID="10026" Name="Đuổi Theo Mây" ModuleName="AvoidCloudPanel" ModuleType="p" />
+	<Module ID="10027" Name="Đuổi Theo Mây Trong Nhiệm Vụ" ModuleName="TaskAvoidCloudPanel2" ModuleType="p" />
+	<Module ID="10028" Name="Chui Qua Hốc Cây Trong Nhiệm Vụ 515" ModuleName="CrossHole" ModuleType="p" />
+	<Module ID="10029" Name="Rừng Đen: Tìm Điểm Khác Trong Trận Rồng Đen" ModuleName="MoleSearch" ModuleType="p" />
+	<Module ID="10030" Name="Gửi Thiệp Mời Cho Cư Dân Trong Nhiệm Vụ 517" ModuleName="Task517InvitationPanel" ModuleType="p" />
+	<Module ID="10031" Name="Ghé Tiệm Áo Cưới" ModuleName="VisitWeddingShop" ModuleType="p" />
+	<Module ID="10032" Name="Đại Bàng Bắt Gà Con Trong Nhiệm Vụ 518" ModuleName="EagleGrabbedGame" ModuleType="p" />
+	<Module ID="10033" Name="Task519" ModuleName="VisitWeddingShop" ModuleType="p" />
+	<Module ID="10034" Name="Phiếu Khảo Sát KFC" ModuleName="KFCSurvey" ModuleType="p" />
+	<Module ID="10035" Name="Rút Thăm May Mắn" ModuleName="ChouJiang" ModuleType="p" />
+	<Module ID="10036" Name="Nhận Trang Phục Trong Nhiệm Vụ 521" ModuleName="Task521Get" ModuleType="p" />
+	<Module ID="10037" Name="Làm Thiệp Trong Nhiệm Vụ 525" ModuleName="MakeCardUi" ModuleType="p" />
+	<Module ID="10038" Name="Ưu Đãi Trang Phục 12 Cung Hoàng Đạo" ModuleName="StarSalePanel" ModuleType="p" />
+	<Module ID="10039" Name="Ảo Thuật Gia Venice" ModuleName="VeniceMaginner" ModuleType="p" />
+	<Module ID="10040" Name="Taxi Đường Thủy" ModuleName="WaterTaxiGame" ModuleType="p" />
+	<Module ID="10041" Name="Bảo Vệ Cổng Dịch Chuyển" ModuleName="GuardianPortalGame" ModuleType="p" />
+	<Module ID="10042" Name="Ném Phi Tiêu Trung Thu" ModuleName="ShurikenGameTwo" ModuleType="p" />
+	<Module ID="10043" Name="Bảng SMC" ModuleName="SMCPanel" ModuleType="p" />
+	<Module ID="10044" Name="Làm Bánh Trung Thu" ModuleName="MakeMoonCakePanel" ModuleType="p" />
+	<Module ID="10045" Name="Trò Chơi Thoát Hiểm Trong Nhiệm Vụ 534" ModuleName="EscapeGame" ModuleType="p" />
+	<Module ID="10046" Name="Năng Lượng Cây Trời" ModuleName="AngelTreePanel" ModuleType="p" />
+	<Module ID="10047" Name="Trò Chơi Nối Hình" ModuleName="BallGame" ModuleType="p" />
+	<Module ID="10048" Name="Đoán Đáp Án Trước" ModuleName="GuessAnswerPanel" ModuleType="p" />
+	<Module ID="10049" Name="Tương Tác Đảo Ác Quỷ" ModuleName="SpainGhostPanel" ModuleType="p" />
+	<Module ID="10050" Name="Thám Tử Nhí Tìm Điểm Khác" ModuleName="SmallSpyPanel" ModuleType="p" />
+	<Module ID="10051" Name="Vẽ Trang Phục Cho Bu Duoduo" ModuleName="MolePainter3" ModuleType="p" />
+	<Module ID="10052" Name="Xoay Bóng" ModuleName="LuRotateBalls" ModuleType="p" />
+	<Module ID="10053" Name="Bảng Giải Thích" ModuleName="LuExplainIngPanel" ModuleType="p" />
+	<Module ID="10054" Name="Thắp Sáng Gấu Nhỏ" ModuleName="LightBearpanel" ModuleType="p" />
+	<Module ID="10055" Name="Tìm Hạt Giống Bóng Tối" ModuleName="BlackSeedSearch" ModuleType="p" />
+	<Module ID="10056" Name="Trò Chơi Nguyên Tử: Màn 2" ModuleName="BallGame2" ModuleType="p" />
+	<Module ID="10057" Name="Trò Chơi Nguyên Tử: Màn 3" ModuleName="BallGame3" ModuleType="p" />
+	<Module ID="10058" Name="Trò Chơi Nguyên Tử: Màn 4" ModuleName="BallGame4" ModuleType="p" />
+	<Module ID="10059" Name="Trò Chơi Nguyên Tử: Màn 17" ModuleName="BallGame17" ModuleType="p" />
+	<Module ID="10060" Name="Trò Chơi Nguyên Tử: Màn 22" ModuleName="BallGame22" ModuleType="p" />
+	<Module ID="10061" Name="Trò Chơi Nguyên Tử: Màn 24" ModuleName="BallGame24" ModuleType="p" />
+	<Module ID="10062" Name="Trò Chơi Nguyên Tử: Màn 27" ModuleName="BallGame27" ModuleType="p" />
+	<Module ID="10063" Name="Trò Chơi Nguyên Tử: Màn 29" ModuleName="BallGame29" ModuleType="p" />
+	<Module ID="10064" Name="Trò Chơi Nguyên Tử: Màn 32" ModuleName="BallGame32" ModuleType="p" />
+	<Module ID="10065" Name="Đăng Nhập Hằng Ngày" ModuleName="DailyRollPanel" ModuleType="p" />
+	<Module ID="10066" Name="Đập Trứng Giáng Sinh" ModuleName="LuckyEgg" ModuleType="p" />
+	<Module ID="10067" Name="Áo Mới Cho Người Tuyết" ModuleName="SmallSnowClothPanel" ModuleType="p" />
+	<Module ID="10068" Name="Tôi Muốn Đập Trứng" ModuleName="SmashEggPanel" ModuleType="p" />
+	<Module ID="10069" Name="Đăng Nhập Tết Nhận Quà" ModuleName="NewYearLoginPanel" ModuleType="p" />
+	<Module ID="10070" Name="Cuộc Thi Thiên Thần Săn Kho Báu" ModuleName="AngelTreasureCompetitionPanel" ModuleType="p" />
+	<Module ID="10071" Name="Bắt Tiểu Quỷ" ModuleName="CatchSmallGhostPanel" ModuleType="p" />
+	<Module ID="10072" Name="Trang Phục Giá Một Đậu Moly" ModuleName="KillClothesPanel" ModuleType="p" />
+	<Module ID="10073" Name="Mèo Từ Vũ Trụ" ModuleName="TaskCatAlienGame" ModuleType="p" />
+	<Module ID="10074" Name="Gửi Bài Dự Thi Thời Trang" ModuleName="BangerBabyPanel" ModuleType="p" />
+	<Module ID="10075" Name="Thoát Khỏi Hầm Ngục" ModuleName="MinesGamePanel" ModuleType="p" />
+	<Module ID="10076" Name="Nhà Thiết Kế Nhí" ModuleName="DressGamePanel" ModuleType="p" />
+	<Module ID="10077" Name="Tiệm Lý Đỉnh Ký" ModuleName="TomatoSauceMakePanel" ModuleType="p" />
+	<Module ID="10078" Name="Chrysler" ModuleName="KeLaiSiLePanel" ModuleType="p" />
+	<Module ID="10079" Name="Vẽ Vòng Tròn Cùng Dettol" ModuleName="DiLuCirclePicPanel" ModuleType="p" />
+	<Module ID="10080" Name="Vẽ Vòng Tròn Cùng Dettol" ModuleName="DiluTurnPanel" ModuleType="p" />
+	<Module ID="10081" Name="Thổi Nến" ModuleName="KFCBlowCandlesGame" ModuleType="p" />
+	<Module ID="10082" Name="Đản Đản Trượt Băng" ModuleName="DanDanSkipGame" ModuleType="p" />
+	<Module ID="10083" Name="Đoán Chữ Trong Nhiệm Vụ Chính" ModuleName="TaskGuessWordPanel" ModuleType="p" />
+	<Module ID="10084" Name="Trò Chơi Kinder" ModuleName="KinderMakeEggPanel" ModuleType="p" />
+	<Module ID="10085" Name="Hành Lang Kỷ Niệm" ModuleName="ReviewGalleryPanel" ModuleType="p" />
+	<Module ID="10086" Name="Làm Hoa Giấy Cùng Kinder" ModuleName="KindaNewyearPartyPanel" ModuleType="p" />
+</ModuleList>

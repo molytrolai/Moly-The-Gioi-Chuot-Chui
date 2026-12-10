@@ -39,9 +39,11 @@ except ImportError:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     from account_system import accounts, DEFAULT_MOLY_ADMIN_ID, SUPER_LAMU_SPECIES
 
+DEFAULT_MOLE_RGB_COLOR = 0xEB634E  # Classic Mole's World coral-red fur
+
 DEFAULT_ACCOUNT = {
     "nickname": "Moly Viet",
-    "color": 1,
+    "color": DEFAULT_MOLE_RGB_COLOR,
     "vip_flags": 0,
     "vip_level": 0,
     "vip_month": 0,
@@ -57,6 +59,17 @@ def fixed_text(value: object, size: int) -> bytes:
     return str(value).encode("utf-8")[:size].ljust(size, b"\0")
 
 
+def player_rgb_color(profile: dict[str, object]) -> int:
+    """Return 24-bit RGB mole fur color; upgrade legacy small indices (<=15) to coral-red."""
+    try:
+        raw = int(profile.get("color", DEFAULT_MOLE_RGB_COLOR))
+    except (TypeError, ValueError):
+        return DEFAULT_MOLE_RGB_COLOR
+    if raw <= 15:
+        return DEFAULT_MOLE_RGB_COLOR
+    return raw & 0xFFFFFF
+
+
 def account_profile(user_id: int) -> dict[str, object]:
     acc = accounts.get_account(user_id)
     if acc:
@@ -64,6 +77,22 @@ def account_profile(user_id: int) -> dict[str, object]:
         return accounts.get_account(user_id) or acc
     profile = dict(DEFAULT_ACCOUNT)
     return profile
+
+
+def saved_location(profile: dict[str, object]) -> tuple[int, int, int, int]:
+    """Load the last scene, falling back to the starter castle for old accounts."""
+    defaults = (1, 0, 480, 280)
+    names = ("last_map_id", "last_map_type", "last_xpos", "last_ypos")
+    values = []
+    for name, default in zip(names, defaults):
+        try:
+            value = int(profile.get(name, default))
+        except (TypeError, ValueError):
+            value = default
+        values.append(value if 0 <= value <= 65535 else default)
+    if values[0] == 0:
+        values[0] = 1
+    return tuple(values)
 
 
 def packet(
@@ -164,6 +193,56 @@ def server_info() -> bytes:
     return struct.pack(">II16sHI", 1, 1, ip, 3200, 0)
 
 
+_JD_GOODS_CACHE: Optional[dict[int, tuple[list[int], int]]] = None
+
+
+def load_jd_goods() -> dict[int, tuple[list[int], int]]:
+    """Map MoleShop commodityID -> ([item_ids...], gold_bean_price) from JDGoodsXmlData.xml."""
+    global _JD_GOODS_CACHE
+    if _JD_GOODS_CACHE is not None:
+        return _JD_GOODS_CACHE
+    catalog: dict[int, tuple[list[int], int]] = {}
+    import xml.etree.ElementTree as ET
+    candidates = [
+        Path(__file__).resolve().parents[1] / "archive/clients/local-overrides/mole.61.com/resource/xml/JDGoodsXmlData.xml",
+        Path(__file__).resolve().parents[1] / "archive/clients/offline-mirror/mole.61.com/resource/xml/JDGoodsXmlData.xml",
+        Path(__file__).resolve().parents[3] / "archive/clients/local-overrides/mole.61.com/resource/xml/JDGoodsXmlData.xml",
+        Path(__file__).resolve().parents[3] / "archive/clients/offline-mirror/mole.61.com/resource/xml/JDGoodsXmlData.xml",
+    ]
+    for path in candidates:
+        if path.exists():
+            try:
+                root = ET.parse(path).getroot()
+                for el in root.iter("Item"):
+                    try:
+                        cid = int(el.attrib.get("commodityID", "0") or 0)
+                        raw_id = str(el.attrib.get("ID", "0") or "0")
+                        iids = [int(part) for part in raw_id.split("|") if part.strip().isdigit()]
+                        price = max(1, int(round(float(el.attrib.get("Price", "1") or 1))))
+                        if cid > 0 and iids:
+                            catalog[cid] = (iids, price)
+                    except Exception:
+                        continue
+                if catalog:
+                    break
+            except Exception:
+                pass
+    _JD_GOODS_CACHE = catalog
+    return catalog
+
+
+def encode_task_state_list(tasks: dict[str, Any]) -> bytes:
+    """Encode account task status map into count + state bitmap for cmd 216/217."""
+    max_tid = max(max((int(k) for k in tasks.keys() if k.isdigit()), default=0) + 1, 672)
+    task_bytes = bytearray(max_tid)
+    for tid_str, tdata in tasks.items():
+        if tid_str.isdigit():
+            tid = int(tid_str)
+            if tid < max_tid:
+                task_bytes[tid] = int(tdata.get("status", 1))
+    return struct.pack(">I", max_tid) + bytes(task_bytes)
+
+
 def recommended_servers_response(user_id: int) -> bytes:
     effective_uid = user_id if user_id > 0 else 10000001
     body = struct.pack(">I", 1) + server_info()
@@ -180,14 +259,15 @@ def online_login_response(user_id: int, version: int) -> bytes:
     """Minimal command-201 profile accepted by LoginOnlineSreRes."""
     effective_uid = user_id if user_id > 0 else 10000001
     profile = account_profile(effective_uid)
+    map_id, map_type, xpos, ypos = saved_location(profile)
     nickname = fixed_text(profile["nickname"], 16)
     body = bytearray()
     body += struct.pack(">I16s", effective_uid, nickname)
     body += struct.pack(">III", 0, 0, 0)  # parent and invite counts
-    body += struct.pack(">III", int(profile["color"]), int(profile["vip_flags"]), 0)
+    body += struct.pack(">III", player_rgb_color(profile), int(profile["vip_flags"]), 0)
     body += struct.pack(">IIIIIIIIIIII", 0, 25_000_000, 9999, 9999, 9999, 9999, 99_999_999, 9999, 9999, 9999, 9999, 0)
-    body += struct.pack(">III", 0, 1, 0)  # dining level, map id, map type
-    body += struct.pack(">BIBII", 0, 0, 0, 480, 280)
+    body += struct.pack(">III", 0, map_id, map_type)  # dining level, map id, map type
+    body += struct.pack(">BIBII", 0, 0, 0, xpos, ypos)
     body += struct.pack(">IIIIIIIII", 1, 0, 0, 0, int(profile["vip_level"]), int(profile["vip_month"]), int(profile["vip_value"]), int(profile["vip_end"]), 0)
     body += struct.pack(">I16sI", 0, b"".ljust(16, b"\0"), 0)
     body += struct.pack(">I", 7200)
@@ -233,7 +313,7 @@ def scene_user_record(
         can_fly = 0
 
     record = bytearray(struct.pack(">I16s", user_id, nickname))
-    record += struct.pack(">IIIIIII", 0, 0, 0, int(profile["color"]), int(profile["vip_flags"]), map_id, map_type)
+    record += struct.pack(">IIIIIII", 0, 0, 0, player_rgb_color(profile), int(profile["vip_flags"]), map_id, map_type)
     record += struct.pack(">BIBI", 0, 0, 0, 1)
     record += struct.pack(">IIIII", xpos, ypos, 0, 0, pet_id)
     record += struct.pack(">16sIB", pet_nick, pet_color, pet_level)
@@ -257,7 +337,7 @@ def user_detail_record(target_uid: int) -> bytes:
     prof = account_profile(target_uid)
     nickname = fixed_text(prof.get("nickname", "Moly"), 16)
     clothes = accounts.get_clothes(target_uid)
-    color = int(prof.get("color", 1))
+    color = player_rgb_color(prof)
     vip_flags = int(prof.get("vip_flags", 0))
     vip_level = int(prof.get("vip_level", 0))
     vip_month = int(prof.get("vip_month", 0))
@@ -428,13 +508,13 @@ def world_response(
             else 0
         )
         body = struct.pack(">II", 0, query_type)
-    elif cmd == 8755:  # legacy activity status
+    elif cmd == 8755:  # legacy activity status (pad trailing zeros so chained listeners without position=0 don't EOF)
         activity = (
             struct.unpack(">I", request_body[:4])[0]
             if len(request_body) >= 4
             else 0
         )
-        body = struct.pack(">III", activity, 0, 0)
+        body = struct.pack(">9I", activity, 0, 0, 0, 0, 0, 0, 0, 0)
     elif cmd == 8974:  # no elemental-knight profession
         body = struct.pack(">I", int(account_profile(user_id)["element_knight_type"]))
     elif cmd == 8975:  # the admin profile already owns an element-knight class
@@ -515,9 +595,24 @@ def world_response(
             target_uid = user_id
         prof = account_profile(target_uid)
         nick = fixed_text(prof.get("nickname", "Moly"), 16)
-        color = int(prof.get("color", 1))
+        color = player_rgb_color(prof)
         vip = int(prof.get("vip_flags", 0))
         body = struct.pack(">I16sIIIIIIBI", target_uid, nick, color, 0, 0, vip, 1, 0, 0, 0)
+    elif cmd == 209:  # PROTO_COLOR_MODIFY (item_id, new_color)
+        item_id, new_color = (
+            struct.unpack(">II", request_body[:8])
+            if len(request_body) >= 8
+            else (0, DEFAULT_MOLE_RGB_COLOR)
+        )
+        new_color = new_color & 0xFFFFFF
+        if new_color <= 15:
+            new_color = DEFAULT_MOLE_RGB_COLOR
+        accounts.update_account(user_id, {"color": new_color})
+        prof = account_profile(user_id)
+        nick = fixed_text(prof.get("nickname", "Moly"), 16)
+        vip = int(prof.get("vip_flags", 0))
+        map_id, map_type, _, _ = saved_location(prof)
+        body = struct.pack(">I16sIIIIBI", user_id, nick, new_color, vip, map_id, map_type, 0, 0)
     elif cmd == 606:  # Friend list (count: 0)
         body = struct.pack(">I", 0)
     elif cmd == 610:  # Friends online query (serverCount: 0)
@@ -537,19 +632,34 @@ def world_response(
         body = bytes(body)
     elif cmd == 216:  # task-state list from account storage
         tasks = accounts.get_tasks(user_id)
-        if tasks:
-            max_tid = max(max(int(k) for k in tasks.keys()) + 1, 672)
-            task_bytes = bytearray(max_tid)
-            for tid_str, tdata in tasks.items():
-                try:
-                    tid = int(tid_str)
-                    if tid < max_tid:
-                        task_bytes[tid] = int(tdata.get("status", 1))
-                except ValueError:
-                    pass
-            body = struct.pack(">I", max_tid) + bytes(task_bytes)
+        body = encode_task_state_list(tasks) if tasks else struct.pack(">I", 0)
+    elif cmd == 217:  # CHANGLIST_ITEM: update a single task state and broadcast bitmap
+        if len(request_body) >= 5:
+            tid, new_state = struct.unpack(">IB", request_body[:5])
         else:
-            body = struct.pack(">I", 0)
+            tid, new_state = (0, 0)
+        if tid > 0:
+            accounts.set_task_state(user_id, tid, new_state)
+        tasks = accounts.get_tasks(user_id)
+        body = struct.pack(">I", tid) + encode_task_state_list(tasks)
+    elif cmd == 244:  # LOOP_SMCJOB_GET: return 54-byte TaskBufferInfo so TaskManager finishes init
+        tid = struct.unpack(">I", request_body[:4])[0] if len(request_body) >= 4 else 0
+        body = struct.pack(">I", tid) + (b"\0" * 50)
+    elif cmd == 245:  # LOOP_SMCJOB_SET: persist step acknowledgement (54 bytes)
+        tid = struct.unpack(">I", request_body[:4])[0] if len(request_body) >= 4 else 0
+        if tid > 0:
+            cur_status = int(accounts.get_tasks(user_id).get(str(tid), {}).get("status", 1))
+            accounts.set_task_state(user_id, tid, cur_status, step=1)
+        body = (request_body[:54] if len(request_body) >= 4 else struct.pack(">I", tid)).ljust(54, b"\0")
+    elif cmd == 246:  # LOOP_SMCJOB_REMOVE
+        tid = struct.unpack(">I", request_body[:4])[0] if len(request_body) >= 4 else 0
+        if tid > 0:
+            accounts.set_task_state(user_id, tid, 0)
+        body = struct.pack(">I", tid)
+    elif cmd == 8302:  # GET_AVATAR_LIST: empty saved suit list
+        body = struct.pack(">I", 0)
+    elif cmd == 9279:  # LAND_ONLINE_DATA_PLANT: client environment telemetry ack
+        body = b""
     elif cmd == 228:  # pet learning record: no pet/classes
         body = struct.pack(">II", 0, 0)
     elif cmd == 232:  # Super Lamu pet active flag
@@ -601,9 +711,23 @@ def world_response(
             body = struct.pack(">I", 1) + pet_entry
         else:
             body = struct.pack(">I", 0)
-    elif cmd == 2031:  # test purchases are accepted without consuming beans
-        balance = min(int(account_profile(user_id)["gold_beans"]), 42_949_672)
-        body = struct.pack(">II", 0, balance * 100)
+    elif cmd == 2031:  # MoleShop buyCommodity: deduct gold beans and add item(s) to inventory
+        if len(request_body) >= 10:
+            _, commodity_id, count = struct.unpack(">IIH", request_body[:10])
+        else:
+            commodity_id, count = (0, 1)
+        count = max(1, min(int(count), 99))
+        item_ids, unit_price = load_jd_goods().get(commodity_id, ([commodity_id], 10))
+        cost = unit_price * count
+        ok, balance = accounts.deduct_gold_beans(user_id, cost)
+        if ok:
+            for item_id in item_ids:
+                if item_id > 0:
+                    accounts.add_item(user_id, item_id, count)
+            paid = cost
+        else:
+            paid = 0
+        body = struct.pack(">II", min(paid, 42_949_672) * 100, min(int(balance), 42_949_672) * 100)
     elif cmd == 2032:  # premium balance, encoded as hundredths
         balance = min(int(account_profile(user_id)["gold_beans"]), 42_949_672)
         body = struct.pack(">I", balance * 100)
@@ -615,8 +739,15 @@ def world_response(
         body = struct.pack(">IIIIII", 0, 0, 0, 0, 0, 0)
     elif cmd == 1496:  # pet class list: empty
         body = struct.pack(">I", 0)
-    elif cmd == 1915:  # arbitrary inventory-item counts: none owned yet
-        body = struct.pack(">I", 0)
+    elif cmd == 1915:  # query counts for an explicit list of item IDs
+        count = struct.unpack(">I", request_body[:4])[0] if len(request_body) >= 4 else 0
+        count = min(count, max(0, (len(request_body) - 4) // 4))
+        inv = accounts.get_inventory(user_id)
+        entries = []
+        for idx in range(count):
+            itm = struct.unpack(">I", request_body[4 + idx * 4 : 8 + idx * 4])[0]
+            entries.append(struct.pack(">II", itm, int(inv.get(itm, 0))))
+        body = struct.pack(">I", count) + b"".join(entries)
     elif cmd == 8853:  # jeweler profession experience and level-step list
         body = struct.pack(">II", 0, 0)
     elif cmd == 511:  # inventory range query
@@ -722,14 +853,19 @@ def world_response(
         body = struct.pack(">II", user_id, len(clothes)) + b"".join(
             struct.pack(">IB", item_id, 1) for item_id in clothes
         )
-    elif cmd == 507:  # item bag list query
-        inv = accounts.get_inventory(user_id)
-        clothes = accounts.get_clothes(user_id)
-        all_items = list(set(list(inv.keys()) + clothes))
-        count = min(len(all_items), 255)
-        items_payload = b"".join(struct.pack(">I", itm) for itm in all_items[:count])
-        body = struct.pack(">IB", user_id, count) + items_payload
-    elif cmd == 409:  # Home info: style, cleanliness, level, decorations
+    elif cmd == 507:  # LookBagReq -> LookBagRes: target_uid(4) + count(4) + N*(item_id(4), count(4))
+        target_uid = struct.unpack(">I", request_body[:4])[0] if len(request_body) >= 4 else user_id
+        if target_uid == 0:
+            target_uid = user_id
+        inv = accounts.get_inventory(target_uid)
+        clothes = accounts.get_clothes(target_uid)
+        bag_entries: dict[int, int] = {int(k): int(v) for k, v in inv.items()}
+        for cid in clothes:
+            bag_entries.setdefault(int(cid), 1)
+        items_list = sorted(bag_entries.items())[:255]
+        items_payload = b"".join(struct.pack(">II", itm, cnt) for itm, cnt in items_list)
+        body = struct.pack(">II", target_uid, len(items_list)) + items_payload
+    elif cmd == 409:  # House info: style (Layer=6 background!), decorations
         target_uid = struct.unpack(">I", request_body[:4])[0] if len(request_body) >= 4 else user_id
         if target_uid == 0:
             target_uid = user_id
@@ -737,33 +873,52 @@ def world_response(
         home_data = accounts.get_home(target_uid)
         nick_bytes = str(prof.get("nickname", "Moly")).encode("gbk", errors="replace")[:16].ljust(16, b"\0")
         is_online = 1 if world_hub.is_online(target_uid) else 0
-        style_itm = int(home_data.get("style_item", 160001))
-        cleanliness = int(home_data.get("cleanliness", 100))
-        level = int(home_data.get("level", 1))
+        style_itm = int(home_data.get("style_item", 160030) or 160030)
         decorations = home_data.get("decorations", [])
-        body = struct.pack(">I16sIIHH8sI", target_uid, nick_bytes, is_online, style_itm, cleanliness, level, b"\0" * 8, len(decorations))
+        # GetRoomInfoRes: UserID, Name(16s), Online(I), houseBGObj(ID, PosX, PosY, Direction, Visible, Layer=6, Type, Rotation, Reserved(3s)), ItemCount(I)
+        body = (
+            struct.pack(">I16sI", target_uid, nick_bytes, is_online)
+            + struct.pack(">IhhBBBBB3s", style_itm, 0, 0, 1, 1, 6, 0, 0, b"\0\0\0")
+            + struct.pack(">I", len(decorations))
+        )
         for item in decorations:
             itm_id = item.get("item_id", 0) if isinstance(item, dict) else int(item)
-            x = item.get("x", 100) if isinstance(item, dict) else 100
-            y = item.get("y", 100) if isinstance(item, dict) else 100
-            body += struct.pack(">IHH8s", itm_id, x, y, b"\0" * 8)
+            x = int(item.get("x", 100)) if isinstance(item, dict) else 100
+            y = int(item.get("y", 100)) if isinstance(item, dict) else 100
+            direction = int(item.get("direction", 1)) if isinstance(item, dict) else 1
+            visible = int(item.get("visible", 1)) if isinstance(item, dict) else 1
+            layer = int(item.get("layer", 2)) if isinstance(item, dict) else 2
+            body += struct.pack(">IhhBBBBB3s", itm_id, x, y, direction, visible, layer, 0, 0, b"\0\0\0")
     elif cmd == 1301:  # Homeland farm info: background, decorations, and crops
         target_uid = struct.unpack(">I", request_body[:4])[0] if len(request_body) >= 4 else user_id
         if target_uid == 0:
             target_uid = user_id
         prof = account_profile(target_uid)
         home_data = accounts.get_home(target_uid)
-        nick_bytes = str(prof.get("nickname", "Moly")).encode("gbk", errors="replace")[:16].ljust(16, b"\0")
+        nick_bytes = fixed_text(prof.get("nickname", "Moly"), 16)
         is_online = 1 if world_hub.is_online(target_uid) else 0
-        home_bg_itm = int(home_data.get("homeland_bg", 1230001))
-        farm_decorations = home_data.get("homeland_decorations", [])
+        raw_house_bg = int(home_data.get("style_item", 160030))
+        house_bg_itm = 160030 if raw_house_bg in (0, 160001, 1230001) else raw_house_bg
+        raw_terrain = int(home_data.get("homeland_bg", 1220001))
+        terrain_itm = 1220001 if raw_terrain in (0, 1230001, 160001) else raw_terrain
+        farm_decorations = list(home_data.get("homeland_decorations", []))
+        if not farm_decorations:
+            farm_decorations = [{"item_id": terrain_itm, "x": 450, "y": 200, "dir": 1, "vis": 1, "layer": 0, "type": 0}]
         farm_crops = home_data.get("farm_crops", [])
-        body = struct.pack(">I16sIIII", target_uid, nick_bytes, is_online, home_bg_itm, len(farm_decorations), len(farm_crops))
+        body = struct.pack(">I16sIIII", target_uid, nick_bytes, is_online, house_bg_itm, len(farm_decorations), len(farm_crops))
         for item in farm_decorations:
-            itm_id = item.get("item_id", 0) if isinstance(item, dict) else int(item)
-            x = item.get("x", 100) if isinstance(item, dict) else 100
-            y = item.get("y", 100) if isinstance(item, dict) else 100
-            body += struct.pack(">IHH8s", itm_id, x, y, b"\0" * 8)
+            if isinstance(item, dict):
+                itm_id = int(item.get("item_id", terrain_itm))
+                x = int(item.get("x", 450))
+                y = int(item.get("y", 200))
+                d = int(item.get("dir", 1))
+                v = int(item.get("vis", 1))
+                layer = int(item.get("layer", 0))
+                itype = int(item.get("type", 0))
+                other = int(item.get("other", 0))
+            else:
+                itm_id, x, y, d, v, layer, itype, other = (int(item), 450, 200, 1, 1, 0, 0, 0)
+            body += struct.pack(">IhhBBBBI", itm_id, x, y, d, v, layer, itype, other)
         now_ts = int(time.time())
         for idx, crop in enumerate(farm_crops, start=1):
             c_num = crop.get("number", idx)
@@ -780,7 +935,25 @@ def world_response(
             c_earth = crop.get("earth", 100)
             c_pollinate = crop.get("pollinate_num", 0)
             c_thief = 0
-            body += struct.pack(">IIHHIIIIIIIIII", c_num, c_itemid, c_x, c_y, c_val, c_sick, c_fruit_num, c_status, c_mature, diff_mature, c_rate, c_earth, c_pollinate, c_thief)
+            body += struct.pack(">IIhhIIIIIIIIII", c_num, c_itemid, c_x, c_y, c_val, c_sick, c_fruit_num, c_status, c_mature, diff_mature, c_rate, c_earth, c_pollinate, c_thief)
+    elif cmd == 408:  # MAPHOT: player population per map
+        body = struct.pack(">III", 1, 1, max(1, world_hub.get_online_count()))
+    elif cmd == 901:  # FLOWERS_NUM: map popularity, flowers, mud
+        target_uid = struct.unpack(">I", request_body[:4])[0] if len(request_body) >= 4 else user_id
+        body = struct.pack(">IIII", target_uid, 10, 0, 0)
+    elif cmd == 1305:  # DELETE_SEED: acknowledge deleted plot
+        plant_id = struct.unpack(">I", request_body[:4])[0] if len(request_body) >= 4 else 0
+        if plant_id > 0:
+            accounts.harvest_crop(user_id, plant_id)
+        body = struct.pack(">II", plant_id, 0)
+    elif cmd == 1991:  # defendSocket: homeland garden defense counters
+        body = struct.pack(">IIIIII", user_id, 0, 0, 0, 0, 0)
+    elif cmd == 8938:  # GET_LOVE_STAR: already collected status so no popup spam
+        body = struct.pack(">II", 1, 0)
+    elif cmd in (8772, 8773, 8774, 11118):  # AccountSecurityPanel bind/reward flags
+        body = struct.pack(">I", 0)
+    elif cmd == 11084:  # cli_proto_get_activity_friend: empty activity friend list
+        body = struct.pack(">I", 0)
     elif cmd == 1304:  # Plant seed in Homeland
         bg_id, seed_id, px, py = struct.unpack(">IIII", request_body[:16]) if len(request_body) >= 16 else (1230001, 1230001, 200, 200)
         crop = accounts.plant_crop(user_id, seed_id, px, py)
@@ -927,6 +1100,16 @@ def world_response(
         pet_id = struct.unpack(">I", request_body[:4])[0] if len(request_body) >= 4 else 1
         accounts.feed_or_play_lamu(user_id)
         body = struct.pack(">IBB", pet_id, 100, 100)
+    elif cmd == 5011:  # class_getBadgeID
+        body = struct.pack(">I", 0)
+    elif cmd == 916:  # SPECIAL_GOODS list for house interior
+        body = struct.pack(">I", 0)
+    elif cmd == 306:  # THROW_ITEM: ItemID, EndX, EndY -> UserID, ItemID, EndX, EndY
+        if len(request_body) >= 12:
+            itm_id, end_x, end_y = struct.unpack(">III", request_body[:12])
+        else:
+            itm_id, end_x, end_y = 150001, 500, 380
+        body = struct.pack(">IIII", user_id, itm_id, end_x, end_y)
     else:
         return None
     return packet(cmd, user_id, moly_encrypt(body), version=version)
@@ -1084,8 +1267,9 @@ class Handler(socketserver.BaseRequestHandler):
                         response = create_mole_response(user_id, frame[header_length:])
                     elif cmd == 201:
                         self.user_id = user_id
-                        self.map_id = 0
+                        saved_map_id, saved_map_type, self.xpos, self.ypos = saved_location(account_profile(user_id))
                         world_hub.set_user(self, user_id)
+                        world_hub.enter_map(self, saved_map_id, saved_map_type)
                         response = online_login_response(user_id, version)
                     elif cmd == 401 and clear_body is not None:
                         map_id, map_type = (
@@ -1097,7 +1281,7 @@ class Handler(socketserver.BaseRequestHandler):
                             leave_old = packet(
                                 402,
                                 user_id,
-                                moly_encrypt(struct.pack(">II", self.map_id, user_id)),
+                                moly_encrypt(struct.pack(">II", 1, user_id)),
                                 version=version,
                             )
                             world_hub.broadcast_to_map(self.map_id, leave_old, exclude_handler=self)
@@ -1111,7 +1295,8 @@ class Handler(socketserver.BaseRequestHandler):
                         # Broadcast player appearance to all other players in this scene
                         world_hub.broadcast_to_map(map_id, response, exclude_handler=self)
                     elif cmd == 402:
-                        response = packet(402, user_id, moly_encrypt(struct.pack(">II", self.map_id, user_id)), version=version)
+                        # LeaveMapRes reads a count followed by that many UIDs.
+                        response = packet(402, user_id, moly_encrypt(struct.pack(">II", 1, user_id)), version=version)
                         world_hub.broadcast_to_map(self.map_id, response, exclude_handler=self)
                     elif cmd == 405 and clear_body is not None:
                         map_id, map_type = (
@@ -1198,7 +1383,14 @@ class Handler(socketserver.BaseRequestHandler):
         finally:
             self.is_alive = False
             if port == 3200 and self.user_id is not None and self.user_id >= 0:
-                leave_pkt = packet(402, self.user_id, moly_encrypt(struct.pack(">II", self.map_id, self.user_id)))
+                if self.map_id > 0 and hasattr(accounts, "update_account"):
+                    accounts.update_account(self.user_id, {
+                        "last_map_id": self.map_id,
+                        "last_map_type": self.map_type,
+                        "last_xpos": self.xpos,
+                        "last_ypos": self.ypos,
+                    })
+                leave_pkt = packet(402, self.user_id, moly_encrypt(struct.pack(">II", 1, self.user_id)))
                 world_hub.broadcast_to_map(self.map_id, leave_pkt, exclude_handler=self)
                 world_hub.unregister(self)
             server.recorder.write(

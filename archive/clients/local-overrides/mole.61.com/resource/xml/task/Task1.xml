@@ -1,0 +1,31 @@
+<Tasks ID="482" Name="Hướng dẫn tân thủ" >
+	<Step ID="1" >
+		<NPC ID="10037" Option="Tôi muốn trở thành Siêu Hướng Dẫn Viên Nấm" >
+			<Action Cmd="SAY" >
+				<Talk NpcID="10037" Face="正常" Msg="Trách nhiệm của Siêu Hướng Dẫn Viên Nấm là tuần tra tận tâm trong trang viên, báo cáo những Chuột Chũi thiếu văn minh để Sở Quản Lý Công Dân xử lý kịp thời. Bạn có thể hoàn thành nhiệm vụ quan trọng này không?" Option="Mình chắc chắn làm được!" />
+				<Talk NpcID="10037" Face="正常" Option="Mình đã sẵn sàng!" Msg="Không biết Chuột Chũi nhỏ có thể vượt qua kỳ thi bổ nhiệm Siêu Hướng Dẫn Viên Nấm không nhỉ? Thử thách của chúng ta bắt đầu ngay bây giờ nhé!"/>
+			</Action>
+			
+			<Action Cmd="ACT_EVENT" Param="openMoleGridePanel" /><!-- 抛事件 -->
+		</NPC>
+	</Step>
+	
+	<Step ID="2" >
+		<NPC ID="10037" Option="Tôi muốn trở thành Siêu Hướng Dẫn Viên Nấm" >
+			<Action Cmd="SAY" >
+				<Talk NpcID="10037" Face="正常" Msg="Chúc mừng bạn đã trả lời đúng tất cả câu hỏi và đủ điều kiện trở thành Siêu Hướng Dẫn Viên Nấm! Tuy nhiên, để làm tốt vai trò này cần tinh thần trách nhiệm cao. Bạn có làm được không?" Option="Mình làm được, nhất định làm được!" />
+				<Talk NpcID="10037" Face="正常" Option="Ừ! Mình sẽ kiên định đến cùng!" Msg="Vậy chúng ta cùng làm lễ tuyên thệ, chính thức chào đón bạn gia nhập. Mong rằng sự góp mặt của bạn sẽ giúp trang viên ngày càng văn minh và lành mạnh hơn."/>
+			</Action>
+				
+			<Action Cmd="PLAY_MOVIE" Param="1" Name="movie_1" IsBg="1" IsFullScreen="1" />
+			<Action Cmd="DELETE_MOVIE" Param="movie_1" />
+			
+			<Action Cmd="SAY" >
+				<Talk NpcID="10037" Face="正常" Msg="Chúc mừng bạn đã trở thành Siêu Hướng Dẫn Viên Nấm xuất sắc! Đây là trang phục Siêu Hướng Dẫn Viên Nấm dành tặng bạn. Hãy bấm vào mục 'Hành động hướng dẫn' trên thanh menu để đi tuần tra nhé!" Option="Mục 'Hành động hướng dẫn' trên thanh menu, mình đã rõ!" />
+			</Action>
+			
+			<Action Cmd="ACT_EVENT" Param="openTopicMC" /><!-- 抛事件 -->
+		</NPC>
+	</Step>
+					
+</Tasks>

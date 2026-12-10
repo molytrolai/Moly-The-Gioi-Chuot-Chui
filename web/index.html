@@ -3879,6 +3879,15 @@
         openFaqModal();
       }
     }
+    window.molyOpenHash = function(hash) {
+      if (!hash) return false;
+      const normalized = String(hash).startsWith("#") ? String(hash) : ("#" + String(hash));
+      if (window.location.hash !== normalized) {
+        window.location.hash = normalized;
+      }
+      handleHashRoute();
+      return true;
+    };
     window.addEventListener("hashchange", handleHashRoute);
     window.addEventListener("DOMContentLoaded", handleHashRoute);
     setTimeout(handleHashRoute, 300);

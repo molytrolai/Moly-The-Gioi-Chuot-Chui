@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Map>
 	<NpcList>
 
@@ -14,11 +14,11 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10308" Face="正常" Msg="你发现喵了(┬＿┬)" Option="Vì chúng mình tâm đầu ý hợp mà (*^__^*)" Cmd="act" Param="overGame" />
+		<Talk ID="1" NpcID="10308" Face="正常" Msg="Bạn tìm thấy Mèo rồi! (┬＿┬)" Option="Vì chúng mình tâm đầu ý hợp mà (*^__^*)" Cmd="act" Param="overGame" />
 		
-		<Talk ID="99" NpcID="10148" Face="正常" Msg="谢谢你，{$username}，又找到了一颗黑暗种子，送你一些礼物以表谢意！我们一定要阻止零的阴谋！" Option="Đúng vậy! Tuyệt đối không để hắn đạt được mục đích!" Cmd="act" Param="getItemFive" AddTaskOption="1" />
+		<Talk ID="99" NpcID="10148" Face="正常" Msg="Cảm ơn {$username}! Bạn lại tìm được một Hạt Giống Bóng Tối. Đây là chút quà cảm ơn; chúng ta nhất định phải ngăn âm mưu của Zero!" Option="Đúng vậy! Tuyệt đối không để hắn đạt được mục đích!" Cmd="act" Param="getItemFive" AddTaskOption="1" />
 		
-		<Talk ID="422" NpcID="10249" Face="开心" Msg="这~可不是我干的哦~~~~" Option="Ừm, tôi tin bạn rồi!" Cmd="act" Param="dandanAct" AddTaskOption="1" />
-		<Talk ID="423" NpcID="10249" Face="开心" Msg="这~可不是我干的哦~~~~" Option="Giả vờ dễ thương cũng vô ích thôi! Lần này bị bắt quả tang rồi nhé!" Cmd="act" Param="dandanAct" AddTaskOption="1" />
+		<Talk ID="422" NpcID="10249" Face="开心" Msg="Chuyện này đâu phải do tôi làm đâu!" Option="Ừm, tôi tin bạn rồi!" Cmd="act" Param="dandanAct" AddTaskOption="1" />
+		<Talk ID="423" NpcID="10249" Face="开心" Msg="Chuyện này đâu phải do tôi làm đâu!" Option="Giả vờ dễ thương cũng vô ích thôi! Lần này bị bắt quả tang rồi nhé!" Cmd="act" Param="dandanAct" AddTaskOption="1" />
 	</Talks>
 </Map>

@@ -175,6 +175,16 @@ public class MainActivity extends Activity {
 
         webView.setWebViewClient(new WebViewClient() {
             @Override
+            public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
+                String url = request != null && request.getUrl() != null ? request.getUrl().toString() : "";
+                if (url.startsWith("https://molyvn.onrender.com") || url.startsWith("file:///android_asset/") || url.startsWith("https://accounts.google.com/")) {
+                    view.loadUrl(url);
+                    return true;
+                }
+                return false;
+            }
+
+            @Override
             public void onReceivedError(WebView view, int errorCode, String description, String failingUrl) {
                 if (failingUrl != null && (failingUrl.equals(ONLINE_URL) || failingUrl.startsWith("https://molyvn.onrender.com/play"))) {
                     view.loadUrl(OFFLINE_URL);
@@ -244,6 +254,14 @@ def setup_mobile_assets() -> None:
     if ruffle_dst.exists():
         shutil.rmtree(ruffle_dst)
     shutil.copytree(ruffle_src, ruffle_dst)
+
+    # Copy Vietnamese fonts for mobile fallback Ruffle
+    fonts_src = PROJECT_ROOT / "web" / "static" / "fonts"
+    fonts_dst = assets_dir / "static" / "fonts"
+    if fonts_src.exists():
+        if fonts_dst.exists():
+            shutil.rmtree(fonts_dst)
+        shutil.copytree(fonts_src, fonts_dst)
 
     # Copy assets (logos)
     logo_dst = assets_dir / "assets"
@@ -451,6 +469,18 @@ def setup_mobile_assets() -> None:
       letterbox: "on",
       allowScriptAccess: true,
       scale: "showAll",
+      quality: "high",
+      fontSources: [
+        "./static/fonts/arial.ttf",
+        "./static/fonts/arialbd.ttf",
+        "./static/fonts/tahoma.ttf",
+        "./static/fonts/tahomabd.ttf"
+      ],
+      defaultFonts: {
+        sans: ["Arial", "Tahoma", "Noto Sans"],
+        serif: ["Arial", "Tahoma", "Noto Sans"],
+        typewriter: ["Arial", "Tahoma", "Noto Sans"]
+      },
       socketProxy: [
         { host: "127.0.0.1", port: 1863, proxyUrl: `wss://${SERVER_HOST}/ws/1863` },
         { host: "127.0.0.1", port: 3200, proxyUrl: `wss://${SERVER_HOST}/ws/3200` },

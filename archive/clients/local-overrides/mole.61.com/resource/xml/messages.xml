@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<messages>
+  <item Send="" Next="Chào hỏi,Trả lời,Tuyệt quá,Tạm biệt,Chơi trò chơi,Kết bạn,Thăm nhà,Câu thần chú,Bạn có biết" />
+
+  <next0 arr="Xin chào!/Chào mọi người!/Ai giúp mình với?/Bạn có Đậu Đậu không?/Chúc mừng sinh nhật!/Lễ hội nhộn nhịp quá!" />
+  <next1 arr="Xin chào/Được thôi/Mình giúp được/Mình có/Xin lỗi, không được" />
+  <next2 arr="Oa, tuyệt quá!/Đẹp thật đấy!/Ngầu quá!/Cố lên!/Bạn giỏi quá!" />
+  <next3 arr="Tạm biệt/Hẹn gặp ngày mai/Mình quay lại ngay!/Mình đi làm bài tập đây" />
+  <next4 arr="Chơi cùng nhau nhé/Mau đến đây/Mình đang đợi bạn/Chơi thêm ván nữa" />
+  <next5 arr="Kết bạn với mình nhé/Đi theo mình/Hôm nay là sinh nhật mình/Ai chơi cùng mình nào?" />
+  <next6 arr="Đến xem nhà mình nhé/Rất vui được đón bạn/Nhà đẹp quá!/Nhà mình còn đẹp hơn" />
+  <next7 arr="Ngôi sao phép thuật/Quả cầu tiên tri/bibobibo, biến hình nào/Một tay che trời/Xin chào/Biến hóa tùy ý/Sao trời bảo hộ/Cảm ứng thời không" />
+  <next8 arr="Khám phá Moly/Người nổi tiếng Moly/Chuyện về Đậu Đậu/Bí mật vương quốc" />
+
+  <txt0 txts="Xin chào!/Chào mọi người!/Ai giúp mình với?/Bạn có Đậu Đậu không?/Chúc mừng sinh nhật!/Lễ hội nhộn nhịp quá!" />
+  <txt1 txts="Xin chào/Được thôi/Mình giúp được/Mình có/Xin lỗi, không được" />
+  <txt2 txts="Oa, tuyệt quá!/Đẹp thật đấy!/Ngầu quá!/Cố lên!/Bạn giỏi quá!" />
+  <txt3 txts="Tạm biệt/Hẹn gặp ngày mai/Mình quay lại ngay!/Mình đi làm bài tập đây" />
+  <txt4 txts="Chơi cùng nhau nhé/Mau đến đây/Mình đang đợi bạn/Chơi thêm ván nữa" />
+  <txt5 txts="Kết bạn với mình nhé/Đi theo mình/Hôm nay là sinh nhật mình/Ai chơi cùng mình nào?" />
+  <txt6 txts="Đến xem nhà mình nhé/Rất vui được đón bạn/Nhà đẹp quá!/Nhà mình còn đẹp hơn" />
+  <txt7 txts="Ngôi sao phép thuật/Quả cầu tiên tri/bibobibo, biến hình nào/Một tay che trời/Xin chào/Biến hóa tùy ý/Sao trời bảo hộ/Cảm ứng thời không" />
+  <txt8 txts="Đậu Đậu đã đi học có thể nói chuyện.;Đậu Đậu Siêu Cấp là người bạn đồng hành tuyệt vời của Moly!;Đậu Đậu Siêu Cấp có thể tìm thấy đạo cụ thần kỳ trong vương quốc./Công chúa Meme luôn quan tâm đến các Moly nhỏ tuổi.;Quan hành chính Locke phụ trách quản lý cư dân.;Chị Elaine hướng dẫn mọi người quản lý tiền tiêu vặt.;Mục sư Clau có thể giúp bạn tìm hiểu về Đậu Đậu Siêu Cấp./Đậu Đậu là sinh vật như cây, lớn lên từ chậu nuôi.;Đậu Đậu vượt qua bài kiểm tra bay có thể đưa Moly đến Bến tàu Hiện Đại.;Đậu Đậu vượt qua bài kiểm tra lặn có thể đưa Moly đến biển Molodi.;Hãy chăm sóc Đậu Đậu thật tốt, vì đó là người bạn thân thiết của bạn.;Nếu có nhiều Đậu Đậu, hãy chọn một bạn đồng hành khi ra ngoài./Hãy chờ ngày giảm nửa giá để mua quần áo và đồ nội thất tiết kiệm hơn!;Tổ chức hoạt động tại nhà hoặc khu vườn để gắn kết bạn bè.;Đọc báo thường xuyên để biết tin mới nhất!;Hãy tìm nơi đội trưởng Tommy đang làm việc: ở đó có công trình mới và việc làm nhận Đậu Moly!" />
+</messages>

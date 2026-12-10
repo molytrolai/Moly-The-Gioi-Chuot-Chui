@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Map>
 	<NpcList>
 		<Npc ID="10034" Layer="controlLevel" Name="Hán Thanh" Ex="542" Ey="208" Cmd="s" Param="1" />
@@ -9,6 +9,6 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10034" Face="正常" Msg="Cư dân Moly新年好！赶快去阿福号里参加新年盛宴获得福字贴来【阿福店】兑换礼物吧！" Option="兑换【阿福店】礼物$Không có việc gì đâu" Cmd="act$none" Param="aFuDian$4" AddTaskOption="1" />
+		<Talk ID="1" NpcID="10034" Face="正常" Msg="Chúc mừng năm mới, cư dân Moly! Hãy đến tàu A Phúc dự tiệc, nhận nhãn chữ Phúc rồi đổi quà tại Tiệm A Phúc nhé!" Option="Đổi quà ở Tiệm A Phúc$Không có việc gì đâu" Cmd="act$none" Param="aFuDian$4" AddTaskOption="1" />
 	</Talks>
 </Map>

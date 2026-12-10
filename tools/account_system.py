@@ -12,6 +12,7 @@ This system provides:
 from __future__ import annotations
 
 import base64
+import copy
 import hashlib
 import json
 import os
@@ -33,8 +34,8 @@ except ImportError:
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DATA_DIR = PROJECT_ROOT / "data" / "server"
-ACCOUNTS_PATH = DATA_DIR / "accounts.json"
+DATA_DIR = Path(os.environ.get("MOLY_DATA_DIR")) if os.environ.get("MOLY_DATA_DIR") else (PROJECT_ROOT / "data" / "server")
+ACCOUNTS_PATH = Path(os.environ.get("MOLY_ACCOUNTS_PATH")) if os.environ.get("MOLY_ACCOUNTS_PATH") else (DATA_DIR / "accounts.json")
 OAUTH_CONFIG_PATH = DATA_DIR / "oauth_config.json"
 RECOVERY_REQUESTS_PATH = DATA_DIR / "recovery_requests.json"
 
@@ -197,9 +198,9 @@ DEFAULT_PLAYER_TEMPLATE: dict[str, Any] = {
     "home": {
         "level": 1,
         "cleanliness": 100,
-        "style_item": 160001,
+        "style_item": 160030,
         "decorations": [],
-        "homeland_bg": 1230001,
+        "homeland_bg": 1220001,
         "homeland_decorations": [],
         "farm_crops": [
             {
@@ -238,73 +239,169 @@ def hash_moly_password(password: str) -> str:
 
 
 SUPER_LAMU_SPECIES: dict[str, dict[str, Any]] = {
-    "classic": {
-        "id": "classic",
-        "name": "Đậu Đậu Siêu Cấp Hoàng Kim",
-        "title": "Chong Chóng Vàng Cổ Điển",
-        "color": 1,
-        "cloth_id": 0,
-        "cloth_name": "Chong Chóng Hoàng Kim (Gốc)",
-        "description": "Lá 3 cánh vàng kim phát sáng, chong chóng thần kỳ đưa chủ nhân bay lượn.",
-        "fly_skill": True,
-        "min_vip": 1,
-    },
     "dark": {
         "id": "dark",
+        "alias": "demon",
+        "linkage_prefix": "sl_dark",
         "name": "Đậu Đậu Siêu Cấp Hắc Ám",
-        "title": "Bóng Tối Rừng Đen",
+        "title": "Abyssal Shadow Lamu",
+        "home_map": "Rừng Đen Huyền Bí (Black Forest)",
+        "elements": "Dark & Ancient Abyssal Arcane",
         "color": 5,
         "cloth_id": 1200030,
-        "cloth_name": "Tiểu Ác Quỷ Đậu Đậu",
-        "description": "Hấp thụ năng lượng ma pháp Rừng Đen, có cánh dơi tím và sừng ma thuật huyền bí.",
+        "cloth_name": "Ác Ma Thể (Sinh học)",
+        "description": "Thân thạch tím ma mị, sừng độc giác ma thuật, cánh dơi bóng tối và hào quang vực sâu huyền bí.",
+        "skills": {
+            "passive": "Hắc Ám Hộ Thể (Dark Protection)",
+            "active": "Vực Sâu Hủy Diệt (Abyssal Blast)",
+            "team": "Tăng ST Phép cho toàn đội (Magic Boost)",
+        },
+        "growth_stages": {
+            "stage_1": {"name": "Mầm Tiên (Sprout)", "min_exp": 1, "max_exp": 100},
+            "stage_2": {"name": "Ấu Thơ (Baby)", "min_exp": 101, "max_exp": 500},
+            "stage_3": {"name": "Thiếu Niên (Juvenile)", "min_exp": 501, "max_exp": 1500},
+            "stage_4": {"name": "Trưởng Thành (Ultimate)", "min_exp": 1501, "max_exp": 3000},
+        },
         "fly_skill": True,
         "min_vip": 1,
     },
     "cosmic": {
         "id": "cosmic",
+        "alias": "astral",
+        "linkage_prefix": "sl_star",
         "name": "Đậu Đậu Siêu Cấp Vũ Trụ",
-        "title": "Tinh Cầu Tinh Vân",
+        "title": "Cosmic Starlight Lamu",
+        "home_map": "Tháp Thiên Văn Mặt Trời (Astrology Tower)",
+        "elements": "Celestial Stardust & Galaxies",
         "color": 6,
         "cloth_id": 1200062,
-        "cloth_name": "Ngôi Sao Tinh Tú Đậu Đậu",
-        "description": "Mang năng lượng các vì sao và thiên hà, bụi sao băng lấp lánh bao quanh cơ thể.",
+        "cloth_name": "Thiên Hà Thể (Sinh học)",
+        "description": "Thân thạch chứa dải ngân hà lấp lánh, vành đai quỹ đạo hành tinh xoay quanh thân bồng bềnh.",
+        "skills": {
+            "passive": "Sao May Mắn (Stardust Blessing)",
+            "active": "Vòng Xoáy Ngân Hà (Galaxy Spiral)",
+            "team": "Tăng EXP & Vàng (EXP & Gold Boost)",
+        },
+        "growth_stages": {
+            "stage_1": {"name": "Mầm Tiên (Sprout)", "min_exp": 1, "max_exp": 100},
+            "stage_2": {"name": "Ấu Thơ (Baby)", "min_exp": 101, "max_exp": 500},
+            "stage_3": {"name": "Thiếu Niên (Juvenile)", "min_exp": 501, "max_exp": 1500},
+            "stage_4": {"name": "Trưởng Thành (Ultimate)", "min_exp": 1501, "max_exp": 3000},
+        },
         "fly_skill": True,
         "min_vip": 1,
     },
     "mythic": {
         "id": "mythic",
+        "alias": "radiant",
+        "linkage_prefix": "sl_light",
         "name": "Đậu Đậu Siêu Cấp Thần Thoại",
-        "title": "Hào Quang Thần Thánh",
+        "title": "Mythic Radiant Lamu",
+        "home_map": "Vườn Hoa Lâu Đài Moly (Mole Castle Garden)",
+        "elements": "Holy Light & Royal Fairy",
         "color": 7,
         "cloth_id": 1200035,
-        "cloth_name": "Chiến Bào Đậu Đậu Siêu Cấp",
-        "description": "Chủng loài tối thượng tỏa ánh hào quang bảy sắc, bảo hộ chủ nhân toàn cõi Moly.",
+        "cloth_name": "Thánh Quang Thể (Sinh học)",
+        "description": "Thân phát sáng thần thánh, đôi cánh thiên thần bồng bềnh, vương miện ngọc hoàng gia và quyền trượng sao.",
+        "skills": {
+            "passive": "Thánh Quang Hộ Mệnh (Holy Guard)",
+            "active": "Cầu Vồng Phúc Lành (Rainbow Blessing)",
+            "team": "Hồi HP & Tăng Công (Heal & ATK Boost)",
+        },
+        "growth_stages": {
+            "stage_1": {"name": "Mầm Tiên (Sprout)", "min_exp": 1, "max_exp": 100},
+            "stage_2": {"name": "Ấu Thơ (Baby)", "min_exp": 101, "max_exp": 500},
+            "stage_3": {"name": "Thiếu Niên (Juvenile)", "min_exp": 501, "max_exp": 1500},
+            "stage_4": {"name": "Trưởng Thành (Ultimate)", "min_exp": 1501, "max_exp": 3000},
+        },
         "fly_skill": True,
         "min_vip": 1,
     },
-    "ice": {
-        "id": "ice",
-        "name": "Đậu Đậu Siêu Cấp Băng Tuyết",
-        "title": "Băng Tinh Lạc Lối",
+    "frostfire": {
+        "id": "frostfire",
+        "alias": "ice",
+        "linkage_prefix": "sl_fire",
+        "name": "Đậu Đậu Siêu Cấp Nguyên Tố Băng Hỏa",
+        "title": "Frostfire Elemental Lamu",
+        "home_map": "Đỉnh Núi Băng & Lõi Nham Thạch (Snow Mountain & Volcanic Core)",
+        "elements": "Dual Frost Ice & Blazing Flame",
         "color": 3,
         "cloth_id": 1200075,
-        "cloth_name": "Hoa Tuyết Mùa Đông Đậu Đậu",
-        "description": "Cơ thể kết tinh từ bông tuyết đỉnh núi tuyết Moly, tỏa khí băng thanh khiết mát lành.",
+        "cloth_name": "Băng Hỏa Thể (Sinh học)",
+        "description": "Thân lưỡng cực nửa băng tuyết lam ngọc nửa ngọn lửa bập bùng, đôi mắt dị sắc quyền năng.",
+        "skills": {
+            "passive": "Băng Hỏa Cân Bằng (Ice-Fire Balance)",
+            "active": "Bão Tuyết Lửa (Frostfire Storm)",
+            "team": "Tăng ST & Kháng (Damage & Resist Boost)",
+        },
+        "growth_stages": {
+            "stage_1": {"name": "Mầm Tiên (Sprout)", "min_exp": 1, "max_exp": 100},
+            "stage_2": {"name": "Ấu Thơ (Baby)", "min_exp": 101, "max_exp": 500},
+            "stage_3": {"name": "Thiếu Niên (Juvenile)", "min_exp": 501, "max_exp": 1500},
+            "stage_4": {"name": "Trưởng Thành (Ultimate)", "min_exp": 1501, "max_exp": 3000},
+        },
         "fly_skill": True,
         "min_vip": 1,
     },
-    "flame": {
-        "id": "flame",
-        "name": "Đậu Đậu Siêu Cấp Lửa Thiêng",
-        "title": "Ngọn Lửa Bất Diệt",
+    "mecha": {
+        "id": "mecha",
+        "alias": "chrono",
+        "linkage_prefix": "sl_mecha",
+        "name": "Đậu Đậu Siêu Cấp Cơ Khí Thời Không",
+        "title": "Chrono Mecha Lamu",
+        "home_map": "Nông Trại Phát Minh (David's Inventor Workshop)",
+        "elements": "SMC Technology & Chrono Clockwork",
         "color": 2,
         "cloth_id": 1200036,
-        "cloth_name": "Mũ Hổ Lửa Đậu Đậu",
-        "description": "Hấp thụ ngọn lửa thiêng từ Hội Thao Lửa Thần, bốc cháy tinh thần kiên cường rực rỡ.",
+        "cloth_name": "Thời Không Cơ Giới (Sinh học)",
+        "description": "Kính bảo hộ phi công, động cơ bánh răng thời gian và ba lô phản lực hơi nước công nghệ SMC.",
+        "skills": {
+            "passive": "Động Cơ Thời Gian (Time Engine)",
+            "active": "Lốc Xoáy Thời Không (Chrono Twist)",
+            "team": "Tăng Tốc Độ & ST (Speed & Damage Boost)",
+        },
+        "growth_stages": {
+            "stage_1": {"name": "Mầm Tiên (Sprout)", "min_exp": 1, "max_exp": 100},
+            "stage_2": {"name": "Ấu Thơ (Baby)", "min_exp": 101, "max_exp": 500},
+            "stage_3": {"name": "Thiếu Niên (Juvenile)", "min_exp": 501, "max_exp": 1500},
+            "stage_4": {"name": "Trưởng Thành (Ultimate)", "min_exp": 1501, "max_exp": 3000},
+        },
+        "fly_skill": True,
+        "min_vip": 1,
+    },
+    "sovereign": {
+        "id": "sovereign",
+        "alias": "classic",
+        "linkage_prefix": "sl_gold",
+        "name": "Đậu Đậu Siêu Cấp Tối Thượng Hoàng Kim",
+        "title": "Supreme Golden Sovereign Lamu",
+        "home_map": "Điện Thờ Thần Mặt Trời (Sun Temple Sanctuary)",
+        "elements": "Supreme Sovereign Tier (VIP 8 Star)",
+        "color": 1,
+        "cloth_id": 0,
+        "cloth_name": "Đế Vương Bào (Sinh học)",
+        "description": "Vương miện hoàng gia ngọc đỏ, áo choàng đế vương nhung viền lông tuyết và hào quang Thái Dương vĩnh cửu.",
+        "skills": {
+            "passive": "Hoàng Kim Thánh Thể (Golden Sovereign)",
+            "active": "Mặt Trời Vĩnh Cửu (Eternal Sun)",
+            "team": "Tăng toàn chỉ số (All Stats Boost)",
+        },
+        "growth_stages": {
+            "stage_1": {"name": "Mầm Tiên (Sprout)", "min_exp": 1, "max_exp": 100},
+            "stage_2": {"name": "Ấu Thơ (Baby)", "min_exp": 101, "max_exp": 500},
+            "stage_3": {"name": "Thiếu Niên (Juvenile)", "min_exp": 501, "max_exp": 1500},
+            "stage_4": {"name": "Trưởng Thành (Ultimate)", "min_exp": 1501, "max_exp": 3000},
+        },
         "fly_skill": True,
         "min_vip": 1,
     },
 }
+
+# Backward compatibility aliases for legacy test suites and client requests
+SUPER_LAMU_SPECIES["classic"] = dict(SUPER_LAMU_SPECIES["sovereign"], id="classic")
+SUPER_LAMU_SPECIES["ice"] = dict(SUPER_LAMU_SPECIES["frostfire"], id="ice")
+SUPER_LAMU_SPECIES["flame"] = dict(SUPER_LAMU_SPECIES["mecha"], id="flame")
+
 
 VIP_THRESHOLDS: list[tuple[int, int]] = [
     (19, 35000),  # VIP 19: Thần Thoại Tối Thượng (35.000 điểm - 3.500.000đ tích lũy)
@@ -360,9 +457,13 @@ class AccountManager:
                         """
                         CREATE TABLE IF NOT EXISTS moly_users (
                             user_id BIGINT PRIMARY KEY,
+                            username VARCHAR(64),
+                            fullname VARCHAR(128),
                             nickname VARCHAR(64) NOT NULL DEFAULT 'Moly Viet',
+                            birthday VARCHAR(32) NOT NULL DEFAULT '2010-01-01',
                             password_hash VARCHAR(128) NOT NULL,
                             email VARCHAR(255),
+                            email_verified BOOLEAN NOT NULL DEFAULT FALSE,
                             google_id VARCHAR(128),
                             color INT NOT NULL DEFAULT 1,
                             vip_flags INT NOT NULL DEFAULT 0,
@@ -374,6 +475,12 @@ class AccountManager:
                             element_knight_type INT NOT NULL DEFAULT 0,
                             element_knight_talent INT NOT NULL DEFAULT 1,
                             is_admin BOOLEAN NOT NULL DEFAULT FALSE,
+                            is_banned BOOLEAN NOT NULL DEFAULT FALSE,
+                            admin_pin_hash VARCHAR(128),
+                            last_map_id INT NOT NULL DEFAULT 1,
+                            last_map_type INT NOT NULL DEFAULT 0,
+                            last_xpos INT NOT NULL DEFAULT 300,
+                            last_ypos INT NOT NULL DEFAULT 300,
                             clothes JSONB NOT NULL DEFAULT '[]'::jsonb,
                             inventory JSONB NOT NULL DEFAULT '{}'::jsonb,
                             tasks JSONB NOT NULL DEFAULT '{"1": {"status": 1, "step": 1}}'::jsonb,
@@ -383,8 +490,19 @@ class AccountManager:
                             created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
                             updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
                         );
+                        ALTER TABLE moly_users ADD COLUMN IF NOT EXISTS username VARCHAR(64);
+                        ALTER TABLE moly_users ADD COLUMN IF NOT EXISTS fullname VARCHAR(128);
+                        ALTER TABLE moly_users ADD COLUMN IF NOT EXISTS birthday VARCHAR(32) NOT NULL DEFAULT '2010-01-01';
+                        ALTER TABLE moly_users ADD COLUMN IF NOT EXISTS email_verified BOOLEAN NOT NULL DEFAULT FALSE;
+                        ALTER TABLE moly_users ADD COLUMN IF NOT EXISTS is_banned BOOLEAN NOT NULL DEFAULT FALSE;
+                        ALTER TABLE moly_users ADD COLUMN IF NOT EXISTS admin_pin_hash VARCHAR(128);
+                        ALTER TABLE moly_users ADD COLUMN IF NOT EXISTS last_map_id INT NOT NULL DEFAULT 1;
+                        ALTER TABLE moly_users ADD COLUMN IF NOT EXISTS last_map_type INT NOT NULL DEFAULT 0;
+                        ALTER TABLE moly_users ADD COLUMN IF NOT EXISTS last_xpos INT NOT NULL DEFAULT 300;
+                        ALTER TABLE moly_users ADD COLUMN IF NOT EXISTS last_ypos INT NOT NULL DEFAULT 300;
                         CREATE INDEX IF NOT EXISTS idx_moly_users_email ON moly_users(email);
                         CREATE INDEX IF NOT EXISTS idx_moly_users_google_id ON moly_users(google_id);
+                        CREATE INDEX IF NOT EXISTS idx_moly_users_username ON moly_users(username);
                         """
                     )
                 conn.commit()
@@ -422,6 +540,11 @@ class AccountManager:
                                 new_accounts[uid_str] = acc_data
                             self._accounts = new_accounts
                             loaded_from_db = True
+                            try:
+                                if self.storage_path.is_file():
+                                    self._last_mtime = self.storage_path.stat().st_mtime
+                            except OSError:
+                                pass
             except Exception as exc:
                 print(f"[!] PostgreSQL load warning: {exc}")
 
@@ -437,7 +560,7 @@ class AccountManager:
                     self._accounts = {}
 
         # Ensure only the 2 Admins (10000001, 10000002) and 1 Test (10000003) exist by default
-        needs_save = False
+        needs_save = bool(self.use_postgres and HAS_PSYCOPG2 and not loaded_from_db and self._accounts)
         # Remove legacy 0 and 10000000 accounts if present
         for legacy_key in ("0", "10000000"):
             if legacy_key in self._accounts:
@@ -498,25 +621,36 @@ class AccountManager:
                         acc[key] = val
                         needs_save = True
                 if std_id in ("10000001", "10000002"):
-                    acc["username"] = "admin" if std_id == "10000001" else "admin2"
-                    acc["vip_level"] = 19
-                    acc["vip_end"] = max(acc.get("vip_end", 0), 4102444800)
-                    acc["is_admin"] = True
-                    acc["email"] = "traivuho@gmail.com"
-                    acc["email_verified"] = True
-                    acc["password_hash"] = "66524f0f84b0af8382bf905563265d4f"
-                    acc["admin_pin_hash"] = "46cc468df60c961d8da2326337c7aa58"
+                    desired = {
+                        "username": "admin" if std_id == "10000001" else "admin2",
+                        "vip_level": 19,
+                        "vip_end": max(acc.get("vip_end", 0), 4102444800),
+                        "is_admin": True,
+                        "email": "traivuho@gmail.com",
+                        "email_verified": True,
+                        "password_hash": "66524f0f84b0af8382bf905563265d4f",
+                        "admin_pin_hash": "46cc468df60c961d8da2326337c7aa58",
+                    }
+                    for dk, dv in desired.items():
+                        if acc.get(dk) != dv:
+                            acc[dk] = dv
+                            needs_save = True
                 elif std_id == "10000003":
-                    acc["username"] = "test"
-                    acc["password_hash"] = "66524f0f84b0af8382bf905563265d4f"
-                    acc["is_admin"] = False
-                needs_save = True
+                    desired = {
+                        "username": "test",
+                        "password_hash": "66524f0f84b0af8382bf905563265d4f",
+                        "is_admin": False,
+                    }
+                    for dk, dv in desired.items():
+                        if acc.get(dk) != dv:
+                            acc[dk] = dv
+                            needs_save = True
 
         for uid, acc in self._accounts.items():
             if uid not in ("10000001", "10000002"):
                 for field in ("tasks", "professions", "lamu", "home"):
                     if field not in acc:
-                        acc[field] = dict(DEFAULT_PLAYER_TEMPLATE[field])
+                        acc[field] = copy.deepcopy(DEFAULT_PLAYER_TEMPLATE[field])
                         needs_save = True
                 if "clothes" not in acc:
                     acc["clothes"] = []
@@ -533,14 +667,8 @@ class AccountManager:
                 if "birthday" not in acc:
                     acc["birthday"] = "2010-01-01"
                     needs_save = True
-                    if "clothes" not in acc:
-                        acc["clothes"] = []
-                        needs_save = True
-                    if "inventory" not in acc:
-                        acc["inventory"] = {}
-                        needs_save = True
-            if needs_save:
-                self._save()
+        if needs_save:
+            self._save()
 
     def _save(self) -> None:
         # Always write to local backup file
@@ -565,19 +693,29 @@ class AccountManager:
                             cur.execute(
                                 """
                                 INSERT INTO moly_users (
-                                    user_id, nickname, password_hash, email, google_id,
+                                    user_id, username, fullname, nickname, birthday,
+                                    password_hash, email, email_verified, google_id,
                                     color, vip_flags, vip_level, vip_month, vip_value,
                                     vip_end, gold_beans, element_knight_type, element_knight_talent,
-                                    is_admin, clothes, inventory, tasks, professions, lamu, home, updated_at
+                                    is_admin, is_banned, admin_pin_hash,
+                                    last_map_id, last_map_type, last_xpos, last_ypos,
+                                    clothes, inventory, tasks, professions, lamu, home, updated_at
                                 ) VALUES (
                                     %s, %s, %s, %s, %s,
+                                    %s, %s, %s, %s,
                                     %s, %s, %s, %s, %s,
                                     %s, %s, %s, %s,
-                                    %s, %s, %s, %s, %s, %s, %s, NOW()
+                                    %s, %s, %s,
+                                    %s, %s, %s, %s,
+                                    %s, %s, %s, %s, %s, %s, NOW()
                                 ) ON CONFLICT (user_id) DO UPDATE SET
+                                    username = EXCLUDED.username,
+                                    fullname = EXCLUDED.fullname,
                                     nickname = EXCLUDED.nickname,
+                                    birthday = EXCLUDED.birthday,
                                     password_hash = EXCLUDED.password_hash,
                                     email = EXCLUDED.email,
+                                    email_verified = EXCLUDED.email_verified,
                                     google_id = EXCLUDED.google_id,
                                     color = EXCLUDED.color,
                                     vip_flags = EXCLUDED.vip_flags,
@@ -589,6 +727,12 @@ class AccountManager:
                                     element_knight_type = EXCLUDED.element_knight_type,
                                     element_knight_talent = EXCLUDED.element_knight_talent,
                                     is_admin = EXCLUDED.is_admin,
+                                    is_banned = EXCLUDED.is_banned,
+                                    admin_pin_hash = EXCLUDED.admin_pin_hash,
+                                    last_map_id = EXCLUDED.last_map_id,
+                                    last_map_type = EXCLUDED.last_map_type,
+                                    last_xpos = EXCLUDED.last_xpos,
+                                    last_ypos = EXCLUDED.last_ypos,
                                     clothes = EXCLUDED.clothes,
                                     inventory = EXCLUDED.inventory,
                                     tasks = EXCLUDED.tasks,
@@ -599,9 +743,13 @@ class AccountManager:
                                 """,
                                 (
                                     uid,
+                                    acc.get("username"),
+                                    acc.get("fullname"),
                                     acc.get("nickname", "Moly Viet"),
+                                    acc.get("birthday", "2010-01-01"),
                                     acc.get("password_hash", "*"),
                                     acc.get("email"),
+                                    bool(acc.get("email_verified", False)),
                                     acc.get("google_id"),
                                     acc.get("color", 1),
                                     acc.get("vip_flags", 0),
@@ -612,7 +760,13 @@ class AccountManager:
                                     acc.get("gold_beans", 1000),
                                     acc.get("element_knight_type", 0),
                                     acc.get("element_knight_talent", 1),
-                                    acc.get("is_admin", False),
+                                    bool(acc.get("is_admin", False)),
+                                    bool(acc.get("is_banned", False)),
+                                    acc.get("admin_pin_hash"),
+                                    int(acc.get("last_map_id", 1) or 1),
+                                    int(acc.get("last_map_type", 0) or 0),
+                                    int(acc.get("last_xpos", 300) or 300),
+                                    int(acc.get("last_ypos", 300) or 300),
                                     json.dumps(acc.get("clothes", [])),
                                     json.dumps(acc.get("inventory", {})),
                                     json.dumps(acc.get("tasks", {})),
@@ -811,7 +965,7 @@ class AccountManager:
             clean_fullname = str(fullname).strip()[:50] if fullname else clean_nick
             clean_birthday = str(birthday).strip() if birthday else "2010-01-01"
 
-            acc: dict[str, Any] = dict(DEFAULT_PLAYER_TEMPLATE)
+            acc: dict[str, Any] = copy.deepcopy(DEFAULT_PLAYER_TEMPLATE)
             acc.update({
                 "user_id": user_id,
                 "username": clean_user,
@@ -880,9 +1034,10 @@ class AccountManager:
 
     def update_account(self, user_id: Any, updates: dict[str, Any]) -> bool:
         with self._lock:
+            self._ensure_fresh()
             key = str(user_id).strip()
-            if key in ("0", "00000000"):
-                key = "0"
+            if key in ("0", "00000000", "admin", "1000001", str(LEGACY_MOLY_ADMIN_ID)):
+                key = str(DEFAULT_MOLY_ADMIN_ID)
             if key not in self._accounts:
                 return False
             acc = self._accounts[key]
@@ -907,8 +1062,8 @@ class AccountManager:
         with self._lock:
             self._ensure_fresh()
             key = str(user_id).strip()
-            if key in ("0", "00000000"):
-                key = "0"
+            if key in ("0", "00000000", "admin", "1000001", str(LEGACY_MOLY_ADMIN_ID)):
+                key = str(DEFAULT_MOLY_ADMIN_ID)
             if key not in self._accounts:
                 return False, "Không tìm thấy tài khoản!", None
             acc = self._accounts[key]
@@ -1127,6 +1282,62 @@ class AccountManager:
 
             self._save()
             return True, f"Đã chuyển sang {meta['name']} (Cấp {cur_level}) thành công!", dict(lamu)
+
+    def claim_vip_special_lamu(
+        self, user_id: int, species_id: str
+    ) -> tuple[bool, str, dict[str, Any]]:
+        """Claim the 1-time special baby Super Lamu from Gói Quà Đậu Đặc Cấp for VIP players."""
+        st = self.check_vip_status(user_id)
+        if not st.get("is_vip"):
+            return False, "Chỉ dành cho Hội viên VIP sở hữu Gói Quà Đậu Đặc Cấp!", {}
+
+        spec = species_id.strip().lower()
+        if spec not in SUPER_LAMU_SPECIES:
+            # check alias
+            found = False
+            for k, v in SUPER_LAMU_SPECIES.items():
+                if v.get("alias") == spec:
+                    spec = k
+                    found = True
+                    break
+            if not found:
+                return False, f"Chủng loài '{species_id}' không hợp lệ!", {}
+
+        with self._lock:
+            self._ensure_fresh()
+            key = str(user_id)
+            if key not in self._accounts:
+                return False, "Tài khoản không tồn tại!", {}
+            acc = self._accounts[key]
+            lamu = acc.setdefault("lamu", dict(DEFAULT_PLAYER_TEMPLATE["lamu"]))
+
+            if lamu.get("claimed_vip_special_lamu", False):
+                return (
+                    False,
+                    "Bạn đã nhận 1 lần Đậu Đậu Siêu Cấp Đặc Biệt từ Gói Quà rồi! Muốn có loài khác, hãy nuôi dưỡng đạt mốc trưởng thành để tiến hóa như bình thường.",
+                    dict(lamu),
+                )
+
+            prog = lamu.setdefault("species_progress", {})
+            prog[spec] = {"level": 1, "exp": 0, "max_exp": 100, "unlocked": True}
+
+            meta = SUPER_LAMU_SPECIES[spec]
+            lamu["super_type"] = spec
+            lamu["level"] = 1
+            lamu["color"] = meta["color"]
+            lamu["cloth_id"] = meta.get("cloth_id", 0)
+            lamu["is_super_lamu"] = True
+            lamu["following"] = True
+            lamu["skills"] = [1, 2, 3, 4]
+            lamu["claimed_vip_special_lamu"] = True
+            lamu["name"] = f"Bé {meta['title']}"
+
+            self._save()
+            return (
+                True,
+                f"🎉 Chúc mừng bạn đã mở Gói Quà Đậu Đặc Cấp thành công và nhận Mầm Non {meta['name']} (Cấp 1)! Hãy tự tay chăm bẵm bé lớn khôn nhé!",
+                dict(lamu),
+            )
 
     def train_super_lamu(
         self, user_id: int, exp_gain: int = 50
@@ -1515,12 +1726,15 @@ class AccountManager:
 
     def change_password(self, user_id: int, old_password: str, new_password: str) -> tuple[bool, str]:
         with self._lock:
-            key = str(user_id)
+            self._ensure_fresh()
+            key = str(user_id).strip()
+            if key in ("0", "00000000", "admin", "1000001", str(LEGACY_MOLY_ADMIN_ID)):
+                key = str(DEFAULT_MOLY_ADMIN_ID)
             if key not in self._accounts:
                 return False, "Tài khoản không tồn tại!"
             acc = self._accounts[key]
             cur_hash = acc.get("password_hash")
-            if cur_hash != "*" and not self.verify_password(user_id, old_password):
+            if cur_hash != "*" and not self.verify_password(int(key), old_password):
                 return False, "Mật khẩu cũ không chính xác!"
             if len(new_password) < 6:
                 return False, "Mật khẩu mới phải có ít nhất 6 ký tự!"
@@ -2232,6 +2446,7 @@ class GoogleOIDCService:
             vip_level=0,
             gold_beans=200,
         )
+        return new_acc
 
 RECHARGE_ORDERS_PATH = DATA_DIR / "recharge_orders.json"
 PAYMENT_CONFIG_PATH = DATA_DIR / "payment_config.json"
@@ -2686,14 +2901,18 @@ class OtpManager:
 
     def request_verify_email_otp(self, user_id: Any, email: str, ip: str = "127.0.0.1") -> tuple[bool, str, dict[str, Any]]:
         with self._lock:
-            key = str(user_id).strip()
-            acc = self.account_mgr.get_account(key)
+            acc = self.account_mgr.get_account(user_id)
             if not acc:
                 return False, "Không tìm thấy dữ liệu tài khoản cư dân!", {}
+            key = str(int(acc["user_id"]))
 
             clean_email = str(email or "").strip().lower()
             if not clean_email or "@" not in clean_email or "." not in clean_email:
                 return False, "Vui lòng nhập địa chỉ Gmail hợp lệ (VD: cu_dan@gmail.com)!", {}
+
+            existing = self.account_mgr.get_account_by_email(clean_email)
+            if existing and str(existing.get("user_id")) != key:
+                return False, f"Email '{clean_email}' đã được sử dụng bởi tài khoản khác!", {}
 
             now = time.time()
             last_req = self._cooldowns.get(f"v_{clean_email}", 0)
@@ -2731,7 +2950,10 @@ class OtpManager:
 
     def verify_email_and_bind(self, user_id: Any, email: str, otp_code: str) -> tuple[bool, str]:
         with self._lock:
-            key = str(user_id).strip()
+            acc = self.account_mgr.get_account(user_id)
+            if not acc:
+                return False, "Không tìm thấy dữ liệu tài khoản!"
+            key = str(int(acc["user_id"]))
             record = self._verify_otps.get(key)
             if not record:
                 return False, "Yêu cầu xác thực không tồn tại hoặc đã hết hạn! Vui lòng bấm 'Gửi mã xác thực'."
@@ -2767,8 +2989,8 @@ class OtpManager:
     def verify_otp_and_reset_password(self, user_id: Any, otp_code: str, new_password: str) -> tuple[bool, str]:
         with self._lock:
             key = str(user_id).strip()
-            if key in ("0", "00000000"):
-                key = "0"
+            if key in ("0", "00000000", "admin", "1000001", str(LEGACY_MOLY_ADMIN_ID)):
+                key = str(DEFAULT_MOLY_ADMIN_ID)
 
             record = self._otps.get(key)
             if not record:

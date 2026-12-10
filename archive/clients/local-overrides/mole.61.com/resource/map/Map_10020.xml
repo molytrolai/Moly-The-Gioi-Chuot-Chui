@@ -12,7 +12,7 @@
 	<Talks>
 		<Talk ID="1" NpcID="10051" Face="正常" Msg="你好，我是Tiểu Tử哟，汤米最亲近的小Lamu就是我啦！庄园里很多漂亮的房子都是我和主人一起建设的，你想打工赚Đậu Moly的话，也可以来找我哦！" Option="我要打工$Không có việc gì đâu" Cmd="act$none" Param="tommy_doWork$1" />
 		
-		<Talk ID="10" NpcID="10027" Face="正常" Msg="可恶，谁偷走了我的时装，最近庄园越来越不太平了。" Option="这里是哪？$Không có việc gì đâu" Cmd="s$act$none" Param="14$sendPaint$" />
+		<Talk ID="10" NpcID="10027" Face="正常" Msg="Đáng ghét, ai đã lấy trộm trang phục của ta vậy, gần đây trang viên ngày càng bất ổn rồi." Option="Đây là đâu?$Gửi tranh vẽ$Không có việc gì đâu" Cmd="s$act$none" Param="14$sendPaint$0" />
 		
 		<Talk ID="11" NpcID="10027" Face="正常" Msg="你一定是听说我给大家设计了套爱心装，这套衣服的理念是友情，当两个好朋友穿上一样的衣服是就像双胞胎一样的亲密，多好呀！" Option="我想和好友穿上套衣服呢！" Cmd="s" Param="12" />
 		<Talk ID="12" NpcID="10027" Face="正常" Msg="恩恩，那你收到好朋友邮件送的美味巧克力礼盒了吗？收到的巧克力礼盒越多呢，你一定是越受大家欢迎喜爱的摩尔呢！有巧克力礼盒就可以和我换爱心碰碰装了。" Option="你喜欢吃巧克力吧！呵！" Cmd="s" Param="13" />

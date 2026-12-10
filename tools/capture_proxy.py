@@ -269,6 +269,42 @@ class ProxyHandler(BaseHTTPRequestHandler):
     local_server: str | None = None
     override_root: Path | None = None
     mirror_root: Path | None = None
+    offline_only: bool = False
+
+    def _client_ip(self) -> str:
+        forwarded = self.headers.get("X-Forwarded-For", "")
+        if forwarded:
+            first = forwarded.split(",")[0].strip()
+            if first:
+                return first
+        real_ip = self.headers.get("X-Real-IP", "").strip()
+        if real_ip:
+            return real_ip
+        return self.client_address[0]
+
+    @staticmethod
+    def _format_user_account(acc: dict[str, Any]) -> dict[str, Any]:
+        uid = int(acc["user_id"])
+        display_id = "00000000" if uid == 0 else str(uid)
+        lamu_st = accounts.get_super_lamu_status(uid)
+        sso_session = f"{(uid & 0xFFFFFFFF):08x}4d4f4c594c4f43414c53455353494f4e"
+        return {
+            "user_id": uid,
+            "display_id": display_id,
+            "username": acc.get("username", display_id),
+            "fullname": acc.get("fullname", acc.get("nickname", "Cư Dân")),
+            "nickname": acc.get("nickname", "Cư Dân Moly"),
+            "email": acc.get("email", ""),
+            "email_verified": bool(acc.get("email_verified", False)),
+            "birthday": acc.get("birthday", "2010-01-01"),
+            "vip_level": acc.get("vip_level", 0),
+            "is_vip": lamu_st.get("is_vip", False),
+            "vip_value": acc.get("vip_value", 0),
+            "gold_beans": acc.get("gold_beans", 0),
+            "is_admin": acc.get("is_admin", False),
+            "lamu": lamu_st,
+            "sso_session": sso_session,
+        }
 
     def log_message(self, format: str, *args: object) -> None:
         print(
@@ -415,7 +451,7 @@ class ProxyHandler(BaseHTTPRequestHandler):
                 return
 
             elif parsed.path == "/api/user/register":
-                client_ip = self.client_address[0]
+                client_ip = self._client_ip()
                 if not rate_limiter.allow_registration(client_ip):
                     self._send_json({"ok": False, "message": "Bạn đăng ký quá nhiều lần! Vui lòng chờ 1 phút."}, status=429)
                     return
@@ -477,7 +513,7 @@ class ProxyHandler(BaseHTTPRequestHandler):
                 return
 
             elif parsed.path == "/api/user/login":
-                client_ip = self.client_address[0]
+                client_ip = self._client_ip()
                 if not rate_limiter.check_login_allowed(client_ip):
                     self._send_json({"ok": False, "message": "Đã nhập sai quá 5 lần! Vui lòng thử lại sau 15 phút."}, status=429)
                     return
@@ -497,29 +533,11 @@ class ProxyHandler(BaseHTTPRequestHandler):
                     return
 
                 rate_limiter.record_successful_login(client_ip)
-                uid = int(acc["user_id"])
-                display_id = "00000000" if uid == 0 else str(uid)
-                lamu_st = accounts.get_super_lamu_status(uid)
-                sso_session = f"{(uid & 0xFFFFFFFF):08x}4d4f4c594c4f43414c53455353494f4e"
+                formatted = self._format_user_account(acc)
                 self._send_json({
                     "ok": True,
-                    "sso_session": sso_session,
-                    "account": {
-                        "user_id": uid,
-                        "display_id": display_id,
-                        "username": acc.get("username", display_id),
-                        "fullname": acc.get("fullname", acc.get("nickname", "Cư Dân")),
-                        "nickname": acc.get("nickname", "Cư Dân Moly"),
-                        "email": acc.get("email", ""),
-                        "birthday": acc.get("birthday", "2010-01-01"),
-                        "vip_level": acc.get("vip_level", 0),
-                        "is_vip": lamu_st.get("is_vip", False),
-                        "vip_value": acc.get("vip_value", 0),
-                        "gold_beans": acc.get("gold_beans", 0),
-                        "is_admin": acc.get("is_admin", False),
-                        "lamu": lamu_st,
-                        "sso_session": sso_session
-                    }
+                    "sso_session": formatted["sso_session"],
+                    "account": formatted,
                 })
                 return
 
@@ -531,28 +549,9 @@ class ProxyHandler(BaseHTTPRequestHandler):
                 if not acc:
                     self._send_json({"ok": False, "message": "Không tìm thấy tài khoản!"}, status=404)
                     return
-                uid = int(acc["user_id"])
-                display_id = "00000000" if uid == 0 else str(uid)
-                lamu_st = accounts.get_super_lamu_status(uid)
-                sso_session = f"{(uid & 0xFFFFFFFF):08x}4d4f4c594c4f43414c53455353494f4e"
                 self._send_json({
                     "ok": True,
-                    "account": {
-                        "user_id": uid,
-                        "display_id": display_id,
-                        "username": acc.get("username", display_id),
-                        "fullname": acc.get("fullname", acc.get("nickname", "Cư Dân")),
-                        "nickname": acc.get("nickname", "Cư Dân Moly"),
-                        "email": acc.get("email", ""),
-                        "birthday": acc.get("birthday", "2010-01-01"),
-                        "vip_level": acc.get("vip_level", 0),
-                        "is_vip": lamu_st.get("is_vip", False),
-                        "vip_value": acc.get("vip_value", 0),
-                        "gold_beans": acc.get("gold_beans", 0),
-                        "is_admin": acc.get("is_admin", False),
-                        "lamu": lamu_st,
-                        "sso_session": sso_session
-                    }
+                    "account": self._format_user_account(acc),
                 })
                 return
 
@@ -569,29 +568,10 @@ class ProxyHandler(BaseHTTPRequestHandler):
                 bday = payload.get("birthday")
                 ok, msg, updated = accounts.update_profile(uid, fullname=fname, nickname=nick, email=em, birthday=bday)
                 if ok and updated:
-                    actual_uid = int(updated["user_id"])
-                    display_id = "00000000" if actual_uid == 0 else str(actual_uid)
-                    lamu_st = accounts.get_super_lamu_status(actual_uid)
-                    sso_session = f"{(actual_uid & 0xFFFFFFFF):08x}4d4f4c594c4f43414c53455353494f4e"
                     self._send_json({
                         "ok": True,
                         "message": msg,
-                        "account": {
-                            "user_id": actual_uid,
-                            "display_id": display_id,
-                            "username": updated.get("username", display_id),
-                            "fullname": updated.get("fullname", ""),
-                            "nickname": updated.get("nickname", ""),
-                            "email": updated.get("email", ""),
-                            "birthday": updated.get("birthday", ""),
-                            "vip_level": updated.get("vip_level", 0),
-                            "is_vip": lamu_st.get("is_vip", False),
-                            "vip_value": updated.get("vip_value", 0),
-                            "gold_beans": updated.get("gold_beans", 0),
-                            "is_admin": updated.get("is_admin", False),
-                            "lamu": lamu_st,
-                            "sso_session": sso_session
-                        }
+                        "account": self._format_user_account(updated),
                     })
                 else:
                     self._send_json({"ok": False, "message": msg}, status=400)
@@ -612,7 +592,7 @@ class ProxyHandler(BaseHTTPRequestHandler):
                 return
 
             elif parsed.path == "/api/user/change_password":
-                client_ip = self.client_address[0]
+                client_ip = self._client_ip()
                 content_length = int(self.headers.get("Content-Length", 0))
                 payload = json.loads(self.rfile.read(content_length).decode("utf-8", errors="ignore"))
                 uid = payload.get("user_id", 0)
@@ -639,7 +619,7 @@ class ProxyHandler(BaseHTTPRequestHandler):
                 return
 
             elif parsed.path == "/api/recharge/create":
-                client_ip = self.client_address[0]
+                client_ip = self._client_ip()
                 content_length = int(self.headers.get("Content-Length", 0))
                 payload = json.loads(self.rfile.read(content_length).decode("utf-8", errors="ignore"))
                 identifier = payload.get("user_id")
@@ -705,7 +685,7 @@ class ProxyHandler(BaseHTTPRequestHandler):
                 return
 
             elif parsed.path == "/api/otp/send":
-                client_ip = self.client_address[0]
+                client_ip = self._client_ip()
                 content_length = int(self.headers.get("Content-Length", 0))
                 payload = json.loads(self.rfile.read(content_length).decode("utf-8", errors="ignore"))
                 identifier = payload.get("identifier") or payload.get("username") or payload.get("email") or payload.get("user_id")
@@ -719,7 +699,7 @@ class ProxyHandler(BaseHTTPRequestHandler):
                 return
 
             elif parsed.path == "/api/otp/verify_and_reset":
-                client_ip = self.client_address[0]
+                client_ip = self._client_ip()
                 content_length = int(self.headers.get("Content-Length", 0))
                 payload = json.loads(self.rfile.read(content_length).decode("utf-8", errors="ignore"))
                 user_id = payload.get("user_id")
@@ -737,7 +717,7 @@ class ProxyHandler(BaseHTTPRequestHandler):
                 payload = json.loads(self.rfile.read(content_length).decode("utf-8", errors="ignore"))
                 uid = payload.get("user_id")
                 email = str(payload.get("email", "")).strip()
-                client_ip = self.client_address[0]
+                client_ip = self._client_ip()
                 ok, msg, res = otp_mgr.request_verify_email_otp(uid, email, ip=client_ip)
                 resp = {"ok": ok, "message": msg}
                 resp.update(res)
@@ -751,11 +731,16 @@ class ProxyHandler(BaseHTTPRequestHandler):
                 email = str(payload.get("email", "")).strip()
                 otp_code = str(payload.get("otp_code") or payload.get("otp") or "").strip()
                 ok, msg = otp_mgr.verify_email_and_bind(uid, email, otp_code)
-                self._send_json({"ok": ok, "message": msg}, status=200 if ok else 400)
+                resp: dict[str, Any] = {"ok": ok, "message": msg}
+                if ok:
+                    acc = accounts.get_account(uid)
+                    if acc:
+                        resp["account"] = self._format_user_account(acc)
+                self._send_json(resp, status=200 if ok else 400)
                 return
 
             elif parsed.path == "/api/support/recovery_request":
-                client_ip = self.client_address[0]
+                client_ip = self._client_ip()
                 content_length = int(self.headers.get("Content-Length", 0))
                 payload = json.loads(self.rfile.read(content_length).decode("utf-8", errors="ignore"))
                 ident = str(payload.get("identifier", "")).strip()
@@ -777,7 +762,7 @@ class ProxyHandler(BaseHTTPRequestHandler):
                 return
 
         if host in LOCAL_CONTROL_HOSTS or parsed.path.startswith("/api/admin/"):
-            client_ip = self.client_address[0]
+            client_ip = self._client_ip()
             if parsed.path == "/api/admin/login":
                 if not rate_limiter.check_login_allowed(client_ip):
                     self._send_json({"ok": False, "error": "Đã nhập sai quá 5 lần! IP tạm thời bị khóa 15 phút."}, status=429)
@@ -2052,6 +2037,32 @@ class ProxyHandler(BaseHTTPRequestHandler):
                 print(f"Served local {source_name} {local_file}", flush=True)
                 return
 
+        if self.offline_only:
+            if NPC_JOBLIST_PATTERN.match(parsed.path):
+                body = b'<?xml version="1.0" encoding="utf-8"?><NPCJobList />'
+                self.send_response(200, "Empty local NPC job list")
+                self.send_header("Content-Type", "application/xml; charset=utf-8")
+                self.send_header("X-Moly-Fallback", "empty-npc-job-list")
+                self.send_header("Content-Length", str(len(body)))
+                self.send_header("Connection", "close")
+                self.end_headers()
+                if include_body:
+                    self.wfile.write(body)
+                self.close_connection = True
+                return
+            body = f"Missing local asset: {parsed.path}\n".encode("utf-8")
+            self.send_response(404, "Local asset missing")
+            self.send_header("Content-Type", "text/plain; charset=utf-8")
+            self.send_header("X-Moly-Source", "missing-local")
+            self.send_header("Content-Length", str(len(body)))
+            self.send_header("Connection", "close")
+            self.end_headers()
+            if include_body:
+                self.wfile.write(body)
+            self.close_connection = True
+            print(f"Missing local asset {absolute_url}", flush=True)
+            return
+
         connection = http.client.HTTPConnection(host, port, timeout=30)
         try:
             connection.request(self.command, target, headers=outbound_headers)
@@ -2133,6 +2144,11 @@ def main() -> None:
         type=Path,
         help="Serve a pinned host/path asset mirror after overrides and before upstream",
     )
+    parser.add_argument(
+        "--offline-only",
+        action="store_true",
+        help="Never contact upstream for missing assets; return 404 immediately",
+    )
     args = parser.parse_args()
 
     archive = AssetArchive(args.archive.resolve())
@@ -2140,6 +2156,7 @@ def main() -> None:
     ProxyHandler.local_server = args.local_server
     ProxyHandler.override_root = args.overrides.resolve() if args.overrides else None
     ProxyHandler.mirror_root = args.mirror.resolve() if args.mirror else None
+    ProxyHandler.offline_only = args.offline_only
     server = ThreadingHTTPServer((args.host, args.port), ProxyHandler)
     print(
         f"Recording HTTP GET assets on http://{args.host}:{args.port} -> {archive.root}",

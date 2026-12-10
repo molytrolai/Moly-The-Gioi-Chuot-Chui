@@ -10,7 +10,7 @@
   <script src="/js/moly-notify.js"></script>
   <style>
     body {
-      background: #090d16 url('/assets/bg_stars.png') repeat center top;
+      background: radial-gradient(ellipse at top, #141e36 0%, #090d16 72%);
       color: #f1f5f9;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       margin: 0;
@@ -142,7 +142,7 @@
     <div class="profile-hero-card">
       <div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
         <div class="profile-avatar-wrapper">
-          <img src="/assets/avatar_moly.png" alt="Avatar Chuột Chũi" class="profile-avatar-img" id="prof-avatar-img" onerror="this.src='/assets/logo_square.png'">
+          <img src="/assets/logo-square.png" alt="Avatar Chuột Chũi" class="profile-avatar-img" id="prof-avatar-img" onerror="this.onerror=null;this.src='/assets/favicon.png'">
           <span class="profile-vip-tag" id="prof-vip-tag">VIP 0</span>
         </div>
         <div>
@@ -258,6 +258,7 @@
 
           <div class="input-group" style="margin-top: 12px;">
             <label style="font-size: 12px; color: #cbd5e1; display: block; margin-bottom: 4px;">Đổi Mật Khẩu Mới</label>
+            <input type="password" id="prof-old-pwd" placeholder="Mật khẩu hiện tại (để trống nếu chỉ đổi email)..." style="width: 100%; box-sizing: border-box; padding: 8px 12px; border-radius: 8px; background: rgba(15, 23, 42, 0.8); border: 1px solid rgba(255,255,255,0.15); color: #fff; font-size: 13px; margin-bottom: 8px;">
             <input type="password" id="prof-new-pwd" placeholder="Mật khẩu mới (tối thiểu 6 ký tự)..." style="width: 100%; box-sizing: border-box; padding: 8px 12px; border-radius: 8px; background: rgba(15, 23, 42, 0.8); border: 1px solid rgba(255,255,255,0.15); color: #fff; font-size: 13px; margin-bottom: 8px;">
             <input type="password" id="prof-confirm-pwd" placeholder="Nhập lại mật khẩu mới..." style="width: 100%; box-sizing: border-box; padding: 8px 12px; border-radius: 8px; background: rgba(15, 23, 42, 0.8); border: 1px solid rgba(255,255,255,0.15); color: #fff; font-size: 13px;">
           </div>
@@ -541,6 +542,7 @@
       const u = getSavedUser();
       if (!u) return;
       const email = document.getElementById("prof-edit-email").value.trim();
+      const oldPwd = (document.getElementById("prof-old-pwd")?.value || "").trim();
       const newPwd = document.getElementById("prof-new-pwd").value;
       const confirmPwd = document.getElementById("prof-confirm-pwd").value;
 
@@ -554,25 +556,50 @@
       }
 
       try {
-        const resp = await fetch("/api/user/profile/update", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            user_id: u.user_id,
-            email: email,
-            new_password: newPwd || undefined
-          })
-        });
-        const res = await resp.json();
-        if (res.ok) {
-          u.email = email;
-          localStorage.setItem("moly_current_user", JSON.stringify(u));
-          MolyNotify.toast("Cập nhật thông tin bảo mật thành công!", "success");
-          document.getElementById("prof-new-pwd").value = "";
-          document.getElementById("prof-confirm-pwd").value = "";
-        } else {
-          MolyNotify.alert(res.message || "Không thể cập nhật thông tin bảo mật!", "Lỗi Cập Nhật", "error");
+        let changed = false;
+        if (email && email !== (u.email || "").trim()) {
+          const respProfile = await fetch("/api/user/update_profile", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ user_id: u.user_id, email: email })
+          });
+          const resProfile = await respProfile.json();
+          if (!resProfile.ok) {
+            MolyNotify.alert(resProfile.message || "Không thể cập nhật Gmail liên kết!", "Lỗi Cập Nhật", "error");
+            return;
+          }
+          const updatedAcc = resProfile.account || Object.assign({}, u, { email: email });
+          localStorage.setItem("moly_current_user", JSON.stringify(updatedAcc));
+          changed = true;
         }
+
+        if (newPwd) {
+          const respPwd = await fetch("/api/user/change_password", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              user_id: u.user_id,
+              old_password: oldPwd,
+              new_password: newPwd
+            })
+          });
+          const resPwd = await respPwd.json();
+          if (!resPwd.ok) {
+            MolyNotify.alert(resPwd.message || "Không thể đổi mật khẩu!", "Lỗi Bảo Mật", "error");
+            return;
+          }
+          changed = true;
+        }
+
+        if (!changed) {
+          MolyNotify.toast("Không có thay đổi nào cần lưu.", "info");
+          return;
+        }
+
+        MolyNotify.toast("Cập nhật thông tin bảo mật thành công!", "success");
+        if (document.getElementById("prof-old-pwd")) document.getElementById("prof-old-pwd").value = "";
+        document.getElementById("prof-new-pwd").value = "";
+        document.getElementById("prof-confirm-pwd").value = "";
       } catch (err) {
         MolyNotify.alert("Lỗi kết nối máy chủ: " + err.message, "Lỗi Kết Nối", "error");
       }
