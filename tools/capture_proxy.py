@@ -1733,13 +1733,6 @@ class ProxyHandler(BaseHTTPRequestHandler):
                 return
 
         if parsed.path in {"/download", "/download/Moly-The-Gioi-Chuot-Chui.zip"} or parsed.path.startswith("/download/"):
-            if not DESKTOP_ZIP_PATH.is_file():
-                try:
-                    import package_desktop_game
-                    package_desktop_game.create_package()
-                except Exception as e:
-                    print(f"[DOWNLOAD] Auto-create desktop package notice: {e}", flush=True)
-
             if DESKTOP_ZIP_PATH.is_file():
                 content = DESKTOP_ZIP_PATH.read_bytes()
                 self.send_response(200, "OK")
@@ -1753,9 +1746,14 @@ class ProxyHandler(BaseHTTPRequestHandler):
                 self.end_headers()
                 self.wfile.write(content)
                 return
-            else:
-                self.send_error(404, "Desktop package not found")
-                return
+            self.send_response(302, "Found")
+            self.send_header(
+                "Location",
+                "https://github.com/molytrolai/Moly-The-Gioi-Chuot-Chui/releases/download/v1.0.0/Moly-The-Gioi-Chuot-Chui-Windows.zip",
+            )
+            self.send_header("Connection", "close")
+            self.end_headers()
+            return
 
         if host in ACCOUNT_SERVICE_HOSTS or parsed.path == "/index.php":
             if "cmd=1101" in (parsed.query or ""):
