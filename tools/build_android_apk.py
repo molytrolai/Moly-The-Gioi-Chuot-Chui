@@ -481,6 +481,11 @@ def setup_mobile_assets() -> None:
         serif: ["Arial", "Tahoma", "Noto Sans"],
         typewriter: ["Arial", "Tahoma", "Noto Sans"]
       },
+      urlRewriteRules: [
+        [/^https?:\/\/login\.mole\.61\.com\/(.*)/i, `https://${SERVER_HOST}/$1`],
+        [/^https?:\/\/newmisc\.taomee\.com\/(.*)/i, `https://${SERVER_HOST}/misc.js`],
+        [/^https?:\/\/mole\.61\.com\/(.*)/i, `https://${SERVER_HOST}/$1`]
+      ],
       socketProxy: [
         { host: "127.0.0.1", port: 1863, proxyUrl: `wss://${SERVER_HOST}/ws/1863` },
         { host: "127.0.0.1", port: 3200, proxyUrl: `wss://${SERVER_HOST}/ws/3200` },

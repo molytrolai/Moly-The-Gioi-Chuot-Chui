@@ -306,6 +306,20 @@ class ProxyHandler(BaseHTTPRequestHandler):
             "sso_session": sso_session,
         }
 
+    def _rewrite_server_xml(self, raw_body: bytes) -> bytes:
+        text = raw_body.decode("utf-8")
+        if self.local_server:
+            text = text.replace('ip="123.206.131.236"', f'ip="{self.local_server}"')
+            text = text.replace('ip="123.206.131.63"', f'ip="{self.local_server}"')
+        req_host = (
+            self.headers.get("X-Forwarded-Host")
+            or self.headers.get("Host")
+            or ""
+        ).split(",")[0].strip()
+        if req_host:
+            text = text.replace('MOUrl="login.mole.61.com"', f'MOUrl="{req_host}"')
+        return text.encode("utf-8")
+
     def log_message(self, format: str, *args: object) -> None:
         print(
             datetime.now(timezone.utc).isoformat(),
@@ -1358,9 +1372,19 @@ class ProxyHandler(BaseHTTPRequestHandler):
             self.send_response(200, "OK")
             self.send_header("Content-Type", "text/plain")
             self.send_header("Content-Length", str(len(body)))
+            self.send_header("Cache-Control", "no-cache, no-store, must-revalidate")
             self.send_header("Connection", "close")
             self.end_headers()
             self.wfile.write(body)
+            return
+
+        if parsed.path.lower() in {"/misc.js", "/client"}:
+            ctype = "application/javascript; charset=utf-8" if parsed.path.lower() == "/misc.js" else "text/plain; charset=utf-8"
+            self.send_response(200, "OK")
+            self.send_header("Content-Type", ctype)
+            self.send_header("Content-Length", "0")
+            self.send_header("Connection", "close")
+            self.end_headers()
             return
 
         # 2. Handle Web Portal & Direct Download endpoints
@@ -1998,17 +2022,14 @@ class ProxyHandler(BaseHTTPRequestHandler):
                 original_body = local_file.read_bytes()
                 client_body = original_body
                 if self.local_server and parsed.path.lower() == "/config/server.xml":
-                    text = original_body.decode("utf-8")
-                    text = text.replace('ip="123.206.131.236"', f'ip="{self.local_server}"')
-                    text = text.replace('ip="123.206.131.63"', f'ip="{self.local_server}"')
-                    client_body = text.encode("utf-8")
+                    client_body = self._rewrite_server_xml(original_body)
 
                 content_type = mimetypes.guess_type(local_file.name)[0] or "application/octet-stream"
                 response_headers = [
                     ("Content-Type", content_type),
                     ("X-Moly-Source", source_name),
                 ]
-                if source_name == "override" or local_file.suffix.lower() == ".swf":
+                if source_name == "override" or local_file.suffix.lower() == ".swf" or parsed.path.lower() == "/config/server.xml":
                     response_headers.append(("Cache-Control", "no-cache, no-store, must-revalidate"))
                     response_headers.append(("Pragma", "no-cache"))
                     response_headers.append(("Expires", "0"))
@@ -2098,10 +2119,7 @@ class ProxyHandler(BaseHTTPRequestHandler):
                 and self.local_server
                 and parsed.path.lower() == "/config/server.xml"
             ):
-                text = body.decode("utf-8")
-                text = text.replace('ip="123.206.131.236"', f'ip="{self.local_server}"')
-                text = text.replace('ip="123.206.131.63"', f'ip="{self.local_server}"')
-                client_body = text.encode("utf-8")
+                client_body = self._rewrite_server_xml(body)
                 print(
                     f"Rewrote Server.xml TCP endpoints to {self.local_server}",
                     flush=True,
