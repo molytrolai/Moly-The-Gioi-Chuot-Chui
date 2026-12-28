@@ -302,7 +302,7 @@
     <div class="login-box" style="max-width: 440px; position: relative; cursor: default;">
       <div class="modal-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; border-bottom: 1px solid var(--card-border); padding-bottom: 10px;">
         <a href="/" class="btn btn-sm" style="background: #334155; color: #fff; text-decoration: none; font-size: 12px; padding: 4px 10px; border-radius: 6px;">← Trở lại</a>
-        <h3 style="font-size: 15px; color: #fff; margin: 0; font-weight: 700;">🛡️ Quản Trị Hệ Thống</h3>
+        <h3 style="font-size: 15px; color: #fff; margin: 0; font-weight: 700;"><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""> Quản Trị Hệ Thống</h3>
         <a href="/" class="modal-close" style="color: #94a3b8; font-size: 24px; text-decoration: none; line-height: 1; cursor: pointer;" title="Đóng &amp; Thoát về Trang Chủ (ESC)">&times;</a>
       </div>
 
@@ -339,16 +339,16 @@
         <div style="background: rgba(15, 23, 42, 0.65); border: 1px solid rgba(51, 65, 85, 0.7); border-radius: 8px; padding: 10px 12px; margin: 12px 0 16px 0; font-size: 12px; display: flex; flex-direction: column; gap: 8px;">
           <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; color: #cbd5e1; user-select: none;">
             <input type="checkbox" id="adm-remember-creds" style="width: 15px; height: 15px; accent-color: #3b82f6; cursor: pointer;">
-            <span>💾 <strong>Lưu tài khoản &amp; mật khẩu</strong> trên trình duyệt này</span>
+            <span><img src="/assets/icons/game-backup.png" class="moly-ui-ico" alt=""> <strong>Lưu tài khoản &amp; mật khẩu</strong> trên trình duyệt này</span>
           </label>
           <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; color: #cbd5e1; user-select: none;">
             <input type="checkbox" id="adm-keep-logged-in" style="width: 15px; height: 15px; accent-color: #3b82f6; cursor: pointer;">
-            <span>⏱️ <strong>Duy trì đăng nhập</strong> (không tự động đăng xuất)</span>
+            <span><img src="/assets/icons/game-clock.png" class="moly-ui-ico" alt=""> <strong>Duy trì đăng nhập</strong> (không tự động đăng xuất)</span>
           </label>
         </div>
 
         <div style="display: flex; justify-content: flex-end; align-items: center; margin-bottom: 14px;">
-          <a href="javascript:void(0)" onclick="openAdminForgotModal()" style="color: #38bdf8; font-size: 12px; text-decoration: none;">🔒 Quên Mật Khẩu / Mã PIN?</a>
+          <a href="javascript:void(0)" onclick="openAdminForgotModal()" style="color: #38bdf8; font-size: 12px; text-decoration: none;"><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""> Quên Mật Khẩu / Mã PIN?</a>
         </div>
 
         <button type="submit" class="btn btn-primary" id="btn-submit-login">Xác Thực &amp; Vào Bảng Quản Trị</button>
@@ -368,7 +368,7 @@
       <div class="modal-header">
         <div style="display: flex; align-items: center; gap: 8px;">
           <button type="button" class="btn btn-sm" style="background: #334155; color: #fff; padding: 4px 10px; font-size: 12px; border-radius: 6px;" onclick="closeAdminForgotModal()">← Trở lại</button>
-          <h3 style="font-size: 16px; color: #fff; margin: 0;">🔑 Khôi Phục Quyền Quản Trị</h3>
+          <h3 style="font-size: 16px; color: #fff; margin: 0;"><img src="/assets/icons/game-key.png" class="moly-ui-ico" alt=""> Khôi Phục Quyền Quản Trị</h3>
         </div>
         <button type="button" class="modal-close" onclick="closeAdminForgotModal()" title="Đóng cửa sổ (ESC)">&times;</button>
       </div>
@@ -382,14 +382,14 @@
         <!-- Step 1: Send OTP -->
         <div id="adm-otp-step-1">
           <div id="adm-otp-send-msg" style="font-size: 13px; margin-bottom: 10px; display: none;"></div>
-          <button type="button" id="btn-adm-send-otp" class="btn btn-primary" onclick="handleSendAdminOtp()">📩 Gửi Mã OTP Đến Gmail Quản Trị</button>
+          <button type="button" id="btn-adm-send-otp" class="btn btn-primary" onclick="handleSendAdminOtp()"><img src="/assets/icons/game-mail.png" class="moly-ui-ico" alt=""> Gửi Mã OTP Đến Gmail Quản Trị</button>
         </div>
 
         <!-- Step 2: Verify OTP & Set New Pwd + PIN -->
         <div id="adm-otp-step-2" style="display: none;">
           <div style="background: rgba(16, 185, 129, 0.15); border: 1px solid #10b981; border-radius: 8px; padding: 10px; margin-bottom: 12px; font-size: 12px; color: #34d399;">
             ✅ Mã OTP đã được gửi đến: <strong id="adm-otp-target-email">Gmail Quản Trị</strong><br>
-            ⏰ Hiệu lực trong: <strong id="adm-otp-countdown" style="color: #fde047;">05:00</strong>
+            <img src="/assets/icons/game-clock.png" class="moly-ui-ico" alt=""> Hiệu lực trong: <strong id="adm-otp-countdown" style="color: #fde047;">05:00</strong>
           </div>
           
           <div class="input-group">
@@ -409,7 +409,7 @@
           
           <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 14px;">
             <button type="button" class="btn btn-sm" style="background: #334155; color: #fff;" onclick="resetAdminOtpView()">← Gửi lại mã khác</button>
-            <button type="button" id="btn-adm-verify-otp" class="btn btn-sm btn-success" onclick="handleVerifyAdminOtp()">🔐 Xác Nhận &amp; Đặt Lại</button>
+            <button type="button" id="btn-adm-verify-otp" class="btn btn-sm btn-success" onclick="handleVerifyAdminOtp()"><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""> Xác Nhận &amp; Đặt Lại</button>
           </div>
         </div>
       </div>
@@ -428,12 +428,12 @@
       <span>Moly - Thế Giới Chuột Chũi VN • Bảng Quản Trị Tối Cao</span>
     </div>
     <div class="user-pill">
-      <span id="adm-session-badge" style="display: inline-flex; align-items: center; gap: 4px; font-size: 11px; background: rgba(59, 130, 246, 0.2); border: 1px solid rgba(59, 130, 246, 0.4); color: #93c5fd; padding: 4px 10px; border-radius: 999px; margin-right: 6px;">⏱️ Phiên: 03:00:00</span>
+      <span id="adm-session-badge" style="display: inline-flex; align-items: center; gap: 4px; font-size: 11px; background: rgba(59, 130, 246, 0.2); border: 1px solid rgba(59, 130, 246, 0.4); color: #93c5fd; padding: 4px 10px; border-radius: 999px; margin-right: 6px;"><img src="/assets/icons/game-clock.png" class="moly-ui-ico" alt=""> Phiên: 03:00:00</span>
       <span>🟢 Quản Trị Viên: <strong id="admin-user-display">00000000</strong> (VIP 19)</span>
-      <button class="btn btn-sm" style="background: linear-gradient(135deg, #7c3aed, #4f46e5); color: #fff; padding: 4px 10px; font-size: 12px; margin-left: 6px; font-weight: bold; border-radius: 6px;" onclick="switchToAdminHub()">👑 Trung Tâm Admin</button>
-      <button class="btn btn-sm btn-warning" id="btn-open-pwd-modal" style="padding: 4px 10px; font-size: 12px; margin-left: 4px;" onclick="openPasswordModal()">🔒 Đổi Pass &amp; PIN</button>
-      <a href="/" class="btn btn-sm" style="background: #334155; color: #fff; text-decoration: none; padding: 4px 10px; font-size: 12px; margin-left: 4px;">🌐 Về Trang Chủ</a>
-      <button type="button" class="moly-sound-btn" onclick="MolyAudio.toggle()" style="margin-left: 4px;"><span class="sound-icon">🔊</span> <span class="sound-text">Âm thanh</span></button>
+      <button class="btn btn-sm" style="background: linear-gradient(135deg, #7c3aed, #4f46e5); color: #fff; padding: 4px 10px; font-size: 12px; margin-left: 6px; font-weight: bold; border-radius: 6px;" onclick="switchToAdminHub()"><img src="/assets/icons/game-crown.png" class="moly-ui-ico" alt=""> Trung Tâm Admin</button>
+      <button class="btn btn-sm btn-warning" id="btn-open-pwd-modal" style="padding: 4px 10px; font-size: 12px; margin-left: 4px;" onclick="openPasswordModal()"><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""> Đổi Pass &amp; PIN</button>
+      <a href="/" class="btn btn-sm" style="background: #334155; color: #fff; text-decoration: none; padding: 4px 10px; font-size: 12px; margin-left: 4px;"><img src="/assets/icons/game-map.png" class="moly-ui-ico" alt=""> Về Trang Chủ</a>
+      <button type="button" class="moly-sound-btn" onclick="MolyAudio.toggle()" style="margin-left: 4px;"><span class="sound-icon"><img src="/assets/icons/game-sound.png" class="moly-ui-ico" alt=""></span> <span class="sound-text">Âm thanh</span></button>
       <button class="btn-logout" id="btn-logout">Đăng Xuất</button>
     </div>
   </header>
@@ -459,7 +459,7 @@
       <div class="stat-card" onclick="switchAdminTab('tab-recharge')" style="cursor: pointer;" title="Bấm để chuyển nhanh đến duyệt đơn nạp">
         <span class="stat-title">Đơn Nạp Chờ Duyệt</span>
         <div class="stat-value" id="stat-pending-orders" style="color: #f59e0b;">0</div>
-        <span class="stat-desc" id="stat-pending-desc" style="color: #fbbf24;">⚡ Chờ Admin duyệt</span>
+        <span class="stat-desc" id="stat-pending-desc" style="color: #fbbf24;"><img src="/assets/icons/game-target.png" class="moly-ui-ico" alt=""> Chờ Admin duyệt</span>
       </div>
       <div class="stat-card">
         <span class="stat-title">Trạng Thái Cụm Máy Chủ</span>
@@ -472,13 +472,13 @@
 
     <!-- Navigation Tabs (Sleek Floating Glass Capsule Bar) -->
     <div class="tabs">
-      <button class="tab-btn active" data-tab="tab-admin-hub">👑 Hệ Thống</button>
-      <button class="tab-btn" data-tab="tab-residents">👥 Cư Dân</button>
-      <button class="tab-btn" data-tab="tab-recharge">💳 Nạp Tiền &amp; QR</button>
-      <button class="tab-btn" data-tab="tab-giftcodes">🎁 Quản Lý Giftcode</button>
-      <button class="tab-btn" data-tab="tab-broadcast">📢 Thông Báo</button>
-      <button class="tab-btn" data-tab="tab-system">⚙️ Hạ Tầng</button>
-      <button class="tab-btn" data-tab="tab-recovery">📩 Hộp Thư <span id="recovery-badge" class="badge badge-danger" style="display:none; margin-left: 4px; padding: 2px 6px; font-size: 11px;">0</span></button>
+      <button class="tab-btn active" data-tab="tab-admin-hub"><img src="/assets/icons/game-crown.png" class="moly-ui-ico" alt=""> Hệ Thống</button>
+      <button class="tab-btn" data-tab="tab-residents"><img src="/assets/icons/game-users.png" class="moly-ui-ico" alt=""> Cư Dân</button>
+      <button class="tab-btn" data-tab="tab-recharge"><img src="/assets/icons/game-bank.png" class="moly-ui-ico" alt=""> Nạp Tiền &amp; QR</button>
+      <button class="tab-btn" data-tab="tab-giftcodes"><img src="/assets/icons/game-gift.png" class="moly-ui-ico" alt=""> Quản Lý Giftcode</button>
+      <button class="tab-btn" data-tab="tab-broadcast"><img src="/assets/icons/game-megaphone.png" class="moly-ui-ico" alt=""> Thông Báo</button>
+      <button class="tab-btn" data-tab="tab-system"><img src="/assets/icons/game-tools.png" class="moly-ui-ico" alt=""> Hạ Tầng</button>
+      <button class="tab-btn" data-tab="tab-recovery"><img src="/assets/icons/game-mail.png" class="moly-ui-ico" alt=""> Hộp Thư <span id="recovery-badge" class="badge badge-danger" style="display:none; margin-left: 4px; padding: 2px 6px; font-size: 11px;">0</span></button>
     </div>
 
     <!-- Tab: Trung Tâm Quản Trị Hệ Thống & Admin -->
@@ -488,7 +488,7 @@
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px;">
           <div>
             <div style="display: flex; align-items: center; gap: 10px;">
-              <span style="font-size: 28px;">👑</span>
+              <span style="font-size: 28px;"><img src="/assets/icons/game-crown.png" class="moly-ui-ico" alt=""></span>
               <div>
                 <h2 style="font-size: 20px; color: #fff; margin: 0;">Trung Tâm Quản Trị Viên &amp; Điều Hành Hệ Thống</h2>
                 <div style="font-size: 13px; color: #c4b5fd; margin-top: 4px;">Tổng hợp toàn bộ thông tin tài khoản admin, phân quyền phụ tá, an ninh bảo mật và phím tắt điều hành vương quốc Moly.</div>
@@ -497,7 +497,7 @@
           </div>
           <div style="display: flex; gap: 8px;">
             <button class="btn btn-sm btn-primary" onclick="loadAdminHubInfo()">🔄 Làm Mới Trạng Thái</button>
-            <a href="/api/admin/backup" class="btn btn-sm btn-success" download>💾 Tải Bản Sao Lưu DB (ZIP)</a>
+            <a href="/api/admin/backup" class="btn btn-sm btn-success" download><img src="/assets/icons/game-backup.png" class="moly-ui-ico" alt=""> Tải Bản Sao Lưu DB (ZIP)</a>
           </div>
         </div>
       </div>
@@ -508,7 +508,7 @@
         <!-- Cột 1: Hồ Sơ & Bảo Mật Quản Trị Viên Đang Đăng Nhập -->
         <div class="card" style="margin-bottom: 0;">
           <div class="card-header">
-            <span class="card-title">👤 Hồ Sơ &amp; Quyền Hạn Admin Đang Đăng Nhập</span>
+            <span class="card-title"><img src="/assets/icons/game-user.png" class="moly-ui-ico" alt=""> Hồ Sơ &amp; Quyền Hạn Admin Đang Đăng Nhập</span>
             <span id="hub-admin-badge" class="badge badge-warning" style="padding: 3px 8px;">Tối Cao</span>
           </div>
           <div style="font-size: 13px; line-height: 1.8; margin-bottom: 14px; background: rgba(15, 23, 42, 0.6); padding: 12px; border-radius: 8px; border: 1px solid #334155;">
@@ -519,15 +519,15 @@
             <div>Mã PIN Cấp Cao 6 Số: <strong id="hub-admin-pin-status" style="color: #a78bfa;">Đã Thiết Lập Bảo Vệ</strong></div>
           </div>
           <div style="display: flex; gap: 8px;">
-            <button class="btn btn-sm btn-warning" onclick="openPasswordModal()" style="flex: 1;">🔐 Đổi Pass &amp; PIN</button>
-            <button class="btn btn-sm btn-primary" onclick="openAdminProfileModal()" style="flex: 1;">✏️ Sửa Biệt Danh &amp; Email</button>
+            <button class="btn btn-sm btn-warning" onclick="openPasswordModal()" style="flex: 1;"><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""> Đổi Pass &amp; PIN</button>
+            <button class="btn btn-sm btn-primary" onclick="openAdminProfileModal()" style="flex: 1;"><img src="/assets/icons/game-edit.png" class="moly-ui-ico" alt=""> Sửa Biệt Danh &amp; Email</button>
           </div>
         </div>
 
         <!-- Cột 2: Quản Lý Phụ Tá Quản Trị 2 (Admin 2) -->
         <div class="card" style="margin-bottom: 0;">
           <div class="card-header">
-            <span class="card-title">🛡️ Quản Lý Phụ Tá Quản Trị 2 (Admin 2)</span>
+            <span class="card-title"><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""> Quản Lý Phụ Tá Quản Trị 2 (Admin 2)</span>
             <span id="hub-admin2-status-badge" class="badge badge-success" style="padding: 3px 8px;">Đang Hoạt Động</span>
           </div>
           <div style="font-size: 13px; line-height: 1.8; margin-bottom: 14px; background: rgba(15, 23, 42, 0.6); padding: 12px; border-radius: 8px; border: 1px solid #334155;">
@@ -538,14 +538,14 @@
             <div>Trạng Thái Quyền: <strong style="color: #34d399;">Quyền Quản Trị Thứ Cấp</strong></div>
           </div>
           <div style="display: flex; gap: 8px;">
-            <button class="btn btn-sm btn-danger" onclick="promptResetAdmin2Password()" style="flex: 1;">🔑 Đặt Lại MK Cho Admin 2</button>
+            <button class="btn btn-sm btn-danger" onclick="promptResetAdmin2Password()" style="flex: 1;"><img src="/assets/icons/game-key.png" class="moly-ui-ico" alt=""> Đặt Lại MK Cho Admin 2</button>
           </div>
         </div>
 
         <!-- Cột 3: Quản Lý Phiên Làm Việc & An Ninh Token -->
         <div class="card" style="margin-bottom: 0;">
           <div class="card-header">
-            <span class="card-title">⏱️ Phiên Làm Việc &amp; An Ninh Phiên</span>
+            <span class="card-title"><img src="/assets/icons/game-clock.png" class="moly-ui-ico" alt=""> Phiên Làm Việc &amp; An Ninh Phiên</span>
             <span class="badge badge-info" id="hub-session-status">An Toàn</span>
           </div>
           <div style="font-size: 13px; line-height: 1.8; margin-bottom: 14px; background: rgba(15, 23, 42, 0.6); padding: 12px; border-radius: 8px; border: 1px solid #334155;">
@@ -555,8 +555,8 @@
             <div>Giới Hạn IP: <span style="color: #a78bfa;">Khóa Tạm Thời Nếu Sai 5 Lần</span></div>
           </div>
           <div style="display: flex; gap: 8px;">
-            <button class="btn btn-sm btn-primary" onclick="extendAdminSession(10800)" style="flex: 1;">⚡ Gia Hạn Thêm 3 Giờ</button>
-            <button class="btn btn-sm btn-danger" onclick="handleAdminLogout()" style="flex: 1;">🚪 Đăng Xuất An Toàn</button>
+            <button class="btn btn-sm btn-primary" onclick="extendAdminSession(10800)" style="flex: 1;"><img src="/assets/icons/game-target.png" class="moly-ui-ico" alt=""> Gia Hạn Thêm 3 Giờ</button>
+            <button class="btn btn-sm btn-danger" onclick="handleAdminLogout()" style="flex: 1;"><img src="/assets/icons/game-logout.png" class="moly-ui-ico" alt=""> Đăng Xuất An Toàn</button>
           </div>
         </div>
 
@@ -565,43 +565,43 @@
       <!-- Trung Tâm Phím Tắt Điều Hành Thần Tốc (6 Quick Action Cards) -->
       <div class="card" style="margin-bottom: 24px;">
         <div class="card-header">
-          <span class="card-title">🚀 Ma Trận Phím Tắt Điều Hành Thần Tốc (Quick Action Matrix)</span>
+          <span class="card-title"><img src="/assets/icons/game-rocket.png" class="moly-ui-ico" alt=""> Ma Trận Phím Tắt Điều Hành Thần Tốc (Quick Action Matrix)</span>
           <span style="font-size: 12px; color: var(--text-muted);">Bấm để chuyển ngay đến mục tương ứng</span>
         </div>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 6px;">
           
           <div onclick="switchAdminTab('tab-residents')" style="background: rgba(30, 41, 59, 0.8); border: 1px solid #3b82f6; border-radius: 8px; padding: 14px; cursor: pointer; transition: all 0.2s;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='none'">
-            <div style="font-size: 24px; margin-bottom: 6px;">👥</div>
+            <div style="font-size: 24px; margin-bottom: 6px;"><img src="/assets/icons/game-users.png" class="moly-ui-ico" alt=""></div>
             <strong style="color: #60a5fa; font-size: 14px;">Quản Lý Cư Dân</strong>
             <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">Xem danh sách, tìm kiếm ID, nạp Đậu, cấp VIP, duyệt xóa tài khoản.</div>
           </div>
 
           <div onclick="switchAdminTab('tab-recharge')" style="background: rgba(30, 41, 59, 0.8); border: 1px solid #10b981; border-radius: 8px; padding: 14px; cursor: pointer; transition: all 0.2s;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='none'">
-            <div style="font-size: 24px; margin-bottom: 6px;">💳</div>
+            <div style="font-size: 24px; margin-bottom: 6px;"><img src="/assets/icons/game-bank.png" class="moly-ui-ico" alt=""></div>
             <strong style="color: #34d399; font-size: 14px;">Quản Lý Nạp Tiền &amp; Mã QR</strong>
             <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">Duyệt/từ chối đơn nạp thẻ cào &amp; QR, tải file ảnh mã QR thanh toán mới.</div>
           </div>
 
           <div onclick="switchAdminTab('tab-giftcodes')" style="background: rgba(30, 41, 59, 0.8); border: 1px solid #a855f7; border-radius: 8px; padding: 14px; cursor: pointer; transition: all 0.2s;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='none'">
-            <div style="font-size: 24px; margin-bottom: 6px;">🎁</div>
+            <div style="font-size: 24px; margin-bottom: 6px;"><img src="/assets/icons/game-gift.png" class="moly-ui-ico" alt=""></div>
             <strong style="color: #c084fc; font-size: 14px;">Kho Mã Quà Tặng Giftcode</strong>
             <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">Tạo giftcode mới, thiết lập số lượng Đậu, ngày hết hạn và lượt dùng.</div>
           </div>
 
           <div onclick="switchAdminTab('tab-broadcast')" style="background: rgba(30, 41, 59, 0.8); border: 1px solid #eab308; border-radius: 8px; padding: 14px; cursor: pointer; transition: all 0.2s;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='none'">
-            <div style="font-size: 24px; margin-bottom: 6px;">📢</div>
+            <div style="font-size: 24px; margin-bottom: 6px;"><img src="/assets/icons/game-megaphone.png" class="moly-ui-ico" alt=""></div>
             <strong style="color: #facc15; font-size: 14px;">Loa Phóng Thanh Toàn Server</strong>
             <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">Phát tin nhắn thông báo đỏ chạy trực tiếp trên đỉnh màn hình trong game.</div>
           </div>
 
           <div onclick="switchAdminTab('tab-recovery')" style="background: rgba(30, 41, 59, 0.8); border: 1px solid #ec4899; border-radius: 8px; padding: 14px; cursor: pointer; transition: all 0.2s;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='none'">
-            <div style="font-size: 24px; margin-bottom: 6px;">📩</div>
+            <div style="font-size: 24px; margin-bottom: 6px;"><img src="/assets/icons/game-mail.png" class="moly-ui-ico" alt=""></div>
             <strong style="color: #f472b6; font-size: 14px;">Hộp Thư Cấp Lại Mật Khẩu</strong>
             <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">Xem và duyệt các yêu cầu xin cấp lại mật khẩu từ cư dân quên thông tin.</div>
           </div>
 
           <div onclick="switchAdminTab('tab-system')" style="background: rgba(30, 41, 59, 0.8); border: 1px solid #64748b; border-radius: 8px; padding: 14px; cursor: pointer; transition: all 0.2s;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='none'">
-            <div style="font-size: 24px; margin-bottom: 6px;">⚙️</div>
+            <div style="font-size: 24px; margin-bottom: 6px;"><img src="/assets/icons/game-tools.png" class="moly-ui-ico" alt=""></div>
             <strong style="color: #94a3b8; font-size: 14px;">Hạ Tầng, Sao Lưu &amp; SMTP</strong>
             <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">Cấu hình gửi email OTP qua Gmail App Password, tải bản backup toàn bộ DB.</div>
           </div>
@@ -612,7 +612,7 @@
       <!-- Nhật Ký Thao Tác Quản Trị (Admin Activity Audit Log) -->
       <div class="card">
         <div class="card-header">
-          <span class="card-title">📜 Nhật Ký Hoạt Động Quản Trị Hệ Thống (Audit Logs)</span>
+          <span class="card-title"><img src="/assets/icons/game-news.png" class="moly-ui-ico" alt=""> Nhật Ký Hoạt Động Quản Trị Hệ Thống (Audit Logs)</span>
           <button class="btn btn-sm btn-primary" onclick="loadAdminHubInfo()">🔄 Tải Lại Nhật Ký</button>
         </div>
         <div class="table-container">
@@ -672,7 +672,7 @@
       <!-- Khung Cấu Hình Thanh Toán & QR (Ngân Hàng & Ví ZaloPay) -->
       <div class="card" style="margin-bottom: 24px;">
         <div class="card-header">
-          <span class="card-title">⚙️ Cấu Hình Thông Tin Chuyển Khoản &amp; Mã QR Thanh Toán (Ngân Hàng &amp; ZaloPay)</span>
+          <span class="card-title"><img src="/assets/icons/game-tools.png" class="moly-ui-ico" alt=""> Cấu Hình Thông Tin Chuyển Khoản &amp; Mã QR Thanh Toán (Ngân Hàng &amp; ZaloPay)</span>
           <button class="btn btn-sm btn-primary" onclick="loadAdminPaymentConfig()">Làm Mới Cấu Hình</button>
         </div>
         <p style="color: var(--text-muted); font-size: 13px; margin-bottom: 16px;">
@@ -686,7 +686,7 @@
             <!-- Cột 1: Chuyển Khoản Ngân Hàng (VietQR) -->
             <div style="background: rgba(15, 23, 42, 0.45); border: 1px solid rgba(246, 168, 40, 0.3); border-radius: 12px; padding: 16px;">
               <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 12px;">
-                <span style="font-size: 20px;">🏦</span>
+                <span style="font-size: 20px;"><img src="/assets/icons/game-bank.png" class="moly-ui-ico" alt=""></span>
                 <strong style="color: #fde047; font-size: 15px;">Tài Khoản Ngân Hàng (VietQR)</strong>
               </div>
               
@@ -707,7 +707,7 @@
                 <div style="display: flex; gap: 8px;">
                   <input type="text" id="admin-bank-qr-url" placeholder="VD: /assets/payment_qr.png hoặc dán link..." oninput="updateAdminQrPreview(this.value)">
                   <input type="file" id="admin-qr-file-input" accept="image/png,image/jpeg,image/webp" style="display: none;" onchange="handleAdminQrFileUpload(this, 'bank')">
-                  <button type="button" class="btn btn-sm btn-primary" onclick="document.getElementById('admin-qr-file-input').click()" style="white-space: nowrap; padding: 6px 12px; font-size: 12px;">📁 Tải Ảnh Lên</button>
+                  <button type="button" class="btn btn-sm btn-primary" onclick="document.getElementById('admin-qr-file-input').click()" style="white-space: nowrap; padding: 6px 12px; font-size: 12px;"><img src="/assets/icons/game-download.png" class="moly-ui-ico" alt=""> Tải Ảnh Lên</button>
                 </div>
                 <div id="admin-qr-upload-status" style="font-size: 11px; color: #34d399; margin-top: 4px; display: none;"></div>
               </div>
@@ -722,7 +722,7 @@
             <div style="background: rgba(15, 23, 42, 0.45); border: 1px solid rgba(0, 104, 255, 0.4); border-radius: 12px; padding: 16px;">
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
                 <div style="display: flex; align-items: center; gap: 8px;">
-                  <span style="font-size: 20px;">📱</span>
+                  <span style="font-size: 20px;"><img src="/assets/icons/game-android.png" class="moly-ui-ico" alt=""></span>
                   <strong style="color: #60a5fa; font-size: 15px;">Ví Điện Tử ZaloPay</strong>
                 </div>
                 <label style="display: flex; align-items: center; gap: 6px; font-size: 12px; color: #94a3b8; cursor: pointer; margin-bottom: 0;">
@@ -743,7 +743,7 @@
                 <div style="display: flex; gap: 8px;">
                   <input type="text" id="admin-zalopay-qr-url" placeholder="VD: /assets/zalopay_qr.png hoặc dán link..." oninput="updateAdminZaloPayPreview(this.value)">
                   <input type="file" id="admin-zalopay-file-input" accept="image/png,image/jpeg,image/webp" style="display: none;" onchange="handleAdminQrFileUpload(this, 'zalopay')">
-                  <button type="button" class="btn btn-sm btn-primary" onclick="document.getElementById('admin-zalopay-file-input').click()" style="white-space: nowrap; padding: 6px 12px; font-size: 12px; background: #0284c7;">📁 Tải Ảnh Lên</button>
+                  <button type="button" class="btn btn-sm btn-primary" onclick="document.getElementById('admin-zalopay-file-input').click()" style="white-space: nowrap; padding: 6px 12px; font-size: 12px; background: #0284c7;"><img src="/assets/icons/game-download.png" class="moly-ui-ico" alt=""> Tải Ảnh Lên</button>
                 </div>
                 <div id="admin-zalopay-upload-status" style="font-size: 11px; color: #38bdf8; margin-top: 4px; display: none;"></div>
               </div>
@@ -762,7 +762,7 @@
           </div>
           
           <div style="display: flex; justify-content: flex-end; align-items: center; margin-top: 12px;">
-            <button type="submit" class="btn btn-warning" id="btn-save-payment-config" style="padding: 10px 24px; font-size: 14px;">💾 Lưu Toàn Bộ Cấu Hình Thanh Toán &amp; QR</button>
+            <button type="submit" class="btn btn-warning" id="btn-save-payment-config" style="padding: 10px 24px; font-size: 14px;"><img src="/assets/icons/game-backup.png" class="moly-ui-ico" alt=""> Lưu Toàn Bộ Cấu Hình Thanh Toán &amp; QR</button>
           </div>
         </form>
         <div id="admin-payment-config-msg" style="font-size: 13px; margin-top: 10px; display: none;"></div>
@@ -771,7 +771,7 @@
       <!-- Danh Sách Đơn Nạp Tiền -->
       <div class="card">
         <div class="card-header">
-          <span class="card-title">📋 Danh Sách Đơn Nạp Tiền Cư Dân (Thẻ Cào &amp; Chuyển Khoản QR)</span>
+          <span class="card-title"><img src="/assets/icons/game-news.png" class="moly-ui-ico" alt=""> Danh Sách Đơn Nạp Tiền Cư Dân (Thẻ Cào &amp; Chuyển Khoản QR)</span>
           <div style="display: flex; gap: 8px;">
             <button class="btn btn-sm btn-primary" onclick="loadRechargeOrders()">🔄 Làm Mới Đơn</button>
           </div>
@@ -781,7 +781,7 @@
         <div class="filter-bar" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
           <div style="display: flex; gap: 6px;">
             <button class="btn btn-sm rc-filter-btn active" onclick="filterRechargeOrders('all', this)" style="background: #3b82f6; color: #fff;">Tất Cả</button>
-            <button class="btn btn-sm rc-filter-btn" onclick="filterRechargeOrders('pending', this)" style="background: #334155; color: #fde047;">🕒 Chờ Duyệt (5-15p)</button>
+            <button class="btn btn-sm rc-filter-btn" onclick="filterRechargeOrders('pending', this)" style="background: #334155; color: #fde047;"><img src="/assets/icons/game-clock.png" class="moly-ui-ico" alt=""> Chờ Duyệt (5-15p)</button>
             <button class="btn btn-sm rc-filter-btn" onclick="filterRechargeOrders('approved', this)" style="background: #334155; color: #34d399;">✅ Đã Duyệt</button>
             <button class="btn btn-sm rc-filter-btn" onclick="filterRechargeOrders('rejected', this)" style="background: #334155; color: #ef4444;">❌ Đã Từ Chối</button>
           </div>
@@ -813,13 +813,13 @@
     <div id="tab-giftcodes" style="display: none;">
       <div class="card">
         <div class="card-header">
-          <span class="card-title">🎁 Quản Lý Mã Quà Tặng (Giftcode) & Nạp VIP</span>
+          <span class="card-title"><img src="/assets/icons/game-gift.png" class="moly-ui-ico" alt=""> Quản Lý Mã Quà Tặng (Giftcode) & Nạp VIP</span>
           <button class="btn btn-sm btn-primary" onclick="loadGiftcodes()">Làm Mới Mã</button>
         </div>
 
         <!-- Form Tạo Mã Mới -->
         <div style="background: #0f172a; border: 1px solid var(--card-border); border-radius: 10px; padding: 18px; margin-bottom: 24px;">
-          <h4 style="color: #60a5fa; margin-bottom: 12px; font-size: 15px;">➕ Tạo Mã Quà Tặng Mới</h4>
+          <h4 style="color: #60a5fa; margin-bottom: 12px; font-size: 15px;"><img src="/assets/icons/game-plus.png" class="moly-ui-ico" alt=""> Tạo Mã Quà Tặng Mới</h4>
           <form id="create-giftcode-form" onsubmit="handleCreateGiftcode(event)" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; align-items: end;">
             <div class="input-group" style="margin-bottom: 0;">
               <label>Mã Quà Tặng (Code)</label>
@@ -934,20 +934,20 @@
       <!-- Card: Sao Lưu Dữ Liệu 1-Chạm -->
       <div class="card">
         <div class="card-header">
-          <span class="card-title">📦 Sao Lưu Dữ Liệu 1-Chạm (1-Click Database Backup)</span>
+          <span class="card-title"><img src="/assets/icons/game-backup.png" class="moly-ui-ico" alt=""> Sao Lưu Dữ Liệu 1-Chạm (1-Click Database Backup)</span>
         </div>
         <p style="color: var(--text-muted); font-size: 13px; margin-bottom: 16px;">
           Tải về ngay lập tức toàn bộ cơ sở dữ liệu hệ thống Moly (tài khoản cư dân, đơn nạp tiền, giftcode, cấu hình QR, lịch sử giao dịch) dưới dạng file nén ZIP để lưu trữ an toàn trên máy tính cá nhân phòng ngừa rủi ro.
         </p>
         <button class="btn btn-primary" onclick="downloadDatabaseBackup()" style="max-width: 280px; gap: 8px;">
-          <span>📥 Tải Bản Sao Lưu (.ZIP)</span>
+          <span><img src="/assets/icons/game-download.png" class="moly-ui-ico" alt=""> Tải Bản Sao Lưu (.ZIP)</span>
         </button>
       </div>
 
       <!-- Card: Cấu Hình Gmail OTP -->
       <div class="card">
         <div class="card-header">
-          <span class="card-title">📧 Cấu Hình Gửi Mã OTP Qua Gmail App (Mật Khẩu Ứng Dụng 16 Ký Tự)</span>
+          <span class="card-title"><img src="/assets/icons/game-mail.png" class="moly-ui-ico" alt=""> Cấu Hình Gửi Mã OTP Qua Gmail App (Mật Khẩu Ứng Dụng 16 Ký Tự)</span>
           <button class="btn btn-sm btn-primary" onclick="loadEmailConfig()">Làm Mới Cấu Hình</button>
         </div>
         <p style="color: var(--text-muted); font-size: 13px; margin-bottom: 16px;">
@@ -971,7 +971,7 @@
             <input type="email" id="admin-notify-email" value="" placeholder="Nhập địa chỉ Gmail nhận thông báo của Admin..." required>
           </div>
           <div>
-            <button type="submit" class="btn btn-warning" id="btn-save-email-cfg">💾 Lưu Cấu Hình Gmail</button>
+            <button type="submit" class="btn btn-warning" id="btn-save-email-cfg"><img src="/assets/icons/game-backup.png" class="moly-ui-ico" alt=""> Lưu Cấu Hình Gmail</button>
           </div>
         </form>
       </div>
@@ -981,7 +981,7 @@
     <div id="tab-recovery" style="display: none;">
       <div class="card">
         <div class="card-header">
-          <span class="card-title">📩 Hộp Thư Yêu Cầu Cấp Lại Mật Khẩu &amp; Hỗ Trợ Cư Dân</span>
+          <span class="card-title"><img src="/assets/icons/game-mail.png" class="moly-ui-ico" alt=""> Hộp Thư Yêu Cầu Cấp Lại Mật Khẩu &amp; Hỗ Trợ Cư Dân</span>
           <button class="btn btn-sm btn-primary" onclick="loadRecoveryRequests()">Làm Mới Danh Sách</button>
         </div>
         <p style="color: var(--text-muted); font-size: 13px; margin-bottom: 16px;">
@@ -1101,7 +1101,7 @@
   <div id="modal-admin-profile" class="modal-overlay" onclick="if(event.target===this){closeAdminProfileModal();}">
     <div class="modal" style="max-width: 440px; position: relative;">
       <div class="modal-header">
-        <h3 style="font-size: 16px; color: #fff; margin: 0;">✏️ Cập Nhật Hồ Sơ Quản Trị Viên</h3>
+        <h3 style="font-size: 16px; color: #fff; margin: 0;"><img src="/assets/icons/game-edit.png" class="moly-ui-ico" alt=""> Cập Nhật Hồ Sơ Quản Trị Viên</h3>
         <button type="button" class="modal-close" onclick="closeAdminProfileModal()">&times;</button>
       </div>
       <form onsubmit="handleUpdateAdminProfile(event)">
@@ -1116,7 +1116,7 @@
         <div id="admin-profile-msg" style="font-size: 13px; margin-bottom: 10px; display: none;"></div>
         <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 14px;">
           <button type="button" class="btn btn-sm" style="background: #334155; color: #fff;" onclick="closeAdminProfileModal()">← Hủy</button>
-          <button type="submit" class="btn btn-sm btn-success">💾 Lưu Thay Đổi</button>
+          <button type="submit" class="btn btn-sm btn-success"><img src="/assets/icons/game-backup.png" class="moly-ui-ico" alt=""> Lưu Thay Đổi</button>
         </div>
       </form>
     </div>
@@ -1126,7 +1126,7 @@
   <div id="pwd-modal" class="modal-overlay" onclick="if(event.target===this){closePasswordModal();}">
     <div class="modal" style="max-width: 480px;">
       <div class="modal-header">
-        <h3 style="color: #fff;">🔒 Bảo Mật Quản Trị Viên</h3>
+        <h3 style="color: #fff;"><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""> Bảo Mật Quản Trị Viên</h3>
         <button class="modal-close" onclick="closePasswordModal()">&times;</button>
       </div>
 
@@ -1189,7 +1189,7 @@
   <div id="modal-edit-giftcode" class="modal-overlay" onclick="if(event.target===this){closeEditGiftcodeModal();}">
     <div class="modal" style="max-width: 640px; max-height: 90vh; display: flex; flex-direction: column;">
       <div class="modal-header">
-        <h3 id="edit-gc-title">✏️ Chỉnh Sửa Mã Quà Tặng Nâng Cao</h3>
+        <h3 id="edit-gc-title"><img src="/assets/icons/game-edit.png" class="moly-ui-ico" alt=""> Chỉnh Sửa Mã Quà Tặng Nâng Cao</h3>
         <button class="modal-close" onclick="closeEditGiftcodeModal()">&times;</button>
       </div>
       <div style="overflow-y: auto; padding-right: 6px;">
@@ -1215,7 +1215,7 @@
 
           <!-- Section: Phần Thưởng Tài Nguyên -->
           <div style="background: rgba(15, 23, 42, 0.45); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px; padding: 14px; margin-bottom: 14px;">
-            <div style="font-size: 13px; font-weight: bold; color: #f59e0b; margin-bottom: 10px;">💎 Phần Thưởng Đậu &amp; VIP &amp; Pet</div>
+            <div style="font-size: 13px; font-weight: bold; color: #f59e0b; margin-bottom: 10px;"><img src="/assets/icons/game-diamond.png" class="moly-ui-ico" alt=""> Phần Thưởng Đậu &amp; VIP &amp; Pet</div>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px;">
               <div class="input-group" style="margin-bottom: 0;">
                 <label>Đậu Vàng</label>
@@ -1250,7 +1250,7 @@
 
           <!-- Section: Thời Gian & Số Lượng -->
           <div style="background: rgba(15, 23, 42, 0.45); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px; padding: 14px; margin-bottom: 14px;">
-            <div style="font-size: 13px; font-weight: bold; color: #38bdf8; margin-bottom: 10px;">⏱️ Thời Hạn Duy Trì &amp; Giới Hạn Số Lượng Nhập</div>
+            <div style="font-size: 13px; font-weight: bold; color: #38bdf8; margin-bottom: 10px;"><img src="/assets/icons/game-clock.png" class="moly-ui-ico" alt=""> Thời Hạn Duy Trì &amp; Giới Hạn Số Lượng Nhập</div>
             
             <div style="margin-bottom: 10px;">
               <label style="display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: #e2e8f0; cursor: pointer;">
@@ -1282,7 +1282,7 @@
           <!-- Section: Tặng Kèm Trang Phục & Vật Phẩm -->
           <div style="background: rgba(15, 23, 42, 0.45); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px; padding: 14px; margin-bottom: 14px;">
             <div style="font-size: 13px; font-weight: bold; color: #a78bfa; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center;">
-              <span>👗 Quà Tặng Trang Phục &amp; Vật Phẩm Nhân Vật</span>
+              <span><img src="/assets/icons/game-bag.png" class="moly-ui-ico" alt=""> Quà Tặng Trang Phục &amp; Vật Phẩm Nhân Vật</span>
               <span id="edit-gc-item-count-badge" style="font-size: 11px; color: #94a3b8;">0 món</span>
             </div>
             
@@ -1316,7 +1316,7 @@
 
           <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px;">
             <button type="button" class="btn" style="background: #334155; color: #fff;" onclick="closeEditGiftcodeModal()">Hủy Bỏ</button>
-            <button type="submit" class="btn btn-primary" id="btn-save-edit-gc">💾 Lưu Thay Đổi</button>
+            <button type="submit" class="btn btn-primary" id="btn-save-edit-gc"><img src="/assets/icons/game-backup.png" class="moly-ui-ico" alt=""> Lưu Thay Đổi</button>
           </div>
         </form>
       </div>
@@ -1828,7 +1828,7 @@
               '<span class="badge badge-normal">Thường</span>'}
           </td>
           <td><strong style="color: #f59e0b;">${(u.gold_beans || 0).toLocaleString()}</strong></td>
-          <td>${u.element_knight_type > 0 ? '🏆 Hiệp Sĩ Cấp ' + u.element_knight_talent : 'Chưa có'}</td>
+          <td>${u.element_knight_type > 0 ? '<img src="/assets/icons/game-trophy.png" class="moly-ui-ico" alt=""> Hiệp Sĩ Cấp ' + u.element_knight_talent : 'Chưa có'}</td>
           <td>
             ${(() => {
               if (!u.lamu) return '<span style="color: var(--text-muted);">Chưa có</span>';
@@ -3159,9 +3159,9 @@
               <td><a href="mailto:${escapeHtml(r.contact_email)}" style="color: #fde047; text-decoration: underline;">${escapeHtml(r.contact_email)}</a></td>
               <td><code style="color: #f43f5e; font-size: 13px; font-weight: bold; background: rgba(244,63,94,0.1); padding: 2px 6px; border-radius: 4px;">${escapeHtml(r.remembered_password)}</code></td>
               <td style="font-size: 12px; color: var(--text-muted);">
-                ${r.birthday ? `<div>🎂 Ngày sinh: <strong style="color:#cbd5e1;">${escapeHtml(r.birthday)}</strong></div>` : ''}
-                ${r.notes ? `<div style="margin-top:2px;">📝 <em>${escapeHtml(r.notes)}</em></div>` : ''}
-                ${r.admin_response ? `<div style="margin-top:4px; color:#34d399; font-size:11px;">💬 QTV: ${escapeHtml(r.admin_response)}</div>` : ''}
+                ${r.birthday ? `<div><img src="/assets/icons/game-gift.png" class="moly-ui-ico" alt=""> Ngày sinh: <strong style="color:#cbd5e1;">${escapeHtml(r.birthday)}</strong></div>` : ''}
+                ${r.notes ? `<div style="margin-top:2px;"><img src="/assets/icons/game-edit.png" class="moly-ui-ico" alt=""> <em>${escapeHtml(r.notes)}</em></div>` : ''}
+                ${r.admin_response ? `<div style="margin-top:4px; color:#34d399; font-size:11px;"><img src="/assets/icons/game-megaphone.png" class="moly-ui-ico" alt=""> QTV: ${escapeHtml(r.admin_response)}</div>` : ''}
                 <div style="font-size: 10px; color: #64748b; margin-top: 2px;">IP: ${escapeHtml(r.ip || '-')}</div>
               </td>
               <td style="font-size: 12px; color: var(--text-muted);">${timeStr}</td>
@@ -3274,23 +3274,23 @@
   <!-- Admin Dedicated Floating Dock (5 Essential Tools) -->
   <nav class="moly-admin-dock">
     <button type="button" class="moly-admin-dock-btn active" data-tab="tab-admin-hub" onclick="switchAdminTab('tab-admin-hub')" title="Tổng quan hệ thống">
-      <span class="moly-admin-dock-icon"><img src="/assets/icons/glass-stats.svg" class="moly-admin-dock-img" alt=""></span>
+      <span class="moly-admin-dock-icon"><img src="/assets/icons/game-stats.png" class="moly-admin-dock-img" alt=""></span>
       <span class="moly-admin-dock-label">Tổng Quan</span>
     </button>
     <button type="button" class="moly-admin-dock-btn" data-tab="tab-residents" onclick="switchAdminTab('tab-residents')" title="Quản lý cư dân">
-      <span class="moly-admin-dock-icon"><img src="/assets/icons/glass-user.svg" class="moly-admin-dock-img" alt=""></span>
+      <span class="moly-admin-dock-icon"><img src="/assets/icons/game-user.png" class="moly-admin-dock-img" alt=""></span>
       <span class="moly-admin-dock-label">Cư Dân</span>
     </button>
     <button type="button" class="moly-admin-dock-btn" data-tab="tab-recharge" onclick="switchAdminTab('tab-recharge')" title="Duyệt đơn nạp tiền">
-      <span class="moly-admin-dock-icon"><img src="/assets/icons/glass-diamond.svg" class="moly-admin-dock-img" alt=""></span>
+      <span class="moly-admin-dock-icon"><img src="/assets/icons/game-diamond.png" class="moly-admin-dock-img" alt=""></span>
       <span class="moly-admin-dock-label">Duyệt Nạp</span>
     </button>
     <button type="button" class="moly-admin-dock-btn" data-tab="tab-giftcodes" onclick="switchAdminTab('tab-giftcodes')" title="Quản lý mã quà tặng">
-      <span class="moly-admin-dock-icon"><img src="/assets/icons/glass-gift.svg" class="moly-admin-dock-img" alt=""></span>
+      <span class="moly-admin-dock-icon"><img src="/assets/icons/game-gift.png" class="moly-admin-dock-img" alt=""></span>
       <span class="moly-admin-dock-label">Giftcode</span>
     </button>
     <button type="button" class="moly-admin-dock-btn" data-tab="tab-system" onclick="switchAdminTab('tab-system')" title="Cấu hình hệ thống & Sao lưu">
-      <span class="moly-admin-dock-icon"><img src="/assets/icons/glass-shield.svg" class="moly-admin-dock-img" alt=""></span>
+      <span class="moly-admin-dock-icon"><img src="/assets/icons/game-shield.png" class="moly-admin-dock-img" alt=""></span>
       <span class="moly-admin-dock-label">Hệ Thống</span>
     </button>
   </nav>

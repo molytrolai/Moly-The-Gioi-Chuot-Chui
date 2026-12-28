@@ -1,0 +1,1216 @@
+/* ==========================================================================
+   Moly Vietnam — Daylight Aqua Glossy Glass Theme (mole.61.com 2009 Spirit)
+   Preserves liquid frosted glass glossiness in a sunlit Flash portal palette.
+   ========================================================================== */
+
+:root {
+  --in-oklab: ;
+  --aqua-sky-top: #2eb8ff;
+  --aqua-sky-mid: #86dbff;
+  --aqua-sky-low: #dff6ff;
+  --aqua-meadow: #9ee8b4;
+
+  --aqua-ink: #16324f;
+  --aqua-ink-muted: #426382;
+  --aqua-warm-ink: #6b2d0a;
+
+  --aqua-glass: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(238, 249, 255, 0.80) 100%);
+  --aqua-glass-warm: linear-gradient(180deg, rgba(255, 252, 240, 0.94) 0%, rgba(255, 243, 214, 0.84) 100%);
+  --aqua-border-sky: rgba(74, 178, 248, 0.68);
+  --aqua-border-gold: rgba(245, 166, 35, 0.78);
+  --aqua-shadow: 0 14px 32px rgba(14, 68, 118, 0.16), inset 0 2px 0 rgba(255, 255, 255, 0.96);
+  --aqua-blur: 14px;
+}
+
+@supports (background: linear-gradient(in oklab, white, black)) {
+  :root {
+    --in-oklab: in oklab;
+  }
+}
+
+/* Override dark SaaS mesh when Daylight Aqua mode is active */
+body.moly-aqua-day,
+body.moly-aqua-play {
+  background-color: #bfeaff !important;
+  color: var(--aqua-ink) !important;
+  font-family: "Nunito", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif !important;
+}
+
+body.moly-aqua-day h1,
+body.moly-aqua-day h2,
+body.moly-aqua-day h3,
+body.moly-aqua-day h4 {
+  color: #0e3a63 !important;
+  text-shadow: none !important;
+}
+
+body.moly-aqua-day .aqua-panel-warm h2,
+body.moly-aqua-day .aqua-panel-warm h3 {
+  color: #7c2d12 !important;
+}
+
+body.moly-aqua-day .modal-box h1,
+body.moly-aqua-day .modal-box h2,
+body.moly-aqua-day .modal-box h3,
+body.moly-aqua-day .modal-box h4 {
+  color: #f8fafc !important;
+}
+
+body.moly-aqua-day::before,
+body.moly-aqua-play::before {
+  background-color: #8ad8ff !important;
+  background-image:
+    linear-gradient(to bottom var(--in-oklab), rgba(40, 176, 255, 0.72) 0%, rgba(168, 232, 255, 0.56) 44%, rgba(226, 248, 255, 0.88) 100%),
+    url('/assets/game_bg_square.jpg') !important;
+  background-size: cover !important;
+  background-position: center top !important;
+  background-repeat: no-repeat !important;
+  filter: saturate(1.06) brightness(1.04) !important;
+}
+
+body.moly-aqua-play.aqua-night {
+  background-color: #0e1d36 !important;
+  color: #f1f5f9 !important;
+}
+
+body.moly-aqua-play.aqua-night::before {
+  background-color: #0e1d36 !important;
+  background-image:
+    linear-gradient(to bottom var(--in-oklab), rgba(10, 22, 46, 0.84) 0%, rgba(15, 33, 66, 0.76) 55%, rgba(9, 17, 34, 0.90) 100%),
+    url('/assets/game_bg_square.jpg') !important;
+}
+
+/* Playful Rounded Display Headings (matching Flash game logo personality) */
+.moly-display-font,
+.portal-section-title,
+.aqua-btn,
+.portal-hero-title {
+  font-family: "Baloo 2", "Nunito", "Segoe UI", Arial, sans-serif !important;
+}
+
+/* ================= AQUA GLOSSY HEADER ================= */
+body.moly-aqua-day .navbar-container {
+  width: min(1100px, calc(100% - 24px)) !important;
+  max-width: 1100px !important;
+  margin: 12px auto 6px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  position: relative;
+  z-index: 120;
+}
+
+body.moly-aqua-day .navbar-main,
+body.moly-aqua-day .navbar-aux {
+  background: var(--aqua-glass) !important;
+  backdrop-filter: blur(var(--aqua-blur)) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(var(--aqua-blur)) saturate(160%) !important;
+  border: 2px solid var(--aqua-border-sky) !important;
+  border-radius: 999px !important;
+  box-shadow: var(--aqua-shadow) !important;
+  padding: 6px 14px !important;
+}
+
+body.moly-aqua-day .navbar-main {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start !important;
+  flex: 1 1 auto !important;
+  gap: 12px !important;
+}
+
+body.moly-aqua-day .navbar-main .nav-menu {
+  margin-left: 0 !important;
+  flex: 1 1 auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-evenly !important;
+  gap: 6px !important;
+}
+
+body.moly-aqua-day .nav-link-btn,
+body.moly-aqua-day .nav-dropdown-btn {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(224, 242, 254, 0.85) 100%) !important;
+  color: #15406b !important;
+  border: 1px solid rgba(96, 179, 247, 0.55) !important;
+  border-radius: 999px !important;
+  box-shadow: inset 0 1px 0 #fff, 0 2px 6px rgba(15, 65, 115, 0.08) !important;
+  font-weight: 700 !important;
+  font-size: 13px !important;
+  padding: 6px 13px !important;
+}
+
+body.moly-aqua-day .nav-link-btn:hover,
+body.moly-aqua-day .nav-dropdown-btn:hover {
+  background: linear-gradient(180deg, #ffffff 0%, #bae6fd 100%) !important;
+  color: #0c2d4d !important;
+  border-color: #0284c7 !important;
+  transform: translateY(-1px);
+}
+
+body.moly-aqua-day .dropdown-menu {
+  background: rgba(255, 255, 255, 0.96) !important;
+  backdrop-filter: blur(18px) !important;
+  border: 2px solid var(--aqua-border-sky) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 16px 36px rgba(14, 68, 118, 0.22) !important;
+}
+
+body.moly-aqua-day .dropdown-item {
+  color: #173a5e !important;
+  font-weight: 600 !important;
+}
+
+body.moly-aqua-day .dropdown-item:hover {
+  background: #e0f2fe !important;
+  color: #0369a1 !important;
+}
+
+body.moly-aqua-day .status-badge {
+  background: linear-gradient(180deg, #ecfdf5 0%, #d1fae5 100%) !important;
+  color: #065f46 !important;
+  border: 1px solid #34d399 !important;
+  font-weight: 700 !important;
+  border-radius: 999px !important;
+  padding: 5px 12px !important;
+  font-size: 12px !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ================= GLOSSY CANDY / AQUA BUTTONS ================= */
+.aqua-btn,
+body.moly-aqua-day .nav-btn-play {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 999px !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+  cursor: pointer;
+  border: 2px solid rgba(255, 255, 255, 0.85) !important;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease !important;
+  user-select: none;
+}
+
+/* Top glossy glass sheen */
+.aqua-btn::before,
+body.moly-aqua-day .nav-btn-play::before {
+  content: "";
+  position: absolute;
+  inset: 2px 6px auto 6px;
+  height: 46%;
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0.08) 100%);
+  pointer-events: none;
+}
+
+.aqua-btn-orange,
+body.moly-aqua-day .nav-btn-play {
+  background: linear-gradient(180deg, #ffab2e 0%, #f97316 54%, #ea580c 100%) !important;
+  color: #ffffff !important;
+  text-shadow: 0 1px 2px rgba(124, 45, 18, 0.7) !important;
+  box-shadow: 0 4px 0 #c2410c, 0 8px 18px rgba(234, 88, 12, 0.30) !important;
+}
+
+.aqua-btn-orange:hover,
+body.moly-aqua-day .nav-btn-play:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.aqua-btn-orange:active,
+body.moly-aqua-day .nav-btn-play:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #c2410c, 0 4px 10px rgba(234, 88, 12, 0.25) !important;
+}
+
+.aqua-btn-sky {
+  background: linear-gradient(180deg, #5cc8ff 0%, #0ea5e9 55%, #0284c7 100%) !important;
+  color: #ffffff !important;
+  text-shadow: 0 1px 2px rgba(12, 74, 110, 0.65) !important;
+  box-shadow: 0 4px 0 #0369a1, 0 8px 18px rgba(2, 132, 199, 0.26) !important;
+}
+
+.aqua-btn-sky:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.aqua-btn-sky:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #0369a1 !important;
+}
+
+.aqua-btn-green {
+  background: linear-gradient(180deg, #4ade80 0%, #10b981 55%, #059669 100%) !important;
+  color: #ffffff !important;
+  text-shadow: 0 1px 2px rgba(6, 78, 59, 0.65) !important;
+  box-shadow: 0 4px 0 #047857, 0 8px 18px rgba(5, 150, 105, 0.26) !important;
+}
+
+.aqua-btn-cream {
+  background: linear-gradient(180deg, #ffffff 0%, #fef3c7 100%) !important;
+  color: #7c2d12 !important;
+  border-color: #f59e0b !important;
+  box-shadow: 0 3px 0 #d97706, 0 6px 14px rgba(180, 83, 9, 0.16) !important;
+}
+
+/* ================= PORTAL LAYOUT (CHINESE 61.COM STYLE) ================= */
+.moly-portal-shell {
+  width: min(1100px, calc(100% - 24px));
+  margin: 6px auto 0 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+main#portal-main.moly-portal-shell {
+  margin: 10px auto 92px !important;
+}
+
+.aqua-notice-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 14px;
+  background: var(--aqua-glass-warm);
+  backdrop-filter: blur(var(--aqua-blur));
+  -webkit-backdrop-filter: blur(var(--aqua-blur));
+  border: 2px solid var(--aqua-border-gold);
+  border-radius: 999px;
+  box-shadow: var(--aqua-shadow);
+  font-size: 13px;
+  color: #5c2808;
+}
+
+.aqua-notice-tag {
+  flex-shrink: 0;
+  padding: 3px 12px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fb923c 0%, #ea580c 100%);
+  color: #fff;
+  font-weight: 800;
+  font-size: 12px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+.aqua-notice-text {
+  flex: 1 1 auto;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-weight: 600;
+}
+
+.aqua-notice-meta {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #0369a1;
+}
+
+/* Top Stage Grid: Showcase Banner (Left) + Quick Login Box (Right) */
+.portal-stage-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(290px, 1fr);
+  gap: 16px;
+  align-items: stretch;
+}
+
+.aqua-panel {
+  position: relative;
+  background: var(--aqua-glass);
+  backdrop-filter: blur(var(--aqua-blur)) saturate(160%);
+  -webkit-backdrop-filter: blur(var(--aqua-blur)) saturate(160%);
+  border: 2px solid var(--aqua-border-sky);
+  border-radius: 22px;
+  box-shadow: var(--aqua-shadow);
+  padding: 16px;
+}
+
+.aqua-panel-warm {
+  background: var(--aqua-glass-warm);
+  border-color: var(--aqua-border-gold);
+}
+
+.aqua-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+  border-bottom: 2px dashed rgba(56, 152, 226, 0.35);
+}
+
+.aqua-panel-warm .aqua-panel-header {
+  border-bottom-color: rgba(245, 158, 11, 0.35);
+}
+
+.portal-section-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 800;
+  color: #0e4170;
+  margin: 0;
+}
+
+.aqua-panel-warm .portal-section-title {
+  color: #7c2d12;
+}
+
+/* Banner Showcase */
+.portal-banner-card {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow: hidden;
+}
+
+.portal-banner-stage {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  aspect-ratio: 16 / 9;
+  background: #87d6ff;
+  box-shadow: 0 6px 18px rgba(14, 68, 118, 0.18);
+}
+
+.portal-banner-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.45s ease;
+  pointer-events: none;
+}
+
+.portal-banner-slide.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.portal-banner-slide img.portal-banner-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.portal-banner-cutouts {
+  position: absolute;
+  right: 16px;
+  bottom: 72px;
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.portal-banner-cutouts img {
+  width: auto !important;
+  height: auto !important;
+  max-height: 175px;
+  object-fit: contain !important;
+  filter: drop-shadow(0 8px 16px rgba(10, 44, 82, 0.35));
+}
+
+.portal-banner-cutouts img.cutout-side {
+  max-height: 108px;
+}
+
+.portal-banner-caption {
+  position: absolute;
+  inset: auto 12px 12px 12px;
+  z-index: 3;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.94) 0%, rgba(235, 248, 255, 0.88) 100%);
+  backdrop-filter: blur(10px);
+  border: 1.5px solid rgba(255, 255, 255, 0.98);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  box-shadow: 0 6px 18px rgba(14, 68, 118, 0.22);
+}
+
+.portal-banner-caption h2 {
+  font-family: "Baloo 2", sans-serif;
+  font-size: clamp(1rem, 1.8vw, 1.25rem);
+  color: #0c3b66;
+  margin: 0 0 2px 0;
+}
+
+.portal-banner-caption p {
+  font-size: 12.5px;
+  color: #365775;
+  margin: 0;
+}
+
+.portal-banner-dots {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 4px;
+}
+
+.banner-tab-pills {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.banner-tab-btn {
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(74, 178, 248, 0.5);
+  background: rgba(255, 255, 255, 0.78);
+  color: #164873;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.banner-tab-btn.active {
+  background: linear-gradient(180deg, #ffab2e 0%, #ea580c 100%);
+  color: #ffffff;
+  border-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(234, 88, 12, 0.28);
+}
+
+/* Quick Login Card (Right Side of Stage) */
+.portal-login-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.portal-guest-shortcuts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.portal-guest-shortcuts .aqua-btn {
+  padding: 8px 10px;
+  font-size: 12.5px;
+}
+
+.portal-submit-btn {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 14px;
+}
+
+.portal-login-msg {
+  margin-bottom: 8px;
+  padding: 7px 10px;
+  border-radius: 10px;
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+.portal-login-msg.is-ok {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #86efac;
+}
+
+.portal-login-msg.is-err {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fca5a5;
+}
+
+.portal-resident-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.portal-stat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.portal-stat-pill.pill-beans {
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fcd34d;
+}
+
+.portal-stat-pill.pill-vip {
+  background: linear-gradient(180deg, #a855f7, #7e22ce);
+  color: #ffffff;
+}
+
+.portal-btn-logout {
+  background: linear-gradient(180deg, #f87171 0%, #dc2626 100%);
+  color: #ffffff;
+  box-shadow: 0 3px 0 #991b1b;
+}
+
+.aqua-notice-marquee {
+  flex: 1 1 auto;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.aqua-notice-track {
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+  white-space: nowrap;
+  animation: aqua-ticker 36s linear infinite;
+}
+
+.aqua-notice-marquee:hover .aqua-notice-track {
+  animation-play-state: paused;
+}
+
+@keyframes aqua-ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.aqua-panel-link {
+  background: none;
+  border: none;
+  color: #0284c7;
+  font-size: 12.5px;
+  font-weight: 800;
+  cursor: pointer;
+  padding: 0;
+}
+
+.aqua-panel-link:hover {
+  color: #ea580c;
+  text-decoration: underline;
+}
+
+.portal-vip-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.portal-vip-row img.vip-wheel-img {
+  width: 66px;
+  height: 66px;
+  flex-shrink: 0;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 10px rgba(180, 83, 9, 0.22));
+}
+
+.portal-vip-desc {
+  font-size: 12.5px;
+  color: #5c2808;
+  line-height: 1.5;
+  margin: 0 0 8px 0;
+}
+
+.portal-lamu-banner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.portal-lamu-sprites {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.portal-lamu-sprites img {
+  height: 68px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 10px rgba(14, 68, 118, 0.18));
+}
+
+.portal-lamu-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.lamu-pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  border: 1.5px solid transparent;
+}
+
+.lamu-pill.pill-dark { background: #f3e8ff; color: #6b21a8; border-color: #d8b4fe; }
+.lamu-pill.pill-cosmic { background: #e0f2fe; color: #075985; border-color: #7dd3fc; }
+.lamu-pill.pill-holy { background: #fef3c7; color: #92400e; border-color: #fcd34d; }
+
+.portal-login-mascot-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1.5px solid rgba(255, 255, 255, 0.95);
+  border-radius: 14px;
+  padding: 8px 12px;
+}
+
+.portal-login-mascot-row img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 6px rgba(14, 68, 118, 0.18));
+}
+
+.aqua-field-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #6b3410;
+  margin-bottom: 4px;
+}
+
+body.moly-aqua-day .aqua-panel-warm input.aqua-input,
+.aqua-input {
+  width: 100%;
+  padding: 9px 12px !important;
+  border-radius: 12px !important;
+  border: 1.5px solid rgba(217, 119, 6, 0.45) !important;
+  background: rgba(255, 255, 255, 0.96) !important;
+  color: #1e293b !important;
+  font-size: 13.5px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  outline: none;
+  box-shadow: inset 0 2px 4px rgba(124, 45, 18, 0.06) !important;
+}
+
+body.moly-aqua-day .aqua-panel-warm input.aqua-input::placeholder,
+.aqua-input::placeholder {
+  color: #94a3b8 !important;
+}
+
+body.moly-aqua-day .aqua-panel-warm input.aqua-input:focus,
+.aqua-input:focus {
+  border-color: #ea580c !important;
+  background: #ffffff !important;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.20) !important;
+}
+
+.portal-login-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+  gap: 8px;
+}
+
+.portal-login-links a,
+.portal-login-links button {
+  background: none;
+  border: none;
+  color: #0369a1;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 12px;
+  text-decoration: none;
+  padding: 0;
+}
+
+.portal-login-links a:hover,
+.portal-login-links button:hover {
+  text-decoration: underline;
+  color: #ea580c;
+}
+
+/* Main 2-Column Body: Left Channels/Tools + Right Newspaper & Showcase */
+.portal-body-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 320px) minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.portal-sidebar,
+.portal-main-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+/* Glossy Game Tool Buttons with Authentic SWF PNGs */
+.game-channel-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.game-channel-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(226, 244, 255, 0.85) 100%);
+  border: 1.5px solid rgba(96, 179, 247, 0.55);
+  box-shadow: inset 0 2px 0 #fff, 0 4px 10px rgba(14, 68, 118, 0.08);
+  text-decoration: none;
+  color: #143b61;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.game-channel-btn:hover {
+  transform: translateY(-2px);
+  border-color: #f59e0b;
+  box-shadow: inset 0 2px 0 #fff, 0 8px 18px rgba(245, 158, 11, 0.18);
+}
+
+.game-channel-icon {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #fffbeb 0%, #fde68a 100%);
+  border: 1.5px solid rgba(245, 158, 11, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+
+.game-channel-icon img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.12));
+}
+
+.game-channel-info strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 800;
+  color: #0e3a63;
+}
+
+.game-channel-info span {
+  display: block;
+  font-size: 11.5px;
+  color: #486988;
+}
+
+/* News Tabs & List (Thời Báo Chuột Chũi) */
+.news-tabs-row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.news-tab-pill {
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(74, 178, 248, 0.45);
+  background: rgba(255, 255, 255, 0.72);
+  color: #1d4e7a;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.news-tab-pill.active {
+  background: linear-gradient(180deg, #38bdf8 0%, #0284c7 100%);
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+.portal-news-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.portal-news-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(125, 196, 248, 0.45);
+  cursor: pointer;
+  transition: background 0.18s ease, transform 0.18s ease;
+}
+
+.portal-news-item:hover {
+  background: #ffffff;
+  transform: translateX(2px);
+}
+
+.news-badge {
+  flex-shrink: 0;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.news-badge-hot { background: #fee2e2; color: #b91c1c; }
+.news-badge-event { background: #fef3c7; color: #b45309; }
+.news-badge-guide { background: #dcfce7; color: #15803d; }
+
+.portal-news-title {
+  flex: 1 1 auto;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #173b5e;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.portal-news-date {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #5b7b99;
+  flex-shrink: 0;
+}
+
+/* Authentic Game Showcase Strip (Lâu Đài, Đậu Đậu, Cộng Đồng) */
+.portal-feature-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.portal-feature-card {
+  background: rgba(255, 255, 255, 0.86);
+  border: 1.5px solid rgba(74, 178, 248, 0.45);
+  border-radius: 16px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.portal-feature-card:hover {
+  transform: translateY(-2px);
+  border-color: #f59e0b;
+}
+
+.portal-feature-card img {
+  height: 76px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 8px rgba(14, 68, 118, 0.16));
+}
+
+.portal-feature-card h4 {
+  font-family: "Baloo 2", sans-serif;
+  font-size: 15px;
+  color: #0e3a63;
+  margin: 0;
+}
+
+.portal-feature-card p {
+  font-size: 12px;
+  color: #4b6c8b;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Keep existing Modals crisp & high-contrast over bright backdrop */
+body.moly-aqua-day .modal-box,
+body.moly-aqua-play .modal-box {
+  background: rgba(15, 28, 48, 0.94) !important;
+  color: #f8fafc !important;
+  border: 2px solid rgba(96, 179, 247, 0.55) !important;
+  box-shadow: 0 24px 60px rgba(8, 25, 52, 0.55) !important;
+}
+
+body.moly-aqua-day footer {
+  background: rgba(255, 255, 255, 0.78) !important;
+  backdrop-filter: blur(12px);
+  border-top: 2px solid rgba(74, 178, 248, 0.45);
+  color: #365775 !important;
+}
+
+/* ================= AQUA PLAY VIEWPORT (play.html) ================= */
+body.moly-aqua-play .moly-brand-float {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(224, 244, 255, 0.82) 100%) !important;
+  border: 2px solid rgba(74, 178, 248, 0.65) !important;
+  box-shadow: 0 6px 18px rgba(14, 68, 118, 0.18), inset 0 1px 0 #fff !important;
+  opacity: 0.92;
+}
+
+body.moly-aqua-play.aqua-night .moly-brand-float {
+  background: rgba(15, 28, 48, 0.82) !important;
+  border-color: rgba(96, 179, 247, 0.4) !important;
+}
+
+body.moly-aqua-play .stage-container {
+  border: 4px solid rgba(255, 255, 255, 0.92) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 18px 44px rgba(14, 68, 118, 0.28), 0 0 0 2px rgba(245, 166, 35, 0.65) !important;
+  overflow: hidden;
+  background: #0f172a;
+}
+
+body.moly-aqua-play.aqua-night .stage-container {
+  border-color: rgba(148, 163, 184, 0.45) !important;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.65) !important;
+}
+
+body.moly-aqua-play .moly-smart-dock-pill {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(224, 244, 255, 0.84) 100%) !important;
+  border: 2px solid rgba(74, 178, 248, 0.65) !important;
+  box-shadow: 0 10px 26px rgba(14, 68, 118, 0.20), inset 0 1px 0 #fff !important;
+}
+
+body.moly-aqua-play.aqua-night .moly-smart-dock-pill {
+  background: rgba(15, 28, 48, 0.86) !important;
+  border-color: rgba(96, 179, 247, 0.4) !important;
+}
+
+body.moly-aqua-play .moly-smart-btn {
+  background: linear-gradient(180deg, #ffffff 0%, #dbeafe 100%) !important;
+  color: #15406b !important;
+  border: 1.5px solid rgba(59, 130, 246, 0.45) !important;
+  box-shadow: inset 0 1px 0 #fff, 0 2px 6px rgba(14, 68, 118, 0.12) !important;
+}
+
+body.moly-aqua-play .moly-smart-btn:hover {
+  background: linear-gradient(180deg, #fffbeb 0%, #fed7aa 100%) !important;
+  border-color: #f59e0b !important;
+}
+
+body.moly-aqua-day .moly-nav-icon {
+  width: 21px;
+  height: 21px;
+  vertical-align: -5px;
+  filter: drop-shadow(0 2px 3px rgba(14, 68, 118, 0.20));
+}
+
+body.moly-aqua-day .moly-dock-glass-icon {
+  width: 24px;
+  height: 24px;
+  vertical-align: -6px;
+}
+
+body.moly-aqua-play .moly-smart-icon {
+  width: 24px;
+  height: 24px;
+}
+
+body.moly-aqua-play.aqua-night .moly-smart-btn {
+  background: rgba(30, 41, 59, 0.9) !important;
+  color: #e2e8f0 !important;
+  border-color: rgba(148, 163, 184, 0.35) !important;
+}
+
+body.moly-aqua-play .loading-overlay {
+  background: linear-gradient(180deg, rgba(226, 246, 255, 0.96) 0%, rgba(190, 232, 255, 0.96) 100%) !important;
+  color: #103b65 !important;
+}
+
+body.moly-aqua-play .loading-overlay .loading-spinner {
+  border-color: rgba(59, 130, 246, 0.28) !important;
+  border-top-color: #f97316 !important;
+}
+
+body.moly-aqua-play .loading-overlay .loading-text {
+  color: #15406b !important;
+  font-weight: 700 !important;
+}
+
+body.moly-aqua-play.aqua-night .loading-overlay {
+  background: #111827 !important;
+  color: #f8fafc !important;
+}
+
+body.moly-aqua-play.aqua-night .loading-overlay .loading-text {
+  color: #cbd5e1 !important;
+}
+
+/* Mobile Dock Daylight Aqua Override */
+body.moly-aqua-day .moly-launcher-dock,
+body.moly-aqua-day .moly-mobile-topbar {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.94) 0%, rgba(226, 244, 255, 0.90) 100%) !important;
+  border-color: var(--aqua-border-sky) !important;
+  box-shadow: 0 -4px 20px rgba(14, 68, 118, 0.16) !important;
+}
+
+body.moly-aqua-day .moly-dock-btn-secondary {
+  background: linear-gradient(180deg, #ffffff 0%, #e0f2fe 100%) !important;
+  color: #15406b !important;
+  border: 1.5px solid rgba(74, 178, 248, 0.55) !important;
+}
+
+body.moly-aqua-day .moly-dock-btn-primary {
+  background: linear-gradient(180deg, #ffab2e 0%, #ea580c 100%) !important;
+  color: #ffffff !important;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 920px) {
+  .portal-stage-grid,
+  .portal-body-grid {
+    grid-template-columns: 1fr;
+  }
+  .portal-feature-strip {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  body.moly-aqua-day .navbar-container {
+    display: none !important;
+  }
+  .aqua-notice-bar {
+    border-radius: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    gap: 6px 10px;
+    padding: 9px 12px;
+    margin-top: 6px;
+  }
+  .aqua-notice-tag {
+    order: 1;
+  }
+  .aqua-notice-meta {
+    order: 2;
+    justify-content: center;
+  }
+  .aqua-notice-marquee {
+    order: 3;
+    flex: 1 0 100%;
+    text-align: center;
+  }
+  .moly-portal-shell {
+    width: calc(100% - 16px);
+    margin: 4px auto 0 !important;
+  }
+  main#portal-main.moly-portal-shell {
+    margin: 8px auto 86px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .portal-banner-stage {
+    aspect-ratio: 16 / 10;
+  }
+  .portal-banner-cutouts {
+    bottom: 6px;
+    right: 8px;
+  }
+  .portal-banner-cutouts img {
+    max-height: 98px;
+  }
+  .portal-banner-cutouts img.cutout-side {
+    max-height: 64px;
+  }
+  .portal-banner-caption {
+    position: relative;
+    inset: auto;
+    margin-top: 8px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+    padding: 12px;
+  }
+  .portal-banner-caption a.aqua-btn,
+  .portal-banner-caption button.aqua-btn {
+    width: 100%;
+    max-width: 240px;
+    margin: 2px auto 0;
+  }
+  .portal-banner-dots {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-align: center;
+  }
+  .banner-tab-pills {
+    justify-content: center;
+  }
+  .aqua-panel-header {
+    justify-content: center;
+    text-align: center;
+    gap: 8px;
+  }
+  .news-tabs-row {
+    justify-content: center;
+    width: 100%;
+  }
+  .portal-vip-row {
+    flex-direction: column;
+    text-align: center;
+  }
+  .portal-banner-slide {
+    position: relative;
+    display: none;
+  }
+  .portal-banner-slide.active {
+    display: block;
+  }
+  .portal-banner-stage {
+    aspect-ratio: auto;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+  }
+  .portal-banner-slide img.portal-banner-bg {
+    aspect-ratio: 16 / 9;
+    border-radius: 14px;
+    border: 2px solid rgba(255, 255, 255, 0.9);
+  }
+  .portal-banner-cutouts {
+    bottom: auto;
+    top: 86px;
+  }
+}

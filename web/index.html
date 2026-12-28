@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Moly - Thế Giới Chuột Chũi VN | Cổng Game Tuổi Thơ</title>
   <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
   <script src="/js/moly-audio.js"></script>
-  <script src="/js/moly-ambient.js"></script>
   <script src="/js/moly-dock.js"></script>
   <script src="/js/moly-notify.js"></script>
   <style>
@@ -754,8 +756,9 @@
     }
   </style>
   <link rel="stylesheet" href="/css/moly-theme-2.0.css?v=2.6">
+  <link rel="stylesheet" href="/css/moly-aqua-portal.css?v=1.0">
 </head>
-<body>
+<body class="moly-aqua-day">
 
   <!-- Mobile Sticky Topbar (Tối ưu riêng cho điện thoại di động, thanh dock làm điều khiển chính) -->
   <div class="moly-mobile-topbar">
@@ -764,7 +767,7 @@
     </a>
     <div class="moly-topbar-right">
       <span class="moly-topbar-online" id="topbar-live-online">● Online: 1,280+</span>
-      <button type="button" class="moly-topbar-btn" onclick="handleMobileUserBtnClick(event)" id="btn-topbar-user" aria-label="Tài Khoản Cư Dân" title="Tài Khoản"><img src="/assets/icons/glass-user.svg" style="width: 20px; height: 20px; display: block;" alt=""></button>
+      <button type="button" class="moly-topbar-btn" onclick="handleMobileUserBtnClick(event)" id="btn-topbar-user" aria-label="Tài Khoản Cư Dân" title="Tài Khoản"><img src="/assets/icons/game-user.png" style="width: 20px; height: 20px; display: block;" alt=""></button>
     </div>
   </div>
 
@@ -777,36 +780,36 @@
       </a>
 
       <nav class="nav-menu">
-        <a href="/" class="nav-link-btn"><img src="/assets/icons/glass-home.svg" class="moly-nav-icon" alt=""> Trang Chủ</a>
+        <a href="/" class="nav-link-btn"><img src="/assets/icons/game-home.png" class="moly-nav-icon" alt=""> Trang Chủ</a>
 
         <!-- Tiện Ích Dropdown -->
         <div class="nav-dropdown">
-          <button class="nav-dropdown-btn" type="button"><img src="/assets/icons/glass-tools.svg" class="moly-nav-icon" alt=""> Tiện Ích <span class="caret">▾</span></button>
+          <button class="nav-dropdown-btn" type="button"><img src="/assets/icons/game-tools.png" class="moly-nav-icon" alt=""> Tiện Ích <span class="caret">▾</span></button>
           <div class="dropdown-menu">
-            <a href="javascript:void(0)" onclick="openLeaderboardModal()" class="dropdown-item">🏆 Bảng Xếp Hạng Cư Dân</a>
-            <a href="javascript:void(0)" onclick="openNewspaperModal()" class="dropdown-item">📰 Thời Báo Moly (Số 128)</a>
-            <a href="javascript:void(0)" onclick="openSmcModal()" class="dropdown-item">🛡️ Cẩm Nang Hiệp Sĩ SMC</a>
-            <a href="javascript:void(0)" onclick="openGiftcodeModal()" class="dropdown-item">🎁 Nhập Giftcode</a>
-            <a href="javascript:void(0)" onclick="openSuperLamuModal()" class="dropdown-item">🐾 Đậu Đậu Siêu Cấp</a>
-            <a href="javascript:void(0)" onclick="openKingdomInfoModal()" class="dropdown-item">🗺️ 257 Bản Đồ Vương Quốc</a>
-            <a href="javascript:void(0)" onclick="openFaqModal()" class="dropdown-item">❓ Cẩm Nang &amp; FAQ</a>
+            <a href="javascript:void(0)" onclick="openLeaderboardModal()" class="dropdown-item"><img src="/assets/icons/game-trophy.png" class="moly-ui-ico" alt=""> Bảng Xếp Hạng Cư Dân</a>
+            <a href="javascript:void(0)" onclick="openNewspaperModal()" class="dropdown-item"><img src="/assets/icons/game-news.png" class="moly-ui-ico" alt=""> Thời Báo Moly (Số 128)</a>
+            <a href="javascript:void(0)" onclick="openSmcModal()" class="dropdown-item"><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""> Cẩm Nang Hiệp Sĩ SMC</a>
+            <a href="javascript:void(0)" onclick="openGiftcodeModal()" class="dropdown-item"><img src="/assets/icons/game-gift.png" class="moly-ui-ico" alt=""> Nhập Giftcode</a>
+            <a href="javascript:void(0)" onclick="openSuperLamuModal()" class="dropdown-item"><img src="/assets/icons/game-lamu.png" class="moly-ui-ico" alt=""> Đậu Đậu Siêu Cấp</a>
+            <a href="javascript:void(0)" onclick="openKingdomInfoModal()" class="dropdown-item"><img src="/assets/icons/game-map.png" class="moly-ui-ico" alt=""> 257 Bản Đồ Vương Quốc</a>
+            <a href="javascript:void(0)" onclick="openFaqModal()" class="dropdown-item"><img src="/assets/icons/game-faq.png" class="moly-ui-ico" alt=""> Cẩm Nang &amp; FAQ</a>
           </div>
         </div>
 
         <!-- Tin Tức -->
-        <a href="javascript:void(0)" onclick="openNewsModal()" class="nav-link-btn"><img src="/assets/icons/glass-news.svg" class="moly-nav-icon" alt=""> Tin Tức</a>
+        <a href="javascript:void(0)" onclick="openNewsModal()" class="nav-link-btn"><img src="/assets/icons/game-news.png" class="moly-nav-icon" alt=""> Tin Tức</a>
 
         <!-- Tải Về Dropdown -->
         <div class="nav-dropdown">
-          <button class="nav-dropdown-btn" type="button"><img src="/assets/icons/glass-download.svg" class="moly-nav-icon" alt=""> Tải Về <span class="caret">▾</span></button>
+          <button class="nav-dropdown-btn" type="button"><img src="/assets/icons/game-download.png" class="moly-nav-icon" alt=""> Tải Về <span class="caret">▾</span></button>
           <div class="dropdown-menu">
-            <a href="/download/Moly-The-Gioi-Chuot-Chui.apk" class="dropdown-item" download="Moly Thế Giới Chuột chũi.apk">📱 Bản Android (APK - 15 MB)</a>
-            <a href="/download/Moly-The-Gioi-Chuot-Chui.zip" class="dropdown-item" download="Moly Thế Giới Chuột chũi.zip">💻 Bản Windows (PC - 243 MB)</a>
+            <a href="/download/Moly-The-Gioi-Chuot-Chui.apk" class="dropdown-item" download="Moly Thế Giới Chuột chũi.apk"><img src="/assets/icons/game-android.png" class="moly-ui-ico" alt=""> Bản Android (APK - 15 MB)</a>
+            <a href="/download/Moly-The-Gioi-Chuot-Chui.zip" class="dropdown-item" download="Moly Thế Giới Chuột chũi.zip"><img src="/assets/icons/game-pc.png" class="moly-ui-ico" alt=""> Bản Windows (PC - 243 MB)</a>
           </div>
         </div>
 
         <!-- Nút Chơi Ngay (Nằm bên khung chính cạnh Tải Về) -->
-        <a href="/play.html" class="nav-btn-play"><img src="/assets/icons/glass-game.svg" class="moly-nav-icon" alt=""> Chơi Ngay</a>
+        <a href="/play.html" class="nav-btn-play"><img src="/assets/icons/game-game.png" class="moly-nav-icon" alt=""> Chơi Ngay</a>
       </nav>
     </div>
 
@@ -814,17 +817,17 @@
     <div class="navbar-aux">
       <!-- Tài Khoản Dropdown -->
       <div class="nav-dropdown" id="nav-aux-account">
-        <button class="nav-dropdown-btn" id="nav-btn-account" type="button"><img src="/assets/icons/glass-user.svg" class="moly-nav-icon" alt=""> Tài Khoản <span class="caret">▾</span></button>
+        <button class="nav-dropdown-btn" id="nav-btn-account" type="button"><img src="/assets/icons/game-user.png" class="moly-nav-icon" alt=""> Tài Khoản <span class="caret">▾</span></button>
         <div class="dropdown-menu dropdown-menu-right" id="dropdown-account-menu">
-          <a href="/profile.html" id="dd-account-profile" class="dropdown-item" style="color: #38bdf8; font-weight: 700; display: none;">👤 Xem Hồ Sơ &amp; Quản Lý Cư Dân</a>
-          <a href="javascript:void(0)" onclick="openLoginTab()" id="dd-account-login" class="dropdown-item">🔑 Đăng Nhập</a>
-          <a href="javascript:void(0)" onclick="openRegisterTab()" id="dd-account-reg" class="dropdown-item">➕ Đăng Ký Tài Khoản</a>
-          <a href="javascript:void(0)" onclick="openDashboardTab()" id="dd-account-dash" class="dropdown-item" style="display: none;">⚙️ Cài Đặt Nhanh</a>
-          <a href="javascript:void(0)" onclick="openLookupModal()" class="dropdown-item">🔍 Tra Cứu Nhân Vật</a>
-          <a href="javascript:void(0)" onclick="openForgotTab()" class="dropdown-item" style="color: #38bdf8;">🔒 Lấy Lại Mật Khẩu (OTP Gmail)</a>
+          <a href="/profile.html" id="dd-account-profile" class="dropdown-item" style="color: #38bdf8; font-weight: 700; display: none;"><img src="/assets/icons/game-user.png" class="moly-ui-ico" alt=""> Xem Hồ Sơ &amp; Quản Lý Cư Dân</a>
+          <a href="javascript:void(0)" onclick="openLoginTab()" id="dd-account-login" class="dropdown-item"><img src="/assets/icons/game-key.png" class="moly-ui-ico" alt=""> Đăng Nhập</a>
+          <a href="javascript:void(0)" onclick="openRegisterTab()" id="dd-account-reg" class="dropdown-item"><img src="/assets/icons/game-plus.png" class="moly-ui-ico" alt=""> Đăng Ký Tài Khoản</a>
+          <a href="javascript:void(0)" onclick="openDashboardTab()" id="dd-account-dash" class="dropdown-item" style="display: none;"><img src="/assets/icons/game-tools.png" class="moly-ui-ico" alt=""> Cài Đặt Nhanh</a>
+          <a href="javascript:void(0)" onclick="openLookupModal()" class="dropdown-item"><img src="/assets/icons/game-search.png" class="moly-ui-ico" alt=""> Tra Cứu Nhân Vật</a>
+          <a href="javascript:void(0)" onclick="openForgotTab()" class="dropdown-item" style="color: #38bdf8;"><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""> Lấy Lại Mật Khẩu (OTP Gmail)</a>
           <div class="dropdown-divider"></div>
-          <a href="javascript:void(0)" onclick="openRechargeTab()" class="dropdown-item" style="color: #f59e0b; font-weight: 700;">💎 Mua Đậu &amp; Hội Viên</a>
-          <a href="javascript:void(0)" onclick="handleWebLogout()" id="dd-account-logout" class="dropdown-item" style="display: none; color: #ef4444;">🚪 Đăng Xuất</a>
+          <a href="javascript:void(0)" onclick="openRechargeTab()" class="dropdown-item" style="color: #f59e0b; font-weight: 700;"><img src="/assets/icons/game-diamond.png" class="moly-ui-ico" alt=""> Mua Đậu &amp; Hội Viên</a>
+          <a href="javascript:void(0)" onclick="handleWebLogout()" id="dd-account-logout" class="dropdown-item" style="display: none; color: #ef4444;"><img src="/assets/icons/game-logout.png" class="moly-ui-ico" alt=""> Đăng Xuất</a>
         </div>
       </div>
 
@@ -835,229 +838,277 @@
     </div>
   </header>
 
-  <!-- Floating Marquee Server Ticker Strip (Chạy chữ liên tục từ phải sang trái) -->
-  <div class="moly-ticker-container">
-    <div class="moly-ticker-badge">⚡ BẢN TIN VƯƠNG QUỐC</div>
-    <div class="moly-ticker-track-wrapper">
-      <div class="moly-ticker-track">
-        <div class="moly-ticker-item">
-          <span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #10b981; box-shadow: 0 0 8px #10b981;"></span>
-          <span><strong>Máy Chủ Vương Quốc 1:</strong> <span class="accent-green">Hoạt Động Hoàn Hảo (Ping: 18ms • 99.9% Ổn định)</span></span>
+  <!-- Thanh Thông Báo Bảng Tin Vương Quốc -->
+  <div class="moly-portal-shell">
+    <div class="aqua-notice-bar">
+      <span class="aqua-notice-tag">BẢN TIN VƯƠNG QUỐC</span>
+      <div class="aqua-notice-marquee">
+        <div class="aqua-notice-track">
+          <span>🟢 <strong>Máy Chủ Vương Quốc 1:</strong> Hoạt động ổn định (Ping 18ms • Đồng bộ Web / APK / PC)</span>
+          <span><img src="/assets/icons/game-gift.png" class="moly-ui-ico" alt=""> Giftcode Tân Thủ: <strong style="color: #b45309;">MOLYCHUOTCHUI</strong> (100 Đậu Vàng &amp; Set Nông Dân)</span>
+          <span><img src="/assets/icons/game-lamu.png" class="moly-ui-ico" alt=""> Sự Kiện: Viện Nghiên Cứu Đậu Đậu Siêu Cấp 5 Hệ Tiến Hóa</span>
+          <span><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""> Hiệp Sĩ SMC: Kỳ Thi Tuyển Chọn Dũng Sĩ Bảo Vệ Vương Quốc</span>
+          <span>🟢 <strong>Máy Chủ Vương Quốc 1:</strong> Hoạt động ổn định (Ping 18ms • Đồng bộ Web / APK / PC)</span>
+          <span><img src="/assets/icons/game-gift.png" class="moly-ui-ico" alt=""> Giftcode Tân Thủ: <strong style="color: #b45309;">MOLYCHUOTCHUI</strong> (100 Đậu Vàng &amp; Set Nông Dân)</span>
         </div>
-        <div class="moly-ticker-item">
-          <span>👥 Cư Dân Online: <strong id="live-ccu" class="accent-gold">1,280+</strong></span>
-        </div>
-        <div class="moly-ticker-item">
-          <span>🎁 Mã Giftcode Mới: <strong class="accent-gold">MOLYCHUOTCHUI</strong> (Tặng 100 Đậu Vàng &amp; Set Nông Dân)</span>
-        </div>
-        <div class="moly-ticker-item">
-          <span>🐾 Sự Kiện: <strong class="accent-cyan">Viện Nghiên Cứu Đậu Đậu Siêu Cấp 5 Hệ Tiến Hóa</strong></span>
-        </div>
-        <div class="moly-ticker-item">
-          <span>🛡️ Hiệp Sĩ SMC: <strong style="color: #c084fc;">Kỳ Thi Tuyển Chọn Dũng Sĩ Bảo Vệ Vương Quốc</strong></span>
-        </div>
-        <div class="moly-ticker-item">
-          <span>💎 Nạp Đậu Tự Động: <strong class="accent-gold">Quét QR VietQR / ZaloPay nhận Đậu sau 3 giây!</strong></span>
-        </div>
-
-        <!-- Clone cho vòng lặp vô tận mượt mà -->
-        <div class="moly-ticker-item">
-          <span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #10b981; box-shadow: 0 0 8px #10b981;"></span>
-          <span><strong>Máy Chủ Vương Quốc 1:</strong> <span class="accent-green">Hoạt Động Hoàn Hảo (Ping: 18ms • 99.9% Ổn định)</span></span>
-        </div>
-        <div class="moly-ticker-item">
-          <span>👥 Cư Dân Online: <strong class="accent-gold">1,280+</strong></span>
-        </div>
-        <div class="moly-ticker-item">
-          <span>🎁 Mã Giftcode Mới: <strong class="accent-gold">MOLYCHUOTCHUI</strong> (Tặng 100 Đậu Vàng &amp; Set Nông Dân)</span>
-        </div>
-        <div class="moly-ticker-item">
-          <span>🐾 Sự Kiện: <strong class="accent-cyan">Viện Nghiên Cứu Đậu Đậu Siêu Cấp 5 Hệ Tiến Hóa</strong></span>
-        </div>
-        <div class="moly-ticker-item">
-          <span>🛡️ Hiệp Sĩ SMC: <strong style="color: #c084fc;">Kỳ Thi Tuyển Chọn Dũng Sĩ Bảo Vệ Vương Quốc</strong></span>
-        </div>
-        <div class="moly-ticker-item">
-          <span>💎 Nạp Đậu Tự Động: <strong class="accent-gold">Quét QR VietQR / ZaloPay nhận Đậu sau 3 giây!</strong></span>
-        </div>
+      </div>
+      <div class="aqua-notice-meta">
+        <span><img src="/assets/icons/game-users.png" class="moly-ui-ico" alt=""> Online: <strong id="live-ccu">1,280+</strong></span>
       </div>
     </div>
   </div>
 
-
-  <!-- Hero Section -->
-  <main class="hero">
-    <div class="hero-badge">🌟 TUỔI THƠ TRỞ LẠI - TRẢI NGHIỆM ĐA NỀN TẢNG 🌟</div>
-    <h1 class="hero-title">MOLY - THẾ GIỚI CHUỘT CHŨI</h1>
-    <p class="hero-desc">
-      Hồi sinh trọn vẹn Vương Quốc Chuột Chũi huyền thoại tuổi thơ 2008 – 2015! Khám phá 257 bản đồ thần tiên, nuôi dưỡng bé Đậu Đậu Siêu Cấp 5 hệ tiến hóa,
-      chinh phục Huy Hiệu Hiệp Sĩ SMC và so tài với 252 câu đố Minigame thuần Việt văn minh cùng hàng ngàn cư dân.
-    </p>
-
-    <!-- 3 Lựa Chọn Trải Nghiệm -->
-    <div class="cta-container">
-      <a href="/play.html" class="btn btn-web">
-        <span>🎮 CHƠI NGAY TRÊN WEB</span>
-      </a>
-      <a href="/download/Moly-The-Gioi-Chuot-Chui.apk" class="btn btn-android" download="Moly Thế Giới Chuột chũi.apk">
-        <span>📱 TẢI BẢN ANDROID (15 MB)</span>
-      </a>
-      <a href="/download/Moly-The-Gioi-Chuot-Chui.zip" class="btn btn-desktop" download="Moly Thế Giới Chuột chũi.zip">
-        <span>💻 TẢI BẢN MÁY TÍNH (243 MB)</span>
-      </a>
-    </div>
-
-    <!-- Quick Action Bar -->
-    <div class="quick-actions-bar" id="quick-actions-bar">
-      <!-- Guest View -->
-      <div id="qa-guest-view" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; width: 100%; gap: 14px;">
-        <div style="text-align: left;">
-          <h3 style="font-size: 16px; color: #1e3a8a; margin-bottom: 4px;">⚡ Chức Năng Cư Dân Trên Web</h3>
-          <p style="margin: 0; font-size: 13px; color: #475569;">Đăng ký tài khoản (ID ngẫu nhiên), đăng nhập quản lý thông tin, đổi mật khẩu và kích hoạt Hội Viên VIP 19 bảo lưu điểm vĩnh viễn.</p>
-        </div>
-        <div class="quick-btn-group">
-          <button class="btn btn-web" style="padding: 9px 18px; font-size: 13px;" onclick="openRegisterTab()">➕ Tạo Tài Khoản Mới</button>
-          <button class="btn btn-desktop" style="padding: 9px 18px; font-size: 13px;" onclick="openLoginTab()">🔑 Đăng Nhập</button>
-          <button class="btn" style="background: #10b981; color: #fff; padding: 9px 18px; font-size: 13px;" onclick="openRechargeTab()">💎 Mua Đậu &amp; Hội Viên</button>
-          <button class="btn" style="background: #7c3aed; color: #fff; padding: 9px 18px; font-size: 13px;" onclick="openGiftcodeModal()">🎁 Nhập Giftcode</button>
-        </div>
-      </div>
-
-      <!-- Logged In View -->
-      <div id="qa-logged-view" style="display: none; align-items: center; justify-content: space-between; flex-wrap: wrap; width: 100%; gap: 14px;">
-        <div style="text-align: left;">
-          <h3 style="font-size: 16px; color: #047857; margin-bottom: 4px;">👑 Chào mừng trở lại, <span id="qa-fullname" style="color: #0284c7;">-</span> (@<span id="qa-username">-</span>)!</h3>
-          <p style="margin: 0; font-size: 13px; color: #475569;">
-            ID Moly: <strong id="qa-uid" style="color: #d97706;">-</strong> &bull;
-            Đậu Vàng: <strong id="qa-beans" style="color: #ca8a04;">0</strong> &bull;
-            <span id="qa-vip" class="badge" style="background: #7c3aed; color: #fff; padding: 2px 7px; border-radius: 4px;">VIP 1</span> &bull;
-            Trạng thái: <span style="color: #059669; font-weight: bold;">Đã Đăng Nhập Phiên Web</span>
-          </p>
-        </div>
-        <div class="quick-btn-group">
-          <a href="/play.html" class="btn btn-web" style="padding: 9px 18px; font-size: 13px;">🎮 Chơi Ngay (Ủy Quyền 1-Click)</a>
-          <button class="btn" style="background: #10b981; color: #fff; padding: 9px 18px; font-size: 13px;" onclick="openRechargeTab()">💎 Mua Đậu &amp; Hội Viên</button>
-          <button class="btn btn-desktop" style="padding: 9px 18px; font-size: 13px;" onclick="openDashboardTab()">👤 Quản Lý Hồ Sơ</button>
-          <button class="btn" style="background: #dc2626; color: #fff; padding: 9px 18px; font-size: 13px;" onclick="handleWebLogout()">🚪 Đăng Xuất</button>
-        </div>
-      </div>
-    </div>
-
-    <!-- So sánh 3 phương thức chơi -->
-    <section class="comparison-grid">
-      <!-- Cột 1: Chơi Trên Web -->
-      <div class="card">
-        <span class="card-tag">Tiện Lợi</span>
-        <div class="card-header">
-          <div class="card-icon" style="background: #fff7ed; color: #ea580c;">🌐</div>
-          <div>
-            <h3 class="card-title">Chơi Ngay Trên Web</h3>
-            <p style="font-size: 13px; color: #6b7280;">Dành cho Máy tính / Laptop</p>
-          </div>
-        </div>
-        <ul class="card-features">
-          <li><span class="check-mark">✓</span> Không cần cài đặt bất kỳ phần mềm nào, mở Chrome/Edge là vào game ngay.</li>
-          <li><span class="check-mark">✓</span> Khung chơi chuyên nghiệp, hỗ trợ mở Toàn Màn Hình sắc nét và chuyển đổi tỉ lệ.</li>
-          <li><span class="check-mark">✓</span> Công nghệ Flash Ruffle WebAssembly thế hệ mới mượt mà, tự lưu cache.</li>
-        </ul>
-        <div class="card-action">
-          <a href="/play.html" class="card-btn" style="background: #ffedd5; color: #c2410c;">Chơi Ngay &rarr;</a>
-        </div>
-      </div>
-
-      <!-- Cột 2: Bản Android (APK) -->
-      <div class="card">
-        <span class="card-tag tag-android">Mới Ra Mắt</span>
-        <div class="card-header">
-          <div class="card-icon" style="background: #ecfdf5; color: #059669;">📱</div>
-          <div>
-            <h3 class="card-title">Bản Di Động (APK)</h3>
-            <p style="font-size: 13px; color: #6b7280;">Điện thoại & Máy tính bảng</p>
-          </div>
-        </div>
-        <ul class="card-features">
-          <li><span class="check-mark">✓</span> Cài đặt 1-chạm tệp APK cực nhẹ (chỉ 15 MB), có icon game trên màn hình.</li>
-          <li><span class="check-mark">✓</span> Tối ưu thao tác chạm cảm ứng (Touch), tự động xoay ngang toàn màn hình.</li>
-          <li><span class="check-mark">✓</span> Chơi mọi lúc mọi nơi trên điện thoại, nằm thư giãn dạo quanh thế giới Moly.</li>
-        </ul>
-        <div class="card-action">
-          <a href="/download/Moly-The-Gioi-Chuot-Chui.apk" class="card-btn" style="background: #d1fae5; color: #047857;" download="Moly Thế Giới Chuột chũi.apk">Tải File APK (15 MB) &rarr;</a>
-        </div>
-      </div>
-
-      <!-- Cột 3: Bản Desktop PC -->
-      <div class="card">
-        <span class="card-tag tag-desktop">Moly Thế Giới Chuột Chũi.exe</span>
-        <div class="card-header">
-          <div class="card-icon" style="background: #eff6ff; color: #2563eb;">💻</div>
-          <div>
-            <h3 class="card-title">Bản Máy Tính PC (.EXE)</h3>
-            <p style="font-size: 13px; color: #6b7280;">Bản Cài Đặt Độc Lập Chuẩn 60 FPS</p>
-          </div>
-        </div>
-        <ul class="card-features">
-          <li><span class="check-mark">✓</span> Tải sẵn 257 bản đồ offline, chuyển map tức thì 0 giây, 60 FPS mượt mà.</li>
-          <li><span class="check-mark">✓</span> Mở trực tiếp <strong>Moly Thế Giới Chuột Chũi.exe</strong> để chơi ngay, không cần cài đặt.</li>
-          <li><span class="check-mark">✓</span> Hỗ trợ đăng nhập linh hoạt bằng: Tên tài khoản, Gmail hoặc Mã ID Moly.</li>
-        </ul>
-        <div class="card-action">
-          <a href="/download/Moly-The-Gioi-Chuot-Chui.zip" class="card-btn" style="background: #dbeafe; color: #1d4ed8; font-weight: 700;" download="Moly Thế Giới Chuột chũi.zip">Tải Bản PC .exe (243 MB) &rarr;</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Đậu Đậu Siêu Cấp Đa Chủng Loại & Hệ Thống VIP 19 Cấp -->
-    <section class="benefits-box" style="border-color: rgba(168, 85, 247, 0.4); background: linear-gradient(180deg, #1e1b4b 0%, #0f172a 100%); color: #fff;">
-      <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 15px; margin-bottom: 20px;">
-        <div style="text-align: left;">
-          <span style="background: rgba(168, 85, 247, 0.25); color: #c084fc; font-weight: 800; font-size: 12px; padding: 4px 12px; border-radius: 20px; text-transform: uppercase;">Phiên Bản Đột Phá 2026</span>
-          <h3 class="benefits-title" style="margin-top: 8px; margin-bottom: 6px; text-align: left; color: #f8fafc;">🐾 ĐẬU ĐẬU SIÊU CẤP ĐA CHỦNG LOẠI &amp; HỘI VIÊN VIP 19</h3>
-          <p style="color: #94a3b8; font-size: 14px; margin: 0;">Khám phá các chủng loài Đậu Đậu huyền thoại độc quyền và cơ chế tích lũy bảo lưu điểm bền vững.</p>
-        </div>
-        <button class="btn btn-web" style="padding: 10px 20px; font-size: 13px;" onclick="openSuperLamuModal()">Khám Phá Viện Nghiên Cứu &rarr;</button>
-      </div>
-
-      <!-- Banner Game Gốc Chân Thực Từ SWF -->
-      <div style="position: relative; border-radius: 16px; overflow: hidden; margin-bottom: 25px; border: 1px solid rgba(168, 85, 247, 0.35); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4); background: #0b0f19;">
-        <img src="/assets/game_bg_superlamu.jpg" alt="Thánh Địa Đậu Đậu Siêu Cấp" style="width: 100%; max-height: 380px; object-fit: cover; opacity: 0.65; display: block;">
-        <div style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(15, 23, 42, 0.92) 0%, rgba(15, 23, 42, 0.5) 55%, rgba(15, 23, 42, 0.85) 100%); display: flex; align-items: center; justify-content: space-between; padding: 24px 36px; flex-wrap: wrap; gap: 20px;">
-          <div style="max-width: 520px; text-align: left;">
-            <span style="background: #f59e0b; color: #000; font-weight: 800; font-size: 11px; padding: 4px 10px; border-radius: 20px; text-transform: uppercase;">Đồ Họa Chuẩn Game Gốc</span>
-            <h2 style="font-size: 24px; font-weight: 900; color: #fde047; margin: 8px 0 6px 0; text-shadow: 0 2px 8px rgba(0,0,0,0.8);">BÉ ĐẬU ĐẬU SIÊU CẤP ĐỒNG HÀNH</h2>
-            <p style="font-size: 13px; color: #e2e8f0; line-height: 1.6; margin-bottom: 14px;">
-              Đậu Đậu Siêu Cấp là người bạn trung thành nhất của mọi chú Chuột Chũi. Tự do lựa chọn tiến hóa giữa <strong>Hắc Ám, Vũ Trụ, Thần Thoại</strong> cùng các chủng loài độc đáo với tiến trình phát triển và ngoại hình riêng biệt!
-            </p>
-            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-              <button type="button" class="btn btn-web" style="padding: 8px 16px; font-size: 12px;" onclick="openSuperLamuModal()">🐾 Vào Viện Nghiên Cứu</button>
-              <button type="button" class="btn btn-desktop" style="padding: 8px 16px; font-size: 12px;" onclick="openRechargeTab()">💎 Cửa Hàng Đậu Vàng</button>
+  <!-- Cổng Game Phong Cách Cổ Điển Mole's World (2 Cột Cân Đối) -->
+  <main class="moly-portal-shell" id="portal-main">
+    <!-- Hàng 1: Banner Thế Giới Game (Trái) + Khung Đăng Nhập Cư Dân (Phải) -->
+    <section class="portal-stage-grid">
+      <!-- Banner Slide Chính 16:9 -->
+      <div class="aqua-panel portal-banner-card" id="portal-banner-card">
+        <div class="portal-banner-stage" id="portal-slides-track">
+          <!-- Slide 0: Lâu Đài Moly -->
+          <div class="portal-banner-slide active" data-slide="0">
+            <img src="/assets/game_ui/preview_castle.jpg" alt="Lâu Đài Vương Quốc Moly" class="portal-banner-bg">
+            <div class="portal-banner-cutouts">
+              <img src="/assets/game_ui/mole_mascot.png" alt="Chuột Chũi Moly">
+              <img src="/assets/game_ui/red_lamu.png" alt="Đậu Đậu Đỏ" class="cutout-side">
+            </div>
+            <div class="portal-banner-caption">
+              <div>
+                <h1 style="font-family: 'Baloo 2', sans-serif; font-size: clamp(1rem, 1.8vw, 1.28rem); margin: 0 0 2px 0;">MOLY - THẾ GIỚI CHUỘT CHŨI VN</h1>
+                <p>Khám phá 257 bản đồ tuổi thơ, nuôi Bé Đậu Đậu và làm nhiệm vụ Hiệp Sĩ SMC.</p>
+              </div>
+              <a href="/play.html" class="aqua-btn aqua-btn-orange" style="flex-shrink: 0;"><img src="/assets/icons/game-game.png" class="moly-ui-ico" alt=""> VÀO GAME</a>
             </div>
           </div>
-          <div style="text-align: center;">
-            <img src="/assets/super_lamu_features.png" alt="Đậu Đậu Siêu Cấp Vương Giả" style="max-height: 240px; width: auto; filter: drop-shadow(0 8px 24px rgba(245, 158, 11, 0.5));">
+
+          <!-- Slide 1: Quảng Trường & Đa Nền Tảng -->
+          <div class="portal-banner-slide" data-slide="1">
+            <img src="/assets/game_ui/preview_kingdom.jpg" alt="Quảng Trường Khởi Đầu Moly" class="portal-banner-bg">
+            <div class="portal-banner-cutouts">
+              <img src="/assets/game_ui/yellow_lamu.png" alt="Đậu Đậu Vàng">
+            </div>
+            <div class="portal-banner-caption">
+              <div>
+                <h2>ĐỒNG BỘ WEB • ANDROID • PC</h2>
+                <p>Chung 1 tài khoản — giữ nguyên Đậu Vàng, Nhà Cửa và Đậu Đậu mọi nền tảng.</p>
+              </div>
+              <a href="/download/Moly-The-Gioi-Chuot-Chui.apk" class="aqua-btn aqua-btn-green" style="flex-shrink: 0;" download="Moly Thế Giới Chuột chũi.apk"><img src="/assets/icons/game-android.png" class="moly-ui-ico" alt=""> TẢI APK</a>
+            </div>
+          </div>
+
+          <!-- Slide 2: Viện Nghiên Cứu Đậu Đậu Siêu Cấp -->
+          <div class="portal-banner-slide" data-slide="2">
+            <img src="/assets/game_bg_superlamu.jpg" alt="Thánh Địa Đậu Đậu Siêu Cấp" class="portal-banner-bg">
+            <div class="portal-banner-cutouts">
+              <img src="/assets/game_ui/lamu_pair.png" alt="Đậu Đậu Siêu Cấp">
+              <img src="/assets/game_ui/dragon_pet.png" alt="Rồng Con" class="cutout-side">
+            </div>
+            <div class="portal-banner-caption">
+              <div>
+                <h2>ĐẬU ĐẬU SIÊU CẤP ĐA CHỦNG LOẠI</h2>
+                <p>Tiến hóa hệ Hắc Ám, Vũ Trụ, Thần Thoại cùng đặc quyền Hội Viên VIP 19.</p>
+              </div>
+              <button type="button" class="aqua-btn aqua-btn-sky" style="flex-shrink: 0;" onclick="openSuperLamuModal()"><img src="/assets/icons/game-lamu.png" class="moly-ui-ico" alt=""> KHÁM PHÁ</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="portal-banner-dots">
+          <div class="banner-tab-pills" role="tablist" aria-label="Chọn ảnh giới thiệu">
+            <button type="button" class="banner-tab-btn active" onclick="setPortalSlide(0)"><img src="/assets/icons/game-home.png" class="moly-ui-ico" alt=""> Lâu Đài Moly</button>
+            <button type="button" class="banner-tab-btn" onclick="setPortalSlide(1)"><img src="/assets/icons/game-map.png" class="moly-ui-ico" alt=""> Đa Nền Tảng</button>
+            <button type="button" class="banner-tab-btn" onclick="setPortalSlide(2)"><img src="/assets/icons/game-lamu.png" class="moly-ui-ico" alt=""> Đậu Đậu Siêu Cấp</button>
+          </div>
+          <button type="button" class="aqua-panel-link" onclick="openKingdomInfoModal()"><img src="/assets/icons/game-map.png" class="moly-ui-ico" alt=""> Xem 257 Bản Đồ &rarr;</button>
+        </div>
+      </div>
+
+      <!-- Khung Đăng Nhập Cư Dân Nhanh (Chuẩn Cổng Game 61.com) -->
+      <aside class="aqua-panel aqua-panel-warm portal-login-card" aria-label="Cổng Đăng Nhập Cư Dân">
+        <div class="portal-login-mascot-row">
+          <img src="/assets/game_ui/mole_mascot.png" alt="Chuột Chũi Moly">
+          <div>
+            <h2 class="portal-section-title" style="font-size: 17px;">CỔNG CƯ DÂN MOLY</h2>
+            <p style="margin: 0; font-size: 12px; color: #7c2d12;">Đăng nhập 1 lần — đồng bộ Web / APK / PC</p>
+          </div>
+        </div>
+
+        <!-- Chế độ Khách (Quick Login + Tiện ích) -->
+        <div id="qa-guest-view" class="qa-guest-portal" style="display: flex; flex-direction: column; flex: 1; justify-content: space-between;">
+          <form onsubmit="handleQuickPortalLogin(event)">
+            <label for="quick-login-id" class="aqua-field-label">Tài khoản / Gmail / Mã ID</label>
+            <input type="text" id="quick-login-id" class="aqua-input" placeholder="Ví dụ: ten_ban hoặc 500000" autocomplete="username" required>
+
+            <label for="quick-login-pwd" class="aqua-field-label">Mật khẩu cư dân</label>
+            <input type="password" id="quick-login-pwd" class="aqua-input" placeholder="Nhập mật khẩu..." autocomplete="current-password" required>
+
+            <div class="portal-login-links" style="margin-bottom: 8px;">
+              <label style="display: inline-flex; align-items: center; gap: 5px; color: #6b3410; cursor: pointer;">
+                <input type="checkbox" id="quick-login-remember" checked>
+                <span>Ghi nhớ phiên</span>
+              </label>
+              <button type="button" onclick="openForgotTab()">Quên mật khẩu?</button>
+            </div>
+
+            <div id="quick-login-msg" class="portal-login-msg" style="display: none;"></div>
+            <button type="submit" id="btn-quick-login" class="aqua-btn aqua-btn-orange portal-submit-btn"><img src="/assets/icons/game-game.png" class="moly-ui-ico" alt=""> ĐĂNG NHẬP &amp; VÀO GAME</button>
+          </form>
+
+          <div class="portal-guest-shortcuts">
+            <button type="button" class="aqua-btn aqua-btn-sky" onclick="openRegisterTab()"><img src="/assets/icons/game-plus.png" class="moly-ui-ico" alt=""> Tạo Tài Khoản</button>
+            <button type="button" class="aqua-btn aqua-btn-green" onclick="openRechargeTab()"><img src="/assets/icons/game-diamond.png" class="moly-ui-ico" alt=""> Nạp Đậu / VIP</button>
+            <button type="button" class="aqua-btn aqua-btn-cream" onclick="openGiftcodeModal()"><img src="/assets/icons/game-gift.png" class="moly-ui-ico" alt=""> Nhập Giftcode</button>
+            <a href="/play.html" class="aqua-btn aqua-btn-cream"><img src="/assets/icons/game-target.png" class="moly-ui-ico" alt=""> Chơi Ngay</a>
+          </div>
+        </div>
+
+        <!-- Chế độ Đã Đăng Nhập (Giữ nguyên toàn bộ ID chuẩn cho refreshUIWithUser) -->
+        <div id="qa-logged-view" class="qa-logged-portal" style="display: none; flex-direction: column; flex: 1; justify-content: space-between; gap: 10px;">
+          <div style="background: rgba(255,255,255,0.86); border: 1.5px solid rgba(245,158,11,0.45); border-radius: 14px; padding: 12px;">
+            <div style="font-size: 15px; font-weight: 800; color: #0e3a63;"><span id="qa-fullname">-</span></div>
+            <div style="font-size: 12px; color: #486988; margin-top: 2px;">@<span id="qa-username">-</span> &bull; ID: <strong id="qa-uid" style="color: #b45309;">-</strong></div>
+            <div class="portal-resident-pills">
+              <span class="portal-stat-pill pill-beans"><img src="/assets/icons/game-coin.png" class="moly-ui-ico" alt=""> <strong id="qa-beans">0</strong> Đậu</span>
+              <span id="qa-vip" class="portal-stat-pill pill-vip">VIP 1</span>
+            </div>
+          </div>
+
+          <div>
+            <a href="/play.html" class="aqua-btn aqua-btn-orange portal-submit-btn"><img src="/assets/icons/game-game.png" class="moly-ui-ico" alt=""> VÀO VƯƠNG QUỐC NGAY</a>
+            <div class="portal-guest-shortcuts">
+              <button type="button" class="aqua-btn aqua-btn-green" onclick="openRechargeTab()"><img src="/assets/icons/game-diamond.png" class="moly-ui-ico" alt=""> Mua Đậu &amp; VIP</button>
+              <button type="button" class="aqua-btn aqua-btn-sky" onclick="openDashboardTab()"><img src="/assets/icons/game-user.png" class="moly-ui-ico" alt=""> Quản Lý Hồ Sơ</button>
+              <button type="button" class="aqua-btn aqua-btn-cream" onclick="openGiftcodeModal()"><img src="/assets/icons/game-gift.png" class="moly-ui-ico" alt=""> Giftcode</button>
+              <button type="button" class="aqua-btn portal-btn-logout" onclick="handleWebLogout()"><img src="/assets/icons/game-logout.png" class="moly-ui-ico" alt=""> Đăng Xuất</button>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Hàng 2: Sidebar Trái (Kênh Tải & Thẻ VIP) + Cột Phải (Thời Báo & Đậu Đậu Siêu Cấp) -->
+    <section class="portal-body-grid">
+      <!-- CỘT TRÁI -->
+      <div class="portal-sidebar">
+        <div class="aqua-panel">
+          <div class="aqua-panel-header">
+            <h3 class="portal-section-title"><span><img src="/assets/icons/game-target.png" class="moly-ui-ico" alt=""></span> KÊNH TRẢI NGHIỆM</h3>
+            <span style="font-size: 11.5px; font-weight: 800; color: #0284c7;">3 Nền Tảng</span>
+          </div>
+          <div class="game-channel-list">
+            <a href="/play.html" class="game-channel-btn">
+              <div class="game-channel-icon"><img src="/assets/game_ui/gacha_machine.png" alt=""></div>
+              <div class="game-channel-info">
+                <strong>Chơi Ngay Trên Web</strong>
+                <span>Mở trình duyệt vào thẳng quảng trường, Full Màn Hình mượt mà.</span>
+              </div>
+            </a>
+
+            <a href="/download/Moly-The-Gioi-Chuot-Chui.apk" class="game-channel-btn" download="Moly Thế Giới Chuột chũi.apk">
+              <div class="game-channel-icon"><img src="/assets/game_ui/lamu_bat.png" alt=""></div>
+              <div class="game-channel-info">
+                <strong>Bản Android (.APK • 15 MB)</strong>
+                <span>Gọn nhẹ cho điện thoại, chạm cảm ứng xoay ngang mượt.</span>
+              </div>
+            </a>
+
+            <a href="/download/Moly-The-Gioi-Chuot-Chui.zip" class="game-channel-btn" download="Moly Thế Giới Chuột chũi.zip">
+              <div class="game-channel-icon"><img src="/assets/game_ui/npc_afuc.png" alt=""></div>
+              <div class="game-channel-info">
+                <strong>Bản Máy Tính PC (.EXE • 243 MB)</strong>
+                <span>Sẵn 257 bản đồ offline, chuyển cảnh 0 giây chuẩn 60 FPS.</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="aqua-panel aqua-panel-warm">
+          <div class="aqua-panel-header">
+            <h3 class="portal-section-title"><span><img src="/assets/icons/game-crown.png" class="moly-ui-ico" alt=""></span> HỘI VIÊN VIP 19</h3>
+            <button type="button" class="aqua-panel-link" onclick="openRechargeTab()">Chi tiết &rarr;</button>
+          </div>
+          <div class="portal-vip-row">
+            <img src="/assets/game_ui/badge_vip_wheel.png" alt="Huy Hiệu Siêu Đậu" class="vip-wheel-img">
+            <p class="portal-vip-desc">Kích hoạt từ <strong>10.000đ</strong> nhận ngay <strong>100 điểm VIP 2</strong>. Tích lũy tối đa <strong>VIP 19</strong> và bảo lưu điểm vĩnh viễn.</p>
+          </div>
+          <div class="portal-guest-shortcuts" style="margin-top: 10px;">
+            <button type="button" class="aqua-btn aqua-btn-orange" onclick="openRechargeTab()"><img src="/assets/icons/game-diamond.png" class="moly-ui-ico" alt=""> Nạp Đậu</button>
+            <button type="button" class="aqua-btn aqua-btn-cream" onclick="openLookupModal()"><img src="/assets/icons/game-search.png" class="moly-ui-ico" alt=""> Tra Cứu ID</button>
           </div>
         </div>
       </div>
 
-      <div class="benefits-grid">
-        <div class="benefit-item" style="border-left: 3px solid #a855f7; background: rgba(255,255,255,0.05); color: #fff;">
-          <div class="benefit-icon"><img src="/assets/icons/glass-dark.svg" alt="Đậu Siêu Cấp Hắc Ám" class="moly-glass-icon-large"></div>
-          <h4 style="color: #c084fc;">Đậu Siêu Cấp Hắc Ám</h4>
-          <p style="color: #cbd5e1;">Mang năng lượng ma pháp Rừng Đen, cánh dơi và sừng tiểu quỷ huyền bí.</p>
+      <!-- CỘT PHẢI -->
+      <div class="portal-main-col">
+        <!-- Bảng Tin Vương Quốc Chuẩn Mole's World -->
+        <div class="aqua-panel">
+          <div class="aqua-panel-header" style="flex-wrap: wrap;">
+            <h3 class="portal-section-title"><span><img src="/assets/icons/game-news.png" class="moly-ui-ico" alt=""></span> THỜI BÁO &amp; BẢNG TIN VƯƠNG QUỐC</h3>
+            <div class="news-tabs-row" role="tablist" aria-label="Lọc tin tức">
+              <button type="button" class="news-tab-pill active" onclick="filterPortalNews('all', this)">Tất cả</button>
+              <button type="button" class="news-tab-pill" onclick="filterPortalNews('event', this)">Sự kiện</button>
+              <button type="button" class="news-tab-pill" onclick="filterPortalNews('update', this)">Cập nhật</button>
+              <button type="button" class="news-tab-pill" onclick="filterPortalNews('guide', this)">Hướng dẫn</button>
+            </div>
+          </div>
+
+          <ul class="portal-news-list" id="portal-news-list">
+            <li class="portal-news-item" data-cat="event" onclick="openNewsModal()">
+              <span class="news-badge news-badge-hot">SỰ KIỆN</span>
+              <span class="portal-news-title">Ra mắt chuỗi sự kiện Cư Dân Trở Lại — nhận Giftcode MOLYCHUOTCHUI</span>
+              <span class="portal-news-date">Mới nhất</span>
+            </li>
+            <li class="portal-news-item" data-cat="update" onclick="openNewspaperModal()">
+              <span class="news-badge news-badge-event">THỜI BÁO</span>
+              <span class="portal-news-title">Thời Báo Moly Số 128: Tuần lễ Xưởng Sáng Chế &amp; Lâu Đài Vương Quốc</span>
+              <span class="portal-news-date">Số 128</span>
+            </li>
+            <li class="portal-news-item" data-cat="update" onclick="openSuperLamuModal()">
+              <span class="news-badge news-badge-event">ĐẬU ĐẬU</span>
+              <span class="portal-news-title">Mở Viện Nghiên Cứu Đậu Đậu Siêu Cấp 5 Hệ Tiến Hóa Đặc Biệt</span>
+              <span class="portal-news-date">2026</span>
+            </li>
+            <li class="portal-news-item" data-cat="guide" onclick="openSmcModal()">
+              <span class="news-badge news-badge-guide">HIỆP SĨ</span>
+              <span class="portal-news-title">Cẩm nang thi đỗ Nghề SMC: Cảnh sát, Nông dân, Bác sĩ &amp; Hướng dẫn viên</span>
+              <span class="portal-news-date">Cẩm nang</span>
+            </li>
+            <li class="portal-news-item" data-cat="guide" onclick="openLeaderboardModal()">
+              <span class="news-badge news-badge-guide">XẾP HẠNG</span>
+              <span class="portal-news-title">Bảng Vàng Cư Dân: Top Phú Hộ Đậu Vàng &amp; Thám Tử Tài Ba Vương Quốc</span>
+              <span class="portal-news-date">Realtime</span>
+            </li>
+            <li class="portal-news-item" data-cat="guide" onclick="openFaqModal()">
+              <span class="news-badge news-badge-guide">HỖ TRỢ</span>
+              <span class="portal-news-title">Giải đáp nhanh: Đồng bộ Web/APK/PC, đổi mật khẩu &amp; OTP Gmail</span>
+              <span class="portal-news-date">FAQ</span>
+            </li>
+          </ul>
         </div>
-        <div class="benefit-item" style="border-left: 3px solid #38bdf8; background: rgba(255,255,255,0.05); color: #fff;">
-          <div class="benefit-icon"><img src="/assets/icons/glass-cosmic.svg" alt="Đậu Siêu Cấp Vũ Trụ" class="moly-glass-icon-large"></div>
-          <h4 style="color: #38bdf8;">Đậu Siêu Cấp Vũ Trụ</h4>
-          <p style="color: #cbd5e1;">Hào quang ngôi sao tinh vân bao quanh, mang năng lượng thiên hà sâu thẳm.</p>
-        </div>
-        <div class="benefit-item" style="border-left: 3px solid #fbbf24; background: rgba(255,255,255,0.05); color: #fff;">
-          <div class="benefit-icon"><img src="/assets/icons/glass-mythic.svg" alt="Đậu Siêu Cấp Thần Thoại" class="moly-glass-icon-large"></div>
-          <h4 style="color: #fbbf24;">Đậu Siêu Cấp Thần Thoại</h4>
-          <p style="color: #cbd5e1;">Chiến bào hoàng gia phát sáng 7 sắc, thể bạch kim thiên sứ vĩnh hằng.</p>
-        </div>
-        <div class="benefit-item" style="border-left: 3px solid #34d399; background: rgba(255,255,255,0.05); color: #fff;">
-          <div class="benefit-icon"><img src="/assets/icons/glass-vip.svg" alt="Thẻ Tháng VIP" class="moly-glass-icon-large"></div>
-          <h4 style="color: #34d399;">Thẻ Tháng VIP 1 &rarr; 19</h4>
-          <p style="color: #cbd5e1;">Kích hoạt từ 10k nhận 100 điểm VIP 2. Tích lũy tối đa VIP 19. Bảo lưu điểm vĩnh viễn!</p>
+
+        <!-- Khám Phá 3 Điểm Nhấn Chuẩn Game Gốc -->
+        <div class="aqua-panel">
+          <div class="aqua-panel-header">
+            <h3 class="portal-section-title"><span><img src="/assets/icons/game-lamu.png" class="moly-ui-ico" alt=""></span> VIỆN ĐẬU ĐẬU SIÊU CẤP &amp; HOẠT ĐỘNG NỔI BẬT</h3>
+            <button type="button" class="aqua-panel-link" onclick="openSuperLamuModal()">Xem Viện Nghiên Cứu &rarr;</button>
+          </div>
+          <div class="portal-feature-strip">
+            <div class="portal-feature-card" onclick="openSuperLamuModal()">
+              <img src="/assets/game_ui/lamu_pair.png" alt="Đậu Đậu Siêu Cấp">
+              <h4>Đậu Đậu Siêu Cấp</h4>
+              <p>Nuôi từ mầm non qua 4 giai đoạn tiến hóa Hắc Ám, Vũ Trụ &amp; Thần Thoại.</p>
+            </div>
+            <div class="portal-feature-card" onclick="openSmcModal()">
+              <img src="/assets/game_ui/red_lamu.png" alt="Hiệp Sĩ SMC">
+              <h4>Nghề Nghiệp SMC</h4>
+              <p>Thi đỗ bằng Cảnh sát, Hướng dẫn viên, Bác sĩ và hoàn thành nhiệm vụ hàng tuần.</p>
+            </div>
+            <div class="portal-feature-card" onclick="openKingdomInfoModal()">
+              <img src="/assets/game_ui/yellow_lamu.png" alt="257 Bản Đồ">
+              <h4>257 Bản Đồ Cổ Điển</h4>
+              <p>Dạo chơi Quảng Trường, Tuyết Sơn, Rừng Đen cùng 252 câu đố thuần Việt.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -1069,7 +1120,7 @@
       <div class="modal-header">
         <div style="display: flex; align-items: center; gap: 8px;">
           <button type="button" class="nav-btn" style="background: #334155; color: #fff; padding: 4px 10px; font-size: 12px; border-radius: 6px;" onclick="closeAccountModal()">← Trở lại</button>
-          <h3 id="modal-account-title">👤 Quản Lý Tài Khoản Cư Dân</h3>
+          <h3 id="modal-account-title"><img src="/assets/icons/game-user.png" class="moly-ui-ico" alt=""> Quản Lý Tài Khoản Cư Dân</h3>
         </div>
         <button class="modal-close" onclick="closeAccountModal()" title="Đóng cửa sổ (ESC)">&times;</button>
       </div>
@@ -1079,8 +1130,8 @@
         <button id="tab-btn-login" class="tab-btn active" onclick="switchAccountTab('login')">Đăng Nhập</button>
         <button id="tab-btn-reg" class="tab-btn" onclick="switchAccountTab('reg')">Đăng Ký Mới</button>
         <button id="tab-btn-forgot" class="tab-btn" onclick="switchAccountTab('forgot')">Quên / Đổi Pass</button>
-        <button id="tab-btn-dashboard" class="tab-btn" style="display: none;" onclick="switchAccountTab('dashboard')">👤 Hồ Sơ Cư Dân</button>
-        <button id="tab-btn-recharge" class="tab-btn" onclick="switchAccountTab('recharge')">💎 Mua Đậu &amp; Hội Viên</button>
+        <button id="tab-btn-dashboard" class="tab-btn" style="display: none;" onclick="switchAccountTab('dashboard')"><img src="/assets/icons/game-user.png" class="moly-ui-ico" alt=""> Hồ Sơ Cư Dân</button>
+        <button id="tab-btn-recharge" class="tab-btn" onclick="switchAccountTab('recharge')"><img src="/assets/icons/game-diamond.png" class="moly-ui-ico" alt=""> Mua Đậu &amp; Hội Viên</button>
       </div>
 
       <!-- Tab 1: Đăng Nhập -->
@@ -1112,7 +1163,7 @@
 
           <!-- Cổng Quản Trị Viên Bí Mật (Icon nhỏ mờ trong suốt, không chữ) -->
           <div style="text-align: right; margin-top: 6px; padding-right: 4px;">
-            <a href="/admin.html" style="color: #64748b; font-size: 10px; opacity: 0.12; text-decoration: none; display: inline-block; transition: opacity 0.3s; cursor: pointer;" onmouseover="this.style.opacity='0.5'" onmouseout="this.style.opacity='0.12'" title="" tabindex="-1">🔒</a>
+            <a href="/admin.html" style="color: #64748b; font-size: 10px; opacity: 0.12; text-decoration: none; display: inline-block; transition: opacity 0.3s; cursor: pointer;" onmouseover="this.style.opacity='0.5'" onmouseout="this.style.opacity='0.12'" title="" tabindex="-1"><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""></a>
           </div>
         </form>
       </div>
@@ -1160,8 +1211,8 @@
       <div id="tab-content-forgot" style="display: none;">
         <!-- Switch Recovery Sub-tabs: 2 secure options -->
         <div style="display: flex; gap: 6px; margin-bottom: 12px; background: #0f172a; padding: 4px; border-radius: 8px;">
-          <button type="button" id="subtab-btn-otp" class="btn-ctrl btn-ctrl-primary" style="flex: 1; font-size: 12px; padding: 6px;" onclick="switchForgotSubtab('otp')">📧 Mã OTP Gmail (Tự Động)</button>
-          <button type="button" id="subtab-btn-contact" class="btn-ctrl" style="flex: 1; font-size: 12px; padding: 6px; background: transparent; color: #94a3b8;" onclick="switchForgotSubtab('contact')">📩 Liên Hệ QTV Cấp Lại</button>
+          <button type="button" id="subtab-btn-otp" class="btn-ctrl btn-ctrl-primary" style="flex: 1; font-size: 12px; padding: 6px;" onclick="switchForgotSubtab('otp')"><img src="/assets/icons/game-mail.png" class="moly-ui-ico" alt=""> Mã OTP Gmail (Tự Động)</button>
+          <button type="button" id="subtab-btn-contact" class="btn-ctrl" style="flex: 1; font-size: 12px; padding: 6px; background: transparent; color: #94a3b8;" onclick="switchForgotSubtab('contact')"><img src="/assets/icons/game-mail.png" class="moly-ui-ico" alt=""> Liên Hệ QTV Cấp Lại</button>
         </div>
 
         <!-- Subtab 1: OTP Gmail -->
@@ -1179,7 +1230,7 @@
 
             <div style="display: flex; justify-content: space-between; align-items: center;">
               <a href="javascript:void(0)" onclick="openLoginTab()" style="color: #94a3b8; font-size: 13px; text-decoration: none;">👈 Quay lại Đăng Nhập</a>
-              <button type="button" id="btn-send-otp" class="nav-btn nav-btn-primary" onclick="handleSendOtp()">📩 Gửi Mã OTP Đến Gmail</button>
+              <button type="button" id="btn-send-otp" class="nav-btn nav-btn-primary" onclick="handleSendOtp()"><img src="/assets/icons/game-mail.png" class="moly-ui-ico" alt=""> Gửi Mã OTP Đến Gmail</button>
             </div>
           </div>
 
@@ -1187,7 +1238,7 @@
           <div id="otp-step-2" style="display: none;">
             <div style="background: rgba(16, 185, 129, 0.15); border: 1px solid #10b981; border-radius: 8px; padding: 10px; margin-bottom: 12px; font-size: 12px; color: #34d399;">
               ✅ Mã OTP 6 số đã được gửi tới: <strong id="otp-target-email">-</strong><br>
-              ⏰ Thời gian còn lại: <strong id="otp-countdown" style="color: #fde047;">05:00</strong>
+              <img src="/assets/icons/game-clock.png" class="moly-ui-ico" alt=""> Thời gian còn lại: <strong id="otp-countdown" style="color: #fde047;">05:00</strong>
             </div>
 
             <label class="modal-label">Mã Xác Thực OTP 6 Chữ Số</label>
@@ -1203,7 +1254,7 @@
 
             <div style="display: flex; justify-content: space-between; align-items: center;">
               <button type="button" class="nav-btn" style="background: #334155; color: #fff;" onclick="resetOtpView()">← Gửi lại mã khác</button>
-              <button type="button" id="btn-verify-otp" class="nav-btn nav-btn-green" onclick="handleVerifyOtp()">🔐 Đặt Lại Mật Khẩu</button>
+              <button type="button" id="btn-verify-otp" class="nav-btn nav-btn-green" onclick="handleVerifyOtp()"><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""> Đặt Lại Mật Khẩu</button>
             </div>
           </div>
         </div>
@@ -1211,7 +1262,7 @@
         <!-- Subtab 3: Liên Hệ Quản Trị Viên Cấp Lại -->
         <div id="subtab-view-contact" style="display: none;">
           <div style="background: rgba(56, 189, 248, 0.1); border: 1px solid #0284c7; border-radius: 8px; padding: 10px; margin-bottom: 12px; font-size: 12px; color: #bae6fd; line-height: 1.5;">
-            🛡️ <strong>Hỗ Trợ Khôi Phục Tài Khoản Đặc Biệt:</strong><br>
+            <img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""> <strong>Hỗ Trợ Khôi Phục Tài Khoản Đặc Biệt:</strong><br>
             Nếu bạn chưa xác thực Gmail hoặc không nhớ ngày sinh, hãy gửi yêu cầu trực tiếp đến Ban Quản Trị. Bạn bắt buộc phải nhập <strong>mật khẩu cũ bạn nhớ gần giống nhất</strong> để BQT đối chiếu và phản hồi cấp lại.
           </div>
           <form onsubmit="handleSendRecoveryRequest(event)">
@@ -1242,7 +1293,7 @@
 
             <div style="display: flex; justify-content: space-between; align-items: center;">
               <a href="javascript:void(0)" onclick="openLoginTab()" style="color: #94a3b8; font-size: 13px; text-decoration: none;">👈 Quay lại Đăng Nhập</a>
-              <button type="submit" id="btn-send-recovery" class="nav-btn nav-btn-blue">🚀 Gửi Yêu Cầu Cho QTV</button>
+              <button type="submit" id="btn-send-recovery" class="nav-btn nav-btn-blue"><img src="/assets/icons/game-rocket.png" class="moly-ui-ico" alt=""> Gửi Yêu Cầu Cho QTV</button>
             </div>
           </form>
         </div>
@@ -1266,7 +1317,7 @@
           </div>
           
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; font-size: 12px; color: #cbd5e1; border-top: 1px solid #1e293b; padding-top: 8px;">
-            <div>Mã Số Moly: <strong id="dash-uid" style="color: #fde047;">-</strong> <button type="button" onclick="copyMyCredentials()" style="background: #1e293b; border: 1px solid #334155; color: #38bdf8; cursor: pointer; font-size: 11px; padding: 1px 6px; border-radius: 4px; margin-left: 4px;">📋 Sao chép</button></div>
+            <div>Mã Số Moly: <strong id="dash-uid" style="color: #fde047;">-</strong> <button type="button" onclick="copyMyCredentials()" style="background: #1e293b; border: 1px solid #334155; color: #38bdf8; cursor: pointer; font-size: 11px; padding: 1px 6px; border-radius: 4px; margin-left: 4px;"><img src="/assets/icons/game-news.png" class="moly-ui-ico" alt=""> Sao chép</button></div>
             <div>Đậu Vàng: <strong id="dash-beans" style="color: #fde047;">0</strong> Đậu <button type="button" onclick="openRechargeTab()" class="nav-btn nav-btn-green" style="font-size: 10px; padding: 1px 6px; margin-left: 4px; display: inline-block;">+ Nạp Đậu</button></div>
             <div>Điểm VIP: <strong id="dash-points" style="color: #10b981;">0</strong> (Max VIP 19) <button type="button" onclick="openRechargeTab()" class="nav-btn" style="background: #7c3aed; color: #fff; font-size: 10px; padding: 1px 6px; margin-left: 4px; display: inline-block;">Nâng VIP</button></div>
             <div>Thú Cưng: <span id="dash-lamu" style="color: #ec4899;">-</span></div>
@@ -1301,7 +1352,7 @@
         <!-- Khối Xác Thực Gmail Bằng OTP -->
         <div style="background: #1e293b; border: 1px solid #334155; border-radius: 8px; padding: 12px; margin-bottom: 14px;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
-            <h4 style="font-size: 13px; color: #e2e8f0; margin: 0;">🛡️ Bảo Mật Gmail & Mã OTP</h4>
+            <h4 style="font-size: 13px; color: #e2e8f0; margin: 0;"><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""> Bảo Mật Gmail & Mã OTP</h4>
             <span id="dash-email-status-badge" class="badge" style="background: #eab308; color: #000; font-size: 11px; padding: 2px 6px; border-radius: 4px;">⚠️ Chưa Xác Thực</span>
           </div>
           <p style="font-size: 11px; color: #94a3b8; margin: 0 0 8px 0;">
@@ -1310,7 +1361,7 @@
           <div id="dash-email-verify-box">
             <div style="display: flex; gap: 8px; margin-bottom: 8px;">
               <input type="email" id="dash-verify-email-input" class="modal-input" placeholder="Nhập địa chỉ Gmail của bạn..." style="margin-bottom: 0;">
-              <button type="button" id="btn-dash-send-verify-otp" class="nav-btn nav-btn-primary" onclick="handleSendVerifyEmailOtp()" style="white-space: nowrap; font-size: 12px; padding: 6px 12px;">📩 Gửi Mã OTP</button>
+              <button type="button" id="btn-dash-send-verify-otp" class="nav-btn nav-btn-primary" onclick="handleSendVerifyEmailOtp()" style="white-space: nowrap; font-size: 12px; padding: 6px 12px;"><img src="/assets/icons/game-mail.png" class="moly-ui-ico" alt=""> Gửi Mã OTP</button>
             </div>
             <div id="dash-verify-step2" style="display: none; background: #0f172a; padding: 10px; border-radius: 6px; border: 1px dashed #38bdf8; margin-bottom: 8px;">
               <div style="font-size: 12px; color: #cbd5e1; margin-bottom: 6px;">
@@ -1333,7 +1384,7 @@
           <input type="password" id="dash-new-pwd-confirm" class="modal-input" placeholder="Xác nhận mật khẩu mới..." required minlength="6">
           <div id="dash-pwd-msg" style="font-size: 12px; margin-bottom: 8px; display: none;"></div>
           <div style="display: flex; justify-content: space-between; align-items: center;">
-            <button type="button" class="nav-btn" style="background: #dc2626; color: #fff;" onclick="handleWebLogout()">🚪 Đăng Xuất</button>
+            <button type="button" class="nav-btn" style="background: #dc2626; color: #fff;" onclick="handleWebLogout()"><img src="/assets/icons/game-logout.png" class="moly-ui-ico" alt=""> Đăng Xuất</button>
             <button type="submit" class="nav-btn nav-btn-green" style="font-size: 12px; padding: 5px 12px;">Đổi Mật Khẩu</button>
           </div>
           <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 14px; padding-top: 10px; border-top: 1px solid #334155;">
@@ -1375,7 +1426,7 @@
                 <label class="modal-label" style="font-size: 12px;">Nhập ID Moly của nhân vật cần mua:</label>
                 <div style="display: flex; gap: 8px; margin-bottom: 6px;">
                   <input type="text" id="recharge-uid-input" class="modal-input" placeholder="VD: 64298193 hoặc 00000000" style="margin-bottom: 0; padding: 7px 10px; font-size: 13px;">
-                  <button type="button" class="nav-btn nav-btn-primary" style="padding: 7px 12px; font-size: 12px; white-space: nowrap;" onclick="verifyRechargeCharacter()">🔍 Xác Thực</button>
+                  <button type="button" class="nav-btn nav-btn-primary" style="padding: 7px 12px; font-size: 12px; white-space: nowrap;" onclick="verifyRechargeCharacter()"><img src="/assets/icons/game-search.png" class="moly-ui-ico" alt=""> Xác Thực</button>
                 </div>
                 
                 <div id="rc-target-card" style="display: none; background: rgba(30, 41, 59, 0.95); border: 1px solid #3b82f6; border-radius: 8px; padding: 8px 10px; margin-top: 6px;">
@@ -1399,13 +1450,13 @@
               <label class="modal-label" style="font-size: 12px; font-weight: bold; color: #fde047;">Chọn Phương Thức Nạp:</label>
               <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin-top: 4px;">
                 <button type="button" id="rc-method-btn-bank" class="nav-btn" style="background: rgba(246, 168, 40, 0.2); color: #fde047; padding: 8px 4px; font-size: 11.5px; font-weight: bold; border: 2px solid #f59e0b; border-radius: 8px;" onclick="switchRechargeMethod('bank')">
-                  🏦 Ngân Hàng
+                  <img src="/assets/icons/game-bank.png" class="moly-ui-ico" alt=""> Ngân Hàng
                 </button>
                 <button type="button" id="rc-method-btn-zalopay" class="nav-btn" style="background: #1e293b; color: #94a3b8; padding: 8px 4px; font-size: 11.5px; font-weight: bold; border: 2px solid #334155; border-radius: 8px;" onclick="switchRechargeMethod('zalopay')">
-                  📱 ZaloPay
+                  <img src="/assets/icons/game-android.png" class="moly-ui-ico" alt=""> ZaloPay
                 </button>
                 <button type="button" id="rc-method-btn-card" class="nav-btn" style="background: #1e293b; color: #94a3b8; padding: 8px 4px; font-size: 11.5px; font-weight: bold; border: 2px solid #334155; border-radius: 8px;" onclick="switchRechargeMethod('card')">
-                  💳 Thẻ Cào
+                  <img src="/assets/icons/game-bank.png" class="moly-ui-ico" alt=""> Thẻ Cào
                 </button>
               </div>
             </div>
@@ -1556,7 +1607,7 @@
 
                 <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px;">
                   <button type="button" class="nav-btn" style="background: #334155; color: #fff; padding: 8px 14px; font-size: 12px;" onclick="closeAccountModal()">← Trở lại</button>
-                  <button type="submit" id="btn-submit-card" class="nav-btn nav-btn-primary" style="padding: 8px 16px; font-size: 12.5px; flex: 1;">🚀 Nạp Thẻ Cào Ngay</button>
+                  <button type="submit" id="btn-submit-card" class="nav-btn nav-btn-primary" style="padding: 8px 16px; font-size: 12.5px; flex: 1;"><img src="/assets/icons/game-rocket.png" class="moly-ui-ico" alt=""> Nạp Thẻ Cào Ngay</button>
                 </div>
               </form>
             </div>
@@ -1566,7 +1617,7 @@
         <!-- LỊCH SỬ GIAO DỊCH GẦN ĐÂY CỦA CƯ DÂN -->
         <div class="rc-grid-footer" style="margin-top: 14px; border-top: 1px solid rgba(255, 255, 255, 0.12); padding-top: 10px;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
-            <h4 style="font-size: 11.5px; color: #94a3b8; text-transform: uppercase; font-weight: 700;">📋 Đơn Nạp Gần Đây Của Bạn:</h4>
+            <h4 style="font-size: 11.5px; color: #94a3b8; text-transform: uppercase; font-weight: 700;"><img src="/assets/icons/game-news.png" class="moly-ui-ico" alt=""> Đơn Nạp Gần Đây Của Bạn:</h4>
             <button type="button" onclick="loadMyRechargeHistory()" style="background: none; border: none; color: #38bdf8; font-size: 11px; cursor: pointer;">🔄 Cập Nhật</button>
           </div>
           <div id="rc-my-orders-list" style="font-size: 11px; max-height: 90px; overflow-y: auto;">
@@ -1583,7 +1634,7 @@
       <div class="modal-header">
         <div style="display: flex; align-items: center; gap: 8px;">
           <button type="button" class="nav-btn" style="background: #334155; color: #fff; padding: 4px 10px; font-size: 12px; border-radius: 6px;" onclick="closeGiftcodeModal()">← Trở lại</button>
-          <h3>🎁 Nhập Mã Quà Tặng / Giftcode</h3>
+          <h3><img src="/assets/icons/game-gift.png" class="moly-ui-ico" alt=""> Nhập Mã Quà Tặng / Giftcode</h3>
         </div>
         <button class="modal-close" onclick="closeGiftcodeModal()" title="Đóng cửa sổ (ESC)">&times;</button>
       </div>
@@ -1610,7 +1661,7 @@
       <div class="modal-header">
         <div style="display: flex; align-items: center; gap: 8px;">
           <button type="button" class="nav-btn" style="background: #334155; color: #fff; padding: 4px 10px; font-size: 12px; border-radius: 6px;" onclick="closeSuperLamuModal()">← Trở lại</button>
-          <h3>🐾 Viện Nghiên Cứu Đậu Đậu Siêu Cấp</h3>
+          <h3><img src="/assets/icons/game-lamu.png" class="moly-ui-ico" alt=""> Viện Nghiên Cứu Đậu Đậu Siêu Cấp</h3>
         </div>
         <button class="modal-close" onclick="closeSuperLamuModal()" title="Đóng cửa sổ (ESC)">&times;</button>
       </div>
@@ -1619,7 +1670,7 @@
         <div style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: space-around; padding: 10px;">
           <img src="/assets/super_lamu_official.png" alt="Đậu Đậu Siêu Cấp" style="height: 120px; filter: drop-shadow(0 4px 10px rgba(0,0,0,0.6));">
           <div style="color: #fff; max-width: 320px;">
-            <h4 style="color: #fde047; font-size: 16px; margin-bottom: 4px;">🐾 Viện Nghiên Cứu Hoàng Gia</h4>
+            <h4 style="color: #fde047; font-size: 16px; margin-bottom: 4px;"><img src="/assets/icons/game-lamu.png" class="moly-ui-ico" alt=""> Viện Nghiên Cứu Hoàng Gia</h4>
             <p style="font-size: 12px; color: #cbd5e1; margin: 0; line-height: 1.4;">Chăm sóc, huấn luyện và chuyển đổi chủng loại Đậu Đậu Siêu Cấp. Mỗi chủng loài lưu giữ tiến trình phát triển độc lập!</p>
           </div>
         </div>
@@ -1663,7 +1714,7 @@
       <div class="modal-header">
         <div style="display: flex; align-items: center; gap: 8px;">
           <button type="button" class="nav-btn" style="background: #334155; color: #fff; padding: 4px 10px; font-size: 12px; border-radius: 6px;" onclick="closeLookupModal()">← Trở lại</button>
-          <h3>🔍 Tra Cứu Thông Tin Cư Dân</h3>
+          <h3><img src="/assets/icons/game-search.png" class="moly-ui-ico" alt=""> Tra Cứu Thông Tin Cư Dân</h3>
         </div>
         <button class="modal-close" onclick="closeLookupModal()" title="Đóng cửa sổ (ESC)">&times;</button>
       </div>
@@ -1706,7 +1757,7 @@
         <div style="display: flex; align-items: center; gap: 10px;">
           <button type="button" class="nav-btn" style="background: rgba(255,255,255,0.1); color: #fff; padding: 5px 12px; font-size: 12px; border-radius: 9999px;" onclick="closeNewsModal()">← Trở lại</button>
           <div>
-            <h3 style="font-size: 17px; font-weight: 800; color: #ffffff; margin: 0;">📰 BẢN TIN VƯƠNG QUỐC CHUỘT CHŨI (SỐ 128)</h3>
+            <h3 style="font-size: 17px; font-weight: 800; color: #ffffff; margin: 0;"><img src="/assets/icons/game-news.png" class="moly-ui-ico" alt=""> BẢN TIN VƯƠNG QUỐC CHUỘT CHŨI (SỐ 128)</h3>
             <span style="font-size: 11px; color: #94a3b8;">Cập nhật tin tức, sự kiện &amp; cẩm nang hướng dẫn chơi game mới nhất</span>
           </div>
         </div>
@@ -1717,8 +1768,8 @@
       <div style="display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap;">
         <span class="badge" style="background: rgba(246, 168, 40, 0.25); color: #fde047; border: 1px solid rgba(246, 168, 40, 0.5); padding: 5px 12px; font-size: 12px; cursor: pointer;">🌟 Tất Cả Tin Tức</span>
         <span class="badge" style="background: rgba(56, 189, 248, 0.2); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 5px 12px; font-size: 12px;">📌 Cẩm Nang Tân Thủ</span>
-        <span class="badge" style="background: rgba(16, 185, 129, 0.2); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.4); padding: 5px 12px; font-size: 12px;">⚡ Bản Cập Nhật 2.0</span>
-        <span class="badge" style="background: rgba(168, 85, 247, 0.2); color: #c084fc; border: 1px solid rgba(168, 85, 247, 0.4); padding: 5px 12px; font-size: 12px;">🎁 Giftcode &amp; Quà Tặng</span>
+        <span class="badge" style="background: rgba(16, 185, 129, 0.2); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.4); padding: 5px 12px; font-size: 12px;"><img src="/assets/icons/game-target.png" class="moly-ui-ico" alt=""> Bản Cập Nhật 2.0</span>
+        <span class="badge" style="background: rgba(168, 85, 247, 0.2); color: #c084fc; border: 1px solid rgba(168, 85, 247, 0.4); padding: 5px 12px; font-size: 12px;"><img src="/assets/icons/game-gift.png" class="moly-ui-ico" alt=""> Giftcode &amp; Quà Tặng</span>
       </div>
 
       <!-- Scrollable News Magazine Content -->
@@ -1744,15 +1795,15 @@
             <div><strong>🔹 Bước 5 - Chơi Bản Máy Tính PC (.EXE):</strong> Tải bản nén ZIP (243 MB), giải nén vào ổ đĩa bất kỳ. Chạy trực tiếp tệp <em>"Moly Thế Giới Chuột Chũi.exe"</em> để chơi mượt mà với 257 bản đồ offline tải sẵn, chuyển cảnh tức thì 0 giây giật lag.</div>
           </div>
           <div style="margin-top: 12px; display: flex; gap: 10px; flex-wrap: wrap;">
-            <button type="button" class="btn btn-web" style="padding: 7px 16px; font-size: 12px;" onclick="closeNewsModal(); openRegisterTab();">➕ Đăng Ký Tài Khoản Ngay</button>
-            <a href="/play.html" class="btn btn-primary" style="padding: 7px 16px; font-size: 12px; text-decoration: none;">🎮 Vào Game Chơi Thử</a>
+            <button type="button" class="btn btn-web" style="padding: 7px 16px; font-size: 12px;" onclick="closeNewsModal(); openRegisterTab();"><img src="/assets/icons/game-plus.png" class="moly-ui-ico" alt=""> Đăng Ký Tài Khoản Ngay</button>
+            <a href="/play.html" class="btn btn-primary" style="padding: 7px 16px; font-size: 12px; text-decoration: none;"><img src="/assets/icons/game-game.png" class="moly-ui-ico" alt=""> Vào Game Chơi Thử</a>
           </div>
         </article>
 
         <!-- Bài Báo 2: Đậu Đậu Siêu Cấp 5 Hệ & VIP 19 -->
         <article style="background: rgba(22, 34, 52, 0.65); border-left: 4px solid #10b981; border-radius: 14px; padding: 16px; border: 1px solid rgba(255, 255, 255, 0.12);">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
-            <span style="color: #34d399; font-size: 11px; font-weight: 700; text-transform: uppercase;">🐾 VIỆN NGHIÊN CỨU &amp; CẬP NHẬT 2.0</span>
+            <span style="color: #34d399; font-size: 11px; font-weight: 700; text-transform: uppercase;"><img src="/assets/icons/game-lamu.png" class="moly-ui-ico" alt=""> VIỆN NGHIÊN CỨU &amp; CẬP NHẬT 2.0</span>
             <span style="font-size: 11px; color: #94a3b8;">16/10/2026</span>
           </div>
           <h4 style="color: #ffffff; font-size: 15px; font-weight: 700; margin-bottom: 6px;">
@@ -1766,7 +1817,7 @@
         <!-- Bài Báo 3: Tổng Hợp Mã Giftcode -->
         <article style="background: rgba(22, 34, 52, 0.65); border-left: 4px solid #a855f7; border-radius: 14px; padding: 16px; border: 1px solid rgba(255, 255, 255, 0.12);">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
-            <span style="color: #c084fc; font-size: 11px; font-weight: 700; text-transform: uppercase;">🎁 QUÀ TẶNG &amp; SỰ KIỆN TÂN THỦ</span>
+            <span style="color: #c084fc; font-size: 11px; font-weight: 700; text-transform: uppercase;"><img src="/assets/icons/game-gift.png" class="moly-ui-ico" alt=""> QUÀ TẶNG &amp; SỰ KIỆN TÂN THỦ</span>
             <span style="font-size: 11px; color: #94a3b8;">17/10/2026</span>
           </div>
           <h4 style="color: #ffffff; font-size: 15px; font-weight: 700; margin-bottom: 6px;">
@@ -1794,7 +1845,7 @@
         <!-- Bài Báo 4: Bản Đồ & Trải Nghiệm -->
         <article style="background: rgba(22, 34, 52, 0.65); border-left: 4px solid #38bdf8; border-radius: 14px; padding: 16px; border: 1px solid rgba(255, 255, 255, 0.12);">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
-            <span style="color: #38bdf8; font-size: 11px; font-weight: 700; text-transform: uppercase;">🗺️ THẾ GIỚI MOLY THẦN TIÊN</span>
+            <span style="color: #38bdf8; font-size: 11px; font-weight: 700; text-transform: uppercase;"><img src="/assets/icons/game-map.png" class="moly-ui-ico" alt=""> THẾ GIỚI MOLY THẦN TIÊN</span>
             <span style="font-size: 11px; color: #94a3b8;">15/10/2026</span>
           </div>
           <h4 style="color: #ffffff; font-size: 15px; font-weight: 700; margin-bottom: 6px;">
@@ -1821,7 +1872,7 @@
         <div style="display: flex; align-items: center; gap: 10px;">
           <button type="button" class="nav-btn" style="background: rgba(255,255,255,0.1); color: #fff; padding: 5px 12px; font-size: 12px; border-radius: 9999px;" onclick="closeKingdomInfoModal()">← Trở lại</button>
           <div>
-            <h3 style="font-size: 17px; font-weight: 800; color: #ffffff; margin: 0;">🗺️ BẢN ĐỒ TOÀN CẢNH 257 VÙNG ĐẤT VƯƠNG QUỐC MOLY</h3>
+            <h3 style="font-size: 17px; font-weight: 800; color: #ffffff; margin: 0;"><img src="/assets/icons/game-map.png" class="moly-ui-ico" alt=""> BẢN ĐỒ TOÀN CẢNH 257 VÙNG ĐẤT VƯƠNG QUỐC MOLY</h3>
             <span style="font-size: 11px; color: #94a3b8;">Hệ thống địa danh thần tiên khôi phục nguyên vẹn 100% bản gốc</span>
           </div>
         </div>
@@ -1832,7 +1883,7 @@
       <div style="margin-bottom: 14px; border-radius: 14px; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.2); position: relative; max-height: 180px;">
         <img src="/assets/game_bg_square.jpg" alt="Quảng Trường Lâu Đài Moly" style="width: 100%; height: 180px; object-fit: cover; display: block;">
         <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(180deg, transparent 0%, rgba(10, 16, 28, 0.95) 100%); padding: 12px 16px;">
-          <span style="font-size: 14px; font-weight: 800; color: #fde047;">🏰 QUẢNG TRƯỜNG TRUNG TÂM VƯƠNG QUỐC CHUỘT CHŨI</span>
+          <span style="font-size: 14px; font-weight: 800; color: #fde047;"><img src="/assets/icons/game-home.png" class="moly-ui-ico" alt=""> QUẢNG TRƯỜNG TRUNG TÂM VƯƠNG QUỐC CHUỘT CHŨI</span>
           <p style="font-size: 11.5px; color: #e2e8f0; margin: 2px 0 0 0;">Nơi hội tụ của hơn 10,000 cư dân tham gia lễ hội, giao lưu kết bạn và chuẩn bị hành trình phiêu lưu.</p>
         </div>
       </div>
@@ -1843,7 +1894,7 @@
         <!-- Khu vực 1: Trung Tâm Hoàng Gia -->
         <div style="background: rgba(22, 34, 52, 0.7); border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 12px; padding: 14px;">
           <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
-            <span style="font-size: 13.5px; font-weight: 800; color: #fbbf24;">🏰 KHU VỰC HOÀNG GIA &amp; TRUNG TÂM ĐÔ THỊ (68 Bản Đồ)</span>
+            <span style="font-size: 13.5px; font-weight: 800; color: #fbbf24;"><img src="/assets/icons/game-home.png" class="moly-ui-ico" alt=""> KHU VỰC HOÀNG GIA &amp; TRUNG TÂM ĐÔ THỊ (68 Bản Đồ)</span>
             <span class="badge" style="background: rgba(245, 158, 11, 0.2); color: #fde047; font-size: 11px;">Khu Vực Chính</span>
           </div>
           <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; font-size: 12px; color: #cbd5e1;">
@@ -1925,7 +1976,7 @@
       </div>
 
       <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 14px; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, 0.12);">
-        <a href="/play.html" class="btn btn-primary" style="padding: 6px 18px; font-size: 12.5px; text-decoration: none;">🎮 Vào Game Khám Phá Bản Đồ</a>
+        <a href="/play.html" class="btn btn-primary" style="padding: 6px 18px; font-size: 12.5px; text-decoration: none;"><img src="/assets/icons/game-game.png" class="moly-ui-ico" alt=""> Vào Game Khám Phá Bản Đồ</a>
         <button type="button" class="nav-btn" onclick="closeKingdomInfoModal()" style="border-radius: 9999px; padding: 6px 18px;">Đóng</button>
       </div>
     </div>
@@ -1937,14 +1988,14 @@
       <div class="modal-header">
         <div style="display: flex; align-items: center; gap: 8px;">
           <button type="button" class="nav-btn" style="background: #334155; color: #fff; padding: 4px 10px; font-size: 12px; border-radius: 6px;" onclick="closeLeaderboardModal()">← Trở lại</button>
-          <h3>🏆 Bảng Vinh Danh Cư Dân Vương Quốc Moly</h3>
+          <h3><img src="/assets/icons/game-trophy.png" class="moly-ui-ico" alt=""> Bảng Vinh Danh Cư Dân Vương Quốc Moly</h3>
         </div>
         <button class="modal-close" onclick="closeLeaderboardModal()" title="Đóng cửa sổ (ESC)">&times;</button>
       </div>
       <div class="tab-btn-row">
-        <button class="tab-btn active" id="lb-tab-beans" onclick="switchLbTab('beans')">💰 Phú Hào Đậu Vàng</button>
-        <button class="tab-btn" id="lb-tab-vip" onclick="switchLbTab('vip')">👑 Cấp Bậc VIP</button>
-        <button class="tab-btn" id="lb-tab-smc" onclick="switchLbTab('smc')">🛡️ Hiệp Sĩ SMC</button>
+        <button class="tab-btn active" id="lb-tab-beans" onclick="switchLbTab('beans')"><img src="/assets/icons/game-coin.png" class="moly-ui-ico" alt=""> Phú Hào Đậu Vàng</button>
+        <button class="tab-btn" id="lb-tab-vip" onclick="switchLbTab('vip')"><img src="/assets/icons/game-crown.png" class="moly-ui-ico" alt=""> Cấp Bậc VIP</button>
+        <button class="tab-btn" id="lb-tab-smc" onclick="switchLbTab('smc')"><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""> Hiệp Sĩ SMC</button>
         <button class="tab-btn" id="lb-tab-lamu" onclick="switchLbTab('lamu')">⭐ Đậu Đậu Siêu Cấp</button>
       </div>
       <div style="max-height: 340px; overflow-y: auto;">
@@ -1975,7 +2026,7 @@
       <div class="modal-header">
         <div style="display: flex; align-items: center; gap: 8px;">
           <button type="button" class="nav-btn" style="background: #334155; color: #fff; padding: 4px 10px; font-size: 12px; border-radius: 6px;" onclick="closeNewspaperModal()">← Trở lại</button>
-          <h3>📰 Thời Báo Moly - Tuần Báo Vương Quốc Chuột Chũi</h3>
+          <h3><img src="/assets/icons/game-news.png" class="moly-ui-ico" alt=""> Thời Báo Moly - Tuần Báo Vương Quốc Chuột Chũi</h3>
         </div>
         <button class="modal-close" onclick="closeNewspaperModal()" title="Đóng cửa sổ (ESC)">&times;</button>
       </div>
@@ -2005,7 +2056,7 @@
         <div style="display: flex; align-items: center; gap: 10px;">
           <button type="button" class="nav-btn" style="background: rgba(255,255,255,0.1); color: #fff; padding: 5px 12px; font-size: 12px; border-radius: 9999px;" onclick="closeSmcModal()">← Trở lại</button>
           <div>
-            <h3 style="font-size: 17px; font-weight: 800; color: #ffffff; margin: 0;">🛡️ HỌC VIỆN NGHỀ NGHIỆP &amp; HIỆP SĨ SMC (SUPER MOLY CLUB)</h3>
+            <h3 style="font-size: 17px; font-weight: 800; color: #ffffff; margin: 0;"><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""> HỌC VIỆN NGHỀ NGHIỆP &amp; HIỆP SĨ SMC (SUPER MOLY CLUB)</h3>
             <span style="font-size: 11px; color: #94a3b8;">Cẩm nang danh vọng, quân trang độc quyền và trợ cấp Đậu Vàng hàng tháng</span>
           </div>
         </div>
@@ -2032,9 +2083,9 @@
             Gìn giữ an ninh vương quốc, tuần tra các tuyến phố và truy vết các manh mối của tên trộm bí ẩn RK.
           </p>
           <div style="font-size: 11.5px; color: #94a3b8; line-height: 1.45; background: rgba(10, 16, 28, 0.5); padding: 8px; border-radius: 8px;">
-            <div>🎯 <strong>Bài thi:</strong> Bắn trúng bia ngắm và giải đố trinh sát tại Đồn Cảnh Sát.</div>
-            <div>🎁 <strong>Quân trang:</strong> Mũ cảnh sát, dùi cùi bảo an và còi hiệu lệnh.</div>
-            <div>💰 <strong>Trợ cấp:</strong> <strong style="color: #fde047;">1,000 Đậu Vàng/tháng</strong></div>
+            <div><img src="/assets/icons/game-target.png" class="moly-ui-ico" alt=""> <strong>Bài thi:</strong> Bắn trúng bia ngắm và giải đố trinh sát tại Đồn Cảnh Sát.</div>
+            <div><img src="/assets/icons/game-gift.png" class="moly-ui-ico" alt=""> <strong>Quân trang:</strong> Mũ cảnh sát, dùi cùi bảo an và còi hiệu lệnh.</div>
+            <div><img src="/assets/icons/game-coin.png" class="moly-ui-ico" alt=""> <strong>Trợ cấp:</strong> <strong style="color: #fde047;">1,000 Đậu Vàng/tháng</strong></div>
           </div>
         </div>
 
@@ -2048,9 +2099,9 @@
             Chế biến các món ăn thơm ngon, súp nấm hảo hạng và pizza phục vụ các bữa tiệc hoàng gia.
           </p>
           <div style="font-size: 11.5px; color: #94a3b8; line-height: 1.45; background: rgba(10, 16, 28, 0.5); padding: 8px; border-radius: 8px;">
-            <div>🎯 <strong>Bài thi:</strong> Hoàn thành minigame nấu súp và làm bánh pizza đạt điểm A.</div>
-            <div>🎁 <strong>Quân trang:</strong> Mũ bếp trưởng hoàng gia, tạp dề vàng và thìa bạc.</div>
-            <div>💰 <strong>Trợ cấp:</strong> <strong style="color: #fde047;">800 Đậu Vàng/tháng</strong></div>
+            <div><img src="/assets/icons/game-target.png" class="moly-ui-ico" alt=""> <strong>Bài thi:</strong> Hoàn thành minigame nấu súp và làm bánh pizza đạt điểm A.</div>
+            <div><img src="/assets/icons/game-gift.png" class="moly-ui-ico" alt=""> <strong>Quân trang:</strong> Mũ bếp trưởng hoàng gia, tạp dề vàng và thìa bạc.</div>
+            <div><img src="/assets/icons/game-coin.png" class="moly-ui-ico" alt=""> <strong>Trợ cấp:</strong> <strong style="color: #fde047;">800 Đậu Vàng/tháng</strong></div>
           </div>
         </div>
 
@@ -2064,9 +2115,9 @@
             Gieo trồng hoa tuyết, bắp cải tím, nuôi tằm dệt lụa và thu hoạch bí ngô khổng lồ.
           </p>
           <div style="font-size: 11.5px; color: #94a3b8; line-height: 1.45; background: rgba(10, 16, 28, 0.5); padding: 8px; border-radius: 8px;">
-            <div>🎯 <strong>Bài thi:</strong> Trồng 50 cây hoa màu và đạt cấp độ chăm bón nông nghiệp.</div>
-            <div>🎁 <strong>Quân trang:</strong> Cuốc vàng, nón lá nông thôn và bình tưới cầu vồng.</div>
-            <div>💰 <strong>Trợ cấp:</strong> <strong style="color: #fde047;">800 Đậu Vàng/tháng</strong></div>
+            <div><img src="/assets/icons/game-target.png" class="moly-ui-ico" alt=""> <strong>Bài thi:</strong> Trồng 50 cây hoa màu và đạt cấp độ chăm bón nông nghiệp.</div>
+            <div><img src="/assets/icons/game-gift.png" class="moly-ui-ico" alt=""> <strong>Quân trang:</strong> Cuốc vàng, nón lá nông thôn và bình tưới cầu vồng.</div>
+            <div><img src="/assets/icons/game-coin.png" class="moly-ui-ico" alt=""> <strong>Trợ cấp:</strong> <strong style="color: #fde047;">800 Đậu Vàng/tháng</strong></div>
           </div>
         </div>
 
@@ -2080,9 +2131,9 @@
             Túc trực dập tắt các đám cháy rừng do rồng lửa gây ra, bảo vệ an toàn cho nhà cửa của cư dân.
           </p>
           <div style="font-size: 11.5px; color: #94a3b8; line-height: 1.45; background: rgba(10, 16, 28, 0.5); padding: 8px; border-radius: 8px;">
-            <div>🎯 <strong>Bài thi:</strong> Dập tắt 5 đám cháy thử nghiệm trong 60 giây.</div>
-            <div>🎁 <strong>Quân trang:</strong> Mũ bảo hộ chống lửa, vòi phun bọt tuyết và bình oxy.</div>
-            <div>💰 <strong>Trợ cấp:</strong> <strong style="color: #fde047;">1,200 Đậu Vàng/tháng</strong></div>
+            <div><img src="/assets/icons/game-target.png" class="moly-ui-ico" alt=""> <strong>Bài thi:</strong> Dập tắt 5 đám cháy thử nghiệm trong 60 giây.</div>
+            <div><img src="/assets/icons/game-gift.png" class="moly-ui-ico" alt=""> <strong>Quân trang:</strong> Mũ bảo hộ chống lửa, vòi phun bọt tuyết và bình oxy.</div>
+            <div><img src="/assets/icons/game-coin.png" class="moly-ui-ico" alt=""> <strong>Trợ cấp:</strong> <strong style="color: #fde047;">1,200 Đậu Vàng/tháng</strong></div>
           </div>
         </div>
 
@@ -2096,9 +2147,9 @@
             Lực lượng phản ứng nhanh tinh nhuệ, giải mã radar bí mật và bảo vệ bảo vật vương quốc.
           </p>
           <div style="font-size: 11.5px; color: #94a3b8; line-height: 1.45; background: rgba(10, 16, 28, 0.5); padding: 8px; border-radius: 8px;">
-            <div>🎯 <strong>Bài thi:</strong> Vượt qua 252 câu đố trí tuệ và bài thi trinh sát ban đêm.</div>
-            <div>🎁 <strong>Quân trang:</strong> Kính nhìn đêm, đồng hồ laser và áo choàng tàng hình.</div>
-            <div>💰 <strong>Trợ cấp:</strong> <strong style="color: #fde047;">1,500 Đậu Vàng/tháng</strong></div>
+            <div><img src="/assets/icons/game-target.png" class="moly-ui-ico" alt=""> <strong>Bài thi:</strong> Vượt qua 252 câu đố trí tuệ và bài thi trinh sát ban đêm.</div>
+            <div><img src="/assets/icons/game-gift.png" class="moly-ui-ico" alt=""> <strong>Quân trang:</strong> Kính nhìn đêm, đồng hồ laser và áo choàng tàng hình.</div>
+            <div><img src="/assets/icons/game-coin.png" class="moly-ui-ico" alt=""> <strong>Trợ cấp:</strong> <strong style="color: #fde047;">1,500 Đậu Vàng/tháng</strong></div>
           </div>
         </div>
 
@@ -2112,16 +2163,16 @@
             Đẳng cấp cao quý nhất của dũng sĩ Moly: Ấp nở trứng rồng thần và cưỡi rồng bay lượn hộ quốc.
           </p>
           <div style="font-size: 11.5px; color: #94a3b8; line-height: 1.45; background: rgba(10, 16, 28, 0.5); padding: 8px; border-radius: 8px;">
-            <div>🎯 <strong>Bài thi:</strong> Hoàn thành chuỗi nhiệm vụ ấp trứng và thuần hóa rồng lửa.</div>
-            <div>🎁 <strong>Quân trang:</strong> Chiến giáp rồng lửa, thương hiệp sĩ và cánh rồng bay.</div>
-            <div>💰 <strong>Trợ cấp:</strong> <strong style="color: #fde047;">2,500 Đậu Vàng/tháng</strong></div>
+            <div><img src="/assets/icons/game-target.png" class="moly-ui-ico" alt=""> <strong>Bài thi:</strong> Hoàn thành chuỗi nhiệm vụ ấp trứng và thuần hóa rồng lửa.</div>
+            <div><img src="/assets/icons/game-gift.png" class="moly-ui-ico" alt=""> <strong>Quân trang:</strong> Chiến giáp rồng lửa, thương hiệp sĩ và cánh rồng bay.</div>
+            <div><img src="/assets/icons/game-coin.png" class="moly-ui-ico" alt=""> <strong>Trợ cấp:</strong> <strong style="color: #fde047;">2,500 Đậu Vàng/tháng</strong></div>
           </div>
         </div>
 
       </div>
 
       <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 14px; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, 0.12);">
-        <a href="/play.html" class="btn btn-primary" style="padding: 6px 18px; font-size: 12.5px; text-decoration: none;">🎮 Vào Game Nhận Nhiệm Vụ SMC</a>
+        <a href="/play.html" class="btn btn-primary" style="padding: 6px 18px; font-size: 12.5px; text-decoration: none;"><img src="/assets/icons/game-game.png" class="moly-ui-ico" alt=""> Vào Game Nhận Nhiệm Vụ SMC</a>
         <button type="button" class="nav-btn" onclick="closeSmcModal()" style="border-radius: 9999px; padding: 6px 18px;">Đóng</button>
       </div>
     </div>
@@ -2133,13 +2184,13 @@
       <div class="modal-header">
         <div style="display: flex; align-items: center; gap: 8px;">
           <button type="button" class="nav-btn" style="background: #334155; color: #fff; padding: 4px 10px; font-size: 12px; border-radius: 6px;" onclick="closeFaqModal()">← Trở lại</button>
-          <h3>❓ Hướng Dẫn Cài Đặt &amp; Câu Hỏi Thường Gặp (FAQ)</h3>
+          <h3><img src="/assets/icons/game-faq.png" class="moly-ui-ico" alt=""> Hướng Dẫn Cài Đặt &amp; Câu Hỏi Thường Gặp (FAQ)</h3>
         </div>
         <button class="modal-close" onclick="closeFaqModal()" title="Đóng cửa sổ (ESC)">&times;</button>
       </div>
       <div style="max-height: 380px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px;">
         <div style="background: #0f172a; border-radius: 8px; padding: 12px; border: 1px solid #334155;">
-          <h4 style="color: #38bdf8; font-size: 14px; margin-bottom: 4px;">📱 Cài đặt bản Android (APK - 15 MB) như thế nào?</h4>
+          <h4 style="color: #38bdf8; font-size: 14px; margin-bottom: 4px;"><img src="/assets/icons/game-android.png" class="moly-ui-ico" alt=""> Cài đặt bản Android (APK - 15 MB) như thế nào?</h4>
           <p style="font-size: 12px; color: #cbd5e1; line-height: 1.5; margin: 0;">
             1. Bấm nút <strong>"Tải Bản Android"</strong> để tải file APK về điện thoại.<br>
             2. Mở file và chọn <em>"Cài đặt"</em>. Nếu điện thoại hiện cảnh báo nguồn lạ, chọn <em>"Cho phép cài đặt từ nguồn này"</em>.<br>
@@ -2147,13 +2198,13 @@
           </p>
         </div>
         <div style="background: #0f172a; border-radius: 8px; padding: 12px; border: 1px solid #334155;">
-          <h4 style="color: #34d399; font-size: 14px; margin-bottom: 4px;">💻 Chạy bản máy tính Windows (PC - 243 MB) có cần cài đặt không?</h4>
+          <h4 style="color: #34d399; font-size: 14px; margin-bottom: 4px;"><img src="/assets/icons/game-pc.png" class="moly-ui-ico" alt=""> Chạy bản máy tính Windows (PC - 243 MB) có cần cài đặt không?</h4>
           <p style="font-size: 12px; color: #cbd5e1; line-height: 1.5; margin: 0;">
             Bản máy tính là bản Portable độc lập hoàn toàn. Chỉ cần giải nén file <code>.zip</code> và bấm chạy trực tiếp file <code>Moly The Gioi Chuot Chui.exe</code>. Tỷ lệ hình ảnh chuẩn 12:7 sắc nét và không bao giờ bị lỗi viền đen.
           </p>
         </div>
         <div style="background: #0f172a; border-radius: 8px; padding: 12px; border: 1px solid #334155;">
-          <h4 style="color: #fde047; font-size: 14px; margin-bottom: 4px;">🌐 Chơi trên Web Ruffle có lưu dữ liệu không?</h4>
+          <h4 style="color: #fde047; font-size: 14px; margin-bottom: 4px;"><img src="/assets/icons/game-map.png" class="moly-ui-ico" alt=""> Chơi trên Web Ruffle có lưu dữ liệu không?</h4>
           <p style="font-size: 12px; color: #cbd5e1; line-height: 1.5; margin: 0;">
             Mọi dữ liệu nhân vật, trang phục, nhà cửa và thú cưng đều được đồng bộ tự động lên máy chủ đám mây. Bạn có thể đổi thiết bị thoải mái từ máy tính sang điện thoại mà không mất bất kỳ vật phẩm nào!
           </p>
@@ -2168,7 +2219,7 @@
   <!-- Kingdom BGM Player Widget (Ẩn theo yêu cầu để tránh vướng víu) -->
   <div id="moly-bgm-widget" style="display: none !important; position: fixed; bottom: 24px; right: 24px; z-index: 998; background: rgba(15, 23, 42, 0.95); border: 2px solid #f59e0b; border-radius: 50px; padding: 6px 16px; align-items: center; gap: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.5); backdrop-filter: blur(8px);">
     <button type="button" id="bgm-toggle-btn" onclick="toggleKingdomBgm()" style="width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, #f59e0b, #ff7e1b); border: none; color: #fff; font-size: 15px; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(245, 158, 11, 0.4);" title="Bật/Tắt Nhạc Nền Vương Quốc">
-      🎵
+      <img src="/assets/icons/game-sound.png" class="moly-ui-ico" alt="">
     </button>
     <div style="display: flex; flex-direction: column; max-width: 170px;">
       <span id="bgm-title" style="font-size: 11px; font-weight: 700; color: #fde68a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Lâu Đài Moly Hoàng Kim</span>
@@ -2389,7 +2440,7 @@
         if (qaBeans) qaBeans.textContent = (user.gold_beans || 0).toLocaleString();
         if (qaVip) qaVip.textContent = user.is_vip ? `VIP ${user.vip_level}` : "VIP 0";
 
-        if (navBtn) navBtn.innerHTML = `<img src="/assets/icons/glass-user.svg" class="moly-nav-icon" alt=""> ${uname} (VIP ${user.vip_level || 0}) <span class="caret">▾</span>`;
+        if (navBtn) navBtn.innerHTML = `<img src="/assets/icons/game-user.png" class="moly-nav-icon" alt=""> ${uname} (VIP ${user.vip_level || 0}) <span class="caret">▾</span>`;
 
         // Sync Mobile Dock Account Popup & Topbar
         dockLogins.forEach(el => el.style.display = "none");
@@ -2413,12 +2464,12 @@
         if (ddDash) ddDash.style.display = "none";
         if (ddLogout) ddLogout.style.display = "none";
 
-        if (navBtn) navBtn.innerHTML = `<img src="/assets/icons/glass-user.svg" class="moly-nav-icon" alt=""> Tài Khoản <span class="caret">▾</span>`;
+        if (navBtn) navBtn.innerHTML = `<img src="/assets/icons/game-user.png" class="moly-nav-icon" alt=""> Tài Khoản <span class="caret">▾</span>`;
 
         // Sync Mobile Dock Account Popup & Topbar for Guest
         dockLogins.forEach(el => el.style.display = "flex");
         dockLoggeds.forEach(el => el.style.display = "none");
-        if (topbarUserBtn) topbarUserBtn.innerHTML = `<img src="/assets/icons/glass-user.svg" style="width: 20px; height: 20px; display: block;" alt="">`;
+        if (topbarUserBtn) topbarUserBtn.innerHTML = `<img src="/assets/icons/game-user.png" style="width: 20px; height: 20px; display: block;" alt="">`;
       }
     }
 
@@ -2475,7 +2526,62 @@
       }
     }
 
-    // --- Web Login Handler ---
+    // --- Shared Web Login Helper ---
+    async function performWebLogin(identifier, pwd, remember) {
+      const resp = await fetch("/api/user/login", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ identifier: identifier, password: pwd })
+      });
+      const data = await resp.json();
+      if (data.ok && data.account) {
+        const acc = data.account;
+        acc.remember_me = !!remember;
+        acc.expires_at = remember ? null : (Date.now() + 3 * 3600 * 1000);
+        saveUser(acc);
+      }
+      return data;
+    }
+
+    // --- Quick Portal Login Handler (Cột Phải Trang Chủ) ---
+    async function handleQuickPortalLogin(e) {
+      e.preventDefault();
+      const identifier = document.getElementById("quick-login-id").value.trim();
+      const pwd = document.getElementById("quick-login-pwd").value;
+      const remember = document.getElementById("quick-login-remember").checked;
+      const msgBox = document.getElementById("quick-login-msg");
+      const btn = document.getElementById("btn-quick-login");
+      if (!msgBox || !btn) return;
+
+      btn.disabled = true;
+      btn.textContent = "Đang xác thực...";
+      msgBox.style.display = "none";
+
+      try {
+        const data = await performWebLogin(identifier, pwd, remember);
+        if (data.ok && data.account) {
+          msgBox.className = "portal-login-msg is-ok";
+          msgBox.textContent = "🎉 Đăng nhập thành công! Chào mừng trở lại.";
+          msgBox.style.display = "block";
+          if (window.MolyNotify) {
+            MolyNotify.toast("Đăng nhập tài khoản cư dân thành công!", "success");
+          }
+        } else {
+          msgBox.className = "portal-login-msg is-err";
+          msgBox.textContent = "❌ " + (data.message || "Sai tài khoản hoặc mật khẩu!");
+          msgBox.style.display = "block";
+        }
+      } catch (err) {
+        msgBox.className = "portal-login-msg is-err";
+        msgBox.textContent = "❌ Lỗi kết nối: " + err.message;
+        msgBox.style.display = "block";
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "🎮 ĐĂNG NHẬP & VÀO GAME";
+      }
+    }
+
+    // --- Web Login Handler (Modal) ---
     async function handleWebLogin(e) {
       e.preventDefault();
       const identifier = document.getElementById("login-identifier").value.trim();
@@ -2489,22 +2595,9 @@
       msgBox.style.display = "none";
 
       try {
-        const resp = await fetch("/api/user/login", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ identifier: identifier, password: pwd })
-        });
-        const data = await resp.json();
+        const data = await performWebLogin(identifier, pwd, remember);
         if (data.ok && data.account) {
-          const acc = data.account;
-          acc.remember_me = !!remember;
-          if (!remember) {
-            acc.expires_at = Date.now() + 3 * 3600 * 1000; // 3 Hours
-          } else {
-            acc.expires_at = null; // Indefinite until manual logout
-          }
-          saveUser(acc);
-          msgBox.style.color = "#34d399";
+          msgBox.style.color = "#059669";
           msgBox.textContent = "🎉 Đăng nhập thành công!";
           msgBox.style.display = "block";
           setTimeout(() => {
@@ -2527,6 +2620,39 @@
         btn.textContent = "Đăng Nhập";
       }
     }
+
+    // --- Banner Slide & News Filter Controls ---
+    let _portalSlideIdx = 0;
+    let _portalSlideTimer = null;
+    function setPortalSlide(idx) {
+      const slides = document.querySelectorAll("#portal-slides-track .portal-banner-slide");
+      const tabs = document.querySelectorAll(".banner-tab-pills .banner-tab-btn");
+      if (!slides.length) return;
+      _portalSlideIdx = ((idx % slides.length) + slides.length) % slides.length;
+      slides.forEach((el, i) => el.classList.toggle("active", i === _portalSlideIdx));
+      tabs.forEach((el, i) => el.classList.toggle("active", i === _portalSlideIdx));
+    }
+
+    function filterPortalNews(cat, btn) {
+      document.querySelectorAll(".news-tabs-row .news-tab-pill").forEach((b) => b.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+      document.querySelectorAll("#portal-news-list .portal-news-item").forEach((row) => {
+        const itemCat = row.getAttribute("data-cat");
+        row.style.display = (cat === "all" || itemCat === cat) ? "" : "none";
+      });
+    }
+
+    (function initPortalCarousel() {
+      const card = document.getElementById("portal-banner-card");
+      if (!card) return;
+      const startAuto = () => {
+        clearInterval(_portalSlideTimer);
+        _portalSlideTimer = setInterval(() => setPortalSlide(_portalSlideIdx + 1), 6500);
+      };
+      card.addEventListener("mouseenter", () => clearInterval(_portalSlideTimer));
+      card.addEventListener("mouseleave", startAuto);
+      startAuto();
+    })();
 
     // --- Web Register Handler ---
     async function handleWebRegister(e) {
@@ -3978,39 +4104,39 @@
   <!-- ================= MOLY QUICK PLAY LAUNCHER DOCK (DESKTOP & MOBILE RESPONSIVE) ================= -->
   <div class="moly-launcher-dock" id="moly-main-dock">
     <!-- Desktop-specific dock items (All rounded capsule pills) -->
-    <a href="/play.html" class="moly-dock-btn moly-dock-btn-primary dock-desktop-only" title="Chơi Trực Tiếp Trên Trình Duyệt Web"><img src="/assets/icons/glass-game.svg" class="moly-dock-glass-icon" alt=""> Chơi Ngay (Web)</a>
-    <a href="/download/Moly-The-Gioi-Chuot-Chui.zip" class="moly-dock-btn moly-dock-btn-secondary dock-desktop-only" download title="Tải Bản Cài Máy Tính PC"><img src="/assets/icons/glass-pc.svg" class="moly-dock-glass-icon" alt=""> Bản PC (.exe)</a>
-    <a href="/download/Moly-The-Gioi-Chuot-Chui.apk" class="moly-dock-btn moly-dock-btn-secondary dock-desktop-only" download title="Tải File APK Cài Điện Thoại Android"><img src="/assets/icons/glass-android.svg" class="moly-dock-glass-icon" alt=""> Bản Android (.apk)</a>
-    <button type="button" class="moly-dock-btn moly-dock-btn-zalopay dock-desktop-only" onclick="openRechargeTab()" title="Nạp Đậu Vàng &amp; VIP Qua Ngân Hàng hoặc ZaloPay"><img src="/assets/icons/glass-diamond.svg" class="moly-dock-glass-icon" alt=""> Nạp Đậu &amp; QR</button>
-    <button type="button" class="moly-dock-btn moly-dock-btn-secondary dock-desktop-only" onclick="openGiftcodeModal()" title="Nhập Mã Quà Tặng Nhận Quà Tân Thủ"><img src="/assets/icons/glass-gift.svg" class="moly-dock-glass-icon" alt=""> Giftcode</button>
-    <button type="button" class="moly-sound-btn dock-desktop-only" onclick="MolyAudio.toggle()" title="Bật/Tắt Hiệu Ứng Âm Thanh"><img src="/assets/icons/glass-sound.svg" class="moly-dock-glass-icon sound-icon" alt=""> <span class="sound-text">Âm thanh</span></button>
+    <a href="/play.html" class="moly-dock-btn moly-dock-btn-primary dock-desktop-only" title="Chơi Trực Tiếp Trên Trình Duyệt Web"><img src="/assets/icons/game-game.png" class="moly-dock-glass-icon" alt=""> Chơi Ngay (Web)</a>
+    <a href="/download/Moly-The-Gioi-Chuot-Chui.zip" class="moly-dock-btn moly-dock-btn-secondary dock-desktop-only" download title="Tải Bản Cài Máy Tính PC"><img src="/assets/icons/game-pc.png" class="moly-dock-glass-icon" alt=""> Bản PC (.exe)</a>
+    <a href="/download/Moly-The-Gioi-Chuot-Chui.apk" class="moly-dock-btn moly-dock-btn-secondary dock-desktop-only" download title="Tải File APK Cài Điện Thoại Android"><img src="/assets/icons/game-android.png" class="moly-dock-glass-icon" alt=""> Bản Android (.apk)</a>
+    <button type="button" class="moly-dock-btn moly-dock-btn-zalopay dock-desktop-only" onclick="openRechargeTab()" title="Nạp Đậu Vàng &amp; VIP Qua Ngân Hàng hoặc ZaloPay"><img src="/assets/icons/game-diamond.png" class="moly-dock-glass-icon" alt=""> Nạp Đậu &amp; QR</button>
+    <button type="button" class="moly-dock-btn moly-dock-btn-secondary dock-desktop-only" onclick="openGiftcodeModal()" title="Nhập Mã Quà Tặng Nhận Quà Tân Thủ"><img src="/assets/icons/game-gift.png" class="moly-dock-glass-icon" alt=""> Giftcode</button>
+    <button type="button" class="moly-sound-btn dock-desktop-only" onclick="MolyAudio.toggle()" title="Bật/Tắt Hiệu Ứng Âm Thanh"><img src="/assets/icons/game-sound.png" class="moly-dock-glass-icon sound-icon" alt=""> <span class="sound-text">Âm thanh</span></button>
 
     <!-- Mobile-specific Ergonomic App Bar (5 Tabs: Tải Về, Dịch Vụ, CHƠI NGAY Chính Giữa, Tài Khoản, Âm Thanh) -->
     
     <!-- Tab 1: Tải Về Popup -->
     <div class="moly-dock-tab-item dock-mobile-only">
       <button type="button" class="moly-dock-btn moly-dock-btn-secondary" id="dock-btn-download" onclick="toggleDockPopup('dock-popup-download', event)">
-        <span class="moly-dock-icon"><img src="/assets/icons/glass-download.svg" class="moly-mobile-dock-icon" alt=""></span>
+        <span class="moly-dock-icon"><img src="/assets/icons/game-download.png" class="moly-mobile-dock-icon" alt=""></span>
         <span class="moly-dock-label">Tải Về</span>
       </button>
       <div class="moly-dock-popup" id="dock-popup-download">
-        <div class="moly-popup-header">📥 Tải Bản Game Moly</div>
+        <div class="moly-popup-header"><img src="/assets/icons/game-download.png" class="moly-ui-ico" alt=""> Tải Bản Game Moly</div>
         <a href="/download/Moly-The-Gioi-Chuot-Chui.apk" class="moly-popup-item" download="Moly Thế Giới Chuột chũi.apk" onclick="closeAllDockPopups()">
-          <span class="popup-item-icon">📱</span>
+          <span class="popup-item-icon"><img src="/assets/icons/game-android.png" class="moly-ui-ico" alt=""></span>
           <div class="popup-item-info">
             <span class="popup-item-title">Bản Android (APK)</span>
             <span class="popup-item-desc">File APK 15 MB cài điện thoại</span>
           </div>
         </a>
         <a href="/download/Moly-The-Gioi-Chuot-Chui.zip" class="moly-popup-item" download="Moly Thế Giới Chuột chũi.zip" onclick="closeAllDockPopups()">
-          <span class="popup-item-icon">💻</span>
+          <span class="popup-item-icon"><img src="/assets/icons/game-pc.png" class="moly-ui-ico" alt=""></span>
           <div class="popup-item-info">
             <span class="popup-item-title">Bản Máy Tính (PC .exe)</span>
             <span class="popup-item-desc">243 MB chuẩn 60 FPS offline map</span>
           </div>
         </a>
         <a href="/play.html" class="moly-popup-item" onclick="closeAllDockPopups()">
-          <span class="popup-item-icon">🌐</span>
+          <span class="popup-item-icon"><img src="/assets/icons/game-map.png" class="moly-ui-ico" alt=""></span>
           <div class="popup-item-info">
             <span class="popup-item-title">Chơi Trực Tiếp Web</span>
             <span class="popup-item-desc">Mở trình duyệt chơi ngay lập tức</span>
@@ -4022,62 +4148,62 @@
     <!-- Tab 2: Dịch Vụ Popup -->
     <div class="moly-dock-tab-item dock-mobile-only">
       <button type="button" class="moly-dock-btn moly-dock-btn-secondary" id="dock-btn-services" onclick="toggleDockPopup('dock-popup-services', event)">
-        <span class="moly-dock-icon"><img src="/assets/icons/glass-diamond.svg" class="moly-mobile-dock-icon" alt=""></span>
+        <span class="moly-dock-icon"><img src="/assets/icons/game-diamond.png" class="moly-mobile-dock-icon" alt=""></span>
         <span class="moly-dock-label">Dịch Vụ</span>
       </button>
       <div class="moly-dock-popup" id="dock-popup-services">
-        <div class="moly-popup-header">💎 Tiện Ích &amp; Giao Dịch</div>
+        <div class="moly-popup-header"><img src="/assets/icons/game-diamond.png" class="moly-ui-ico" alt=""> Tiện Ích &amp; Giao Dịch</div>
         <button type="button" class="moly-popup-item" onclick="openRechargeTab(); closeAllDockPopups();">
-          <span class="popup-item-icon">⚡</span>
+          <span class="popup-item-icon"><img src="/assets/icons/game-target.png" class="moly-ui-ico" alt=""></span>
           <div class="popup-item-info">
             <span class="popup-item-title">Nạp Đậu &amp; QR Tự Động</span>
             <span class="popup-item-desc">Qua Ngân hàng hoặc ZaloPay</span>
           </div>
         </button>
         <button type="button" class="moly-popup-item" onclick="openGiftcodeModal(); closeAllDockPopups();">
-          <span class="popup-item-icon">🎁</span>
+          <span class="popup-item-icon"><img src="/assets/icons/game-gift.png" class="moly-ui-ico" alt=""></span>
           <div class="popup-item-info">
             <span class="popup-item-title">Nhập Mã Giftcode</span>
             <span class="popup-item-desc">Nhận quà tân thủ &amp; sự kiện</span>
           </div>
         </button>
         <button type="button" class="moly-popup-item" onclick="openSuperLamuModal(); closeAllDockPopups();">
-          <span class="popup-item-icon">🐾</span>
+          <span class="popup-item-icon"><img src="/assets/icons/game-lamu.png" class="moly-ui-ico" alt=""></span>
           <div class="popup-item-info">
             <span class="popup-item-title">Đậu Đậu Siêu Cấp</span>
             <span class="popup-item-desc">Viện nghiên cứu &amp; Quyền lợi VIP</span>
           </div>
         </button>
         <button type="button" class="moly-popup-item" onclick="openLeaderboardModal(); closeAllDockPopups();">
-          <span class="popup-item-icon">🏆</span>
+          <span class="popup-item-icon"><img src="/assets/icons/game-trophy.png" class="moly-ui-ico" alt=""></span>
           <div class="popup-item-info">
             <span class="popup-item-title">Bảng Xếp Hạng Cư Dân</span>
             <span class="popup-item-desc">Top giàu có &amp; điểm cống hiến</span>
           </div>
         </button>
         <button type="button" class="moly-popup-item" onclick="openNewspaperModal(); closeAllDockPopups();">
-          <span class="popup-item-icon">📰</span>
+          <span class="popup-item-icon"><img src="/assets/icons/game-news.png" class="moly-ui-ico" alt=""></span>
           <div class="popup-item-info">
             <span class="popup-item-title">Thời Báo Moly Tuần</span>
             <span class="popup-item-desc">Ấn bản tuần hoàn vương quốc</span>
           </div>
         </button>
         <button type="button" class="moly-popup-item" onclick="openSmcModal(); closeAllDockPopups();">
-          <span class="popup-item-icon">🛡️</span>
+          <span class="popup-item-icon"><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""></span>
           <div class="popup-item-info">
             <span class="popup-item-title">Cẩm Nang Hiệp Sĩ SMC</span>
             <span class="popup-item-desc">Cảnh sát, Bác sĩ, Nông dân</span>
           </div>
         </button>
         <button type="button" class="moly-popup-item" onclick="openKingdomInfoModal(); closeAllDockPopups();">
-          <span class="popup-item-icon">🗺️</span>
+          <span class="popup-item-icon"><img src="/assets/icons/game-map.png" class="moly-ui-ico" alt=""></span>
           <div class="popup-item-info">
             <span class="popup-item-title">257 Bản Đồ Vương Quốc</span>
             <span class="popup-item-desc">Thế giới thần tiên tuổi thơ</span>
           </div>
         </button>
         <button type="button" class="moly-popup-item" onclick="openFaqModal(); closeAllDockPopups();">
-          <span class="popup-item-icon">❓</span>
+          <span class="popup-item-icon"><img src="/assets/icons/game-faq.png" class="moly-ui-ico" alt=""></span>
           <div class="popup-item-info">
             <span class="popup-item-title">Hỏi Đáp FAQ &amp; Tân Thủ</span>
             <span class="popup-item-desc">Cẩm nang hướng dẫn đầy đủ</span>
@@ -4089,7 +4215,7 @@
     <!-- Tab 3 (CHÍNH GIỮA): NÚT CHƠI NGAY SIÊU TO NỔI BẬT -->
     <div class="moly-dock-tab-item moly-dock-hero-tab dock-mobile-only">
       <a href="/play.html" class="moly-dock-hero-btn" title="Vào Chơi Game Ngay">
-        <span class="hero-play-icon"><img src="/assets/icons/glass-game.svg" class="moly-hero-dock-icon" alt=""></span>
+        <span class="hero-play-icon"><img src="/assets/icons/game-game.png" class="moly-hero-dock-icon" alt=""></span>
         <span class="hero-play-label">CHƠI NGAY</span>
       </a>
     </div>
@@ -4097,7 +4223,7 @@
     <!-- Tab 4: Nhập Giftcode Nhanh -->
     <div class="moly-dock-tab-item dock-mobile-only">
       <button type="button" class="moly-dock-btn moly-dock-btn-secondary" id="dock-btn-giftcode" onclick="openGiftcodeModal(); closeAllDockPopups();" title="Nhập Mã Giftcode Đổi Quà Tân Thủ">
-        <span class="moly-dock-icon"><img src="/assets/icons/glass-gift.svg" class="moly-mobile-dock-icon" alt=""></span>
+        <span class="moly-dock-icon"><img src="/assets/icons/game-gift.png" class="moly-mobile-dock-icon" alt=""></span>
         <span class="moly-dock-label">Giftcode</span>
       </button>
     </div>
@@ -4105,28 +4231,28 @@
     <!-- Tab 5: Tài Khoản (Nằm Ở Mép Phải Chuẩn UX App Mobile) -->
     <div class="moly-dock-tab-item dock-mobile-only">
       <button type="button" class="moly-dock-btn moly-dock-btn-secondary" id="dock-btn-account" onclick="toggleDockPopup('dock-popup-account', event)" title="Quản Lý Tài Khoản Cư Dân">
-        <span class="moly-dock-icon"><img src="/assets/icons/glass-user.svg" class="moly-mobile-dock-icon" alt=""></span>
+        <span class="moly-dock-icon"><img src="/assets/icons/game-user.png" class="moly-mobile-dock-icon" alt=""></span>
         <span class="moly-dock-label">Tài Khoản</span>
       </button>
       <div class="moly-dock-popup" id="dock-popup-account">
-        <div class="moly-popup-header">👤 Quản Lý Tài Khoản</div>
+        <div class="moly-popup-header"><img src="/assets/icons/game-user.png" class="moly-ui-ico" alt=""> Quản Lý Tài Khoản</div>
         <!-- Khi là Khách (Chưa đăng nhập) -->
         <button type="button" class="moly-popup-item dock-guest-only" id="dock-item-login" onclick="openLoginTab(); closeAllDockPopups();">
-          <span class="popup-item-icon">🔑</span>
+          <span class="popup-item-icon"><img src="/assets/icons/game-key.png" class="moly-ui-ico" alt=""></span>
           <div class="popup-item-info">
             <span class="popup-item-title">Đăng Nhập</span>
             <span class="popup-item-desc">Vào tài khoản cư dân Moly</span>
           </div>
         </button>
         <button type="button" class="moly-popup-item dock-guest-only" id="dock-item-reg" onclick="openRegisterTab(); closeAllDockPopups();">
-          <span class="popup-item-icon">➕</span>
+          <span class="popup-item-icon"><img src="/assets/icons/game-plus.png" class="moly-ui-ico" alt=""></span>
           <div class="popup-item-info">
             <span class="popup-item-title">Đăng Ký Mới</span>
             <span class="popup-item-desc">Tạo tài khoản ID ngẫu nhiên</span>
           </div>
         </button>
         <button type="button" class="moly-popup-item dock-guest-only" id="dock-item-forgot" onclick="openForgotTab(); closeAllDockPopups();">
-          <span class="popup-item-icon">🔒</span>
+          <span class="popup-item-icon"><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""></span>
           <div class="popup-item-info">
             <span class="popup-item-title">Quên Mật Khẩu</span>
             <span class="popup-item-desc">Khôi phục qua mã OTP Gmail</span>
@@ -4135,21 +4261,21 @@
 
         <!-- Khi Đã Đăng Nhập -->
         <a href="/profile.html" class="moly-popup-item dock-logged-only" id="dock-item-profile" style="display: none;" onclick="closeAllDockPopups();">
-          <span class="popup-item-icon">👤</span>
+          <span class="popup-item-icon"><img src="/assets/icons/game-user.png" class="moly-ui-ico" alt=""></span>
           <div class="popup-item-info">
             <span class="popup-item-title" id="dock-logged-name">Hồ Sơ Cư Dân</span>
             <span class="popup-item-desc" id="dock-logged-sub">Xem Đậu Vàng, VIP &amp; Đổi MK</span>
           </div>
         </a>
         <button type="button" class="moly-popup-item dock-logged-only" id="dock-item-recharge-quick" style="display: none;" onclick="openRechargeTab(); closeAllDockPopups();">
-          <span class="popup-item-icon">💎</span>
+          <span class="popup-item-icon"><img src="/assets/icons/game-diamond.png" class="moly-ui-ico" alt=""></span>
           <div class="popup-item-info">
             <span class="popup-item-title">Nạp Đậu Vàng</span>
             <span class="popup-item-desc">Tự động cộng sau 3 giây</span>
           </div>
         </button>
         <button type="button" class="moly-popup-item dock-logged-only" id="dock-item-logout" style="display: none; color: #ef4444;" onclick="handleWebLogout(); closeAllDockPopups();">
-          <span class="popup-item-icon">🚪</span>
+          <span class="popup-item-icon"><img src="/assets/icons/game-logout.png" class="moly-ui-ico" alt=""></span>
           <div class="popup-item-info">
             <span class="popup-item-title" style="color: #ef4444;">Đăng Xuất Web</span>
             <span class="popup-item-desc">Thoát phiên đăng nhập trên web</span>
@@ -4161,7 +4287,7 @@
 
   <!-- Floating Sound Toggle FAB (Biến thành icon nổi ở mép phải màn hình cho mobile) -->
   <button type="button" class="moly-mobile-sound-fab moly-sound-btn" onclick="MolyAudio.toggle()" title="Bật/Tắt Âm Thanh" aria-label="Bật/Tắt Âm Thanh">
-    <span class="sound-icon"><img src="/assets/icons/glass-sound.svg" class="moly-fab-sound-icon" alt=""></span>
+    <span class="sound-icon"><img src="/assets/icons/game-sound.png" class="moly-fab-sound-icon" alt=""></span>
   </button>
 </body>
 </html>

@@ -2008,6 +2008,41 @@ small {
   filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.4));
 }
 
+img.moly-ui-ico {
+  width: 1.24em !important;
+  height: 1.24em !important;
+  min-width: 16px;
+  min-height: 16px;
+  vertical-align: -0.24em !important;
+  margin: 0 5px 0 0 !important;
+  display: inline-block !important;
+  object-fit: contain !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  filter: drop-shadow(0 1.5px 3px rgba(0, 0, 0, 0.25));
+}
+
+.drawer-item-icon img.moly-ui-ico,
+.drawer-ctrl-btn .ctrl-icon img.moly-ui-ico {
+  width: 24px !important;
+  height: 24px !important;
+  margin: 0 !important;
+  vertical-align: middle !important;
+}
+
+.inventory-item-icon img.moly-ui-ico {
+  width: 36px !important;
+  height: 36px !important;
+  margin: 0 !important;
+  vertical-align: middle !important;
+}
+
+.portal-section-title img.moly-ui-ico {
+  width: 24px !important;
+  height: 24px !important;
+  margin: 0 4px 0 0 !important;
+}
+
 /* ==========================================================================
    UNIVERSAL IMAGE ROUNDING (BO TRÒN GÓC CHO TẤT CẢ HÌNH ẢNH GAME & BANNER)
    ========================================================================== */
