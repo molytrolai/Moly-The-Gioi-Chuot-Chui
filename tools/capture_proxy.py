@@ -777,6 +777,20 @@ class ProxyHandler(BaseHTTPRequestHandler):
 
         if host in LOCAL_CONTROL_HOSTS or parsed.path.startswith("/api/admin/"):
             client_ip = self._client_ip()
+            if parsed.path == "/api/admin/verify_pin":
+                if not rate_limiter.check_login_allowed(client_ip):
+                    self._send_json({"ok": False, "error": "Đã nhập sai quá 5 lần! IP tạm thời bị khóa 15 phút."}, status=429)
+                    return
+                content_length = int(self.headers.get("Content-Length", 0))
+                payload = json.loads(self.rfile.read(content_length).decode("utf-8", errors="ignore"))
+                pin = str(payload.get("pin") or payload.get("security_pin") or "").strip()
+                if not pin or not accounts.verify_admin_pin(pin):
+                    rate_limiter.record_failed_login(client_ip)
+                    self._send_json({"ok": False, "error": "Mã PIN bảo mật 6 số không chính xác!"}, status=401)
+                    return
+                self._send_json({"ok": True, "pin_verified": True})
+                return
+
             if parsed.path == "/api/admin/login":
                 if not rate_limiter.check_login_allowed(client_ip):
                     self._send_json({"ok": False, "error": "Đã nhập sai quá 5 lần! IP tạm thời bị khóa 15 phút."}, status=429)

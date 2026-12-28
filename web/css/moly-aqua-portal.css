@@ -153,7 +153,19 @@ body.moly-aqua-day .nav-dropdown-btn:hover {
   transform: translateY(-1px);
 }
 
+body.moly-aqua-day .nav-dropdown {
+  position: relative;
+}
+
 body.moly-aqua-day .dropdown-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  min-width: 235px;
+  display: none;
+  flex-direction: column;
+  gap: 2px;
+  z-index: 1200;
   background: rgba(255, 255, 255, 0.96) !important;
   backdrop-filter: blur(18px) !important;
   border: 2px solid var(--aqua-border-sky) !important;
@@ -161,9 +173,24 @@ body.moly-aqua-day .dropdown-menu {
   box-shadow: 0 16px 36px rgba(14, 68, 118, 0.22) !important;
 }
 
+body.moly-aqua-day .dropdown-menu-right {
+  left: auto;
+  right: 0;
+}
+
+body.moly-aqua-day .nav-dropdown:hover .dropdown-menu,
+body.moly-aqua-day .nav-dropdown:focus-within .dropdown-menu,
+body.moly-aqua-day .nav-dropdown.open .dropdown-menu {
+  display: flex;
+}
+
 body.moly-aqua-day .dropdown-item {
   color: #173a5e !important;
   font-weight: 600 !important;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
 }
 
 body.moly-aqua-day .dropdown-item:hover {
@@ -961,20 +988,733 @@ body.moly-aqua-day .aqua-panel-warm input.aqua-input:focus,
   line-height: 1.4;
 }
 
-/* Keep existing Modals crisp & high-contrast over bright backdrop */
-body.moly-aqua-day .modal-box,
-body.moly-aqua-play .modal-box {
-  background: rgba(15, 28, 48, 0.94) !important;
-  color: #f8fafc !important;
-  border: 2px solid rgba(96, 179, 247, 0.55) !important;
-  box-shadow: 0 24px 60px rgba(8, 25, 52, 0.55) !important;
+/* ================= DAYLIGHT AQUA MODALS (RESPONSIVE DESKTOP / TABLET / MOBILE) ================= */
+body.moly-aqua-day .modal-overlay,
+body.moly-aqua-play .modal-overlay,
+body.moly-aqua-admin .modal-overlay {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 2050 !important;
+  padding: clamp(16px, 4dvh, 42px) clamp(12px, 3.5vw, 32px) !important;
+  align-items: safe center !important;
+  justify-content: center !important;
+  overflow-y: auto !important;
+  background: rgba(14, 48, 86, 0.45) !important;
+  backdrop-filter: blur(8px) !important;
 }
 
+body.moly-aqua-admin .modal-overlay {
+  z-index: 2150 !important;
+}
+
+body.moly-aqua-day .modal-box,
+body.moly-aqua-play .modal-box,
+body.moly-aqua-admin .modal,
+body.moly-aqua-admin .modal-box {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.98) 0%, rgba(235, 248, 255, 0.96) 100%) !important;
+  color: #16324f !important;
+  border: 2px solid rgba(74, 178, 248, 0.72) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 24px 56px rgba(14, 68, 118, 0.28), inset 0 2px 0 #ffffff !important;
+  width: min(100%, var(--modal-max-w, 480px)) !important;
+  max-height: calc(100dvh - clamp(44px, 9dvh, 96px)) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+}
+
+body.moly-aqua-day #modal-account.is-wide .modal-box,
+body.moly-aqua-play #modal-account.is-wide .modal-box {
+  --modal-max-w: 680px;
+}
+
+body.moly-aqua-day .modal-box .modal-header,
+body.moly-aqua-play .modal-box .modal-header,
+body.moly-aqua-admin .modal .modal-header,
+body.moly-aqua-admin .modal-box .modal-header {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 25 !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.98) 0%, rgba(224, 244, 255, 0.95) 100%) !important;
+  border-bottom: 1.5px solid rgba(96, 179, 247, 0.35) !important;
+  padding: 14px 20px !important;
+  margin: 0 !important;
+  flex-shrink: 0;
+}
+
+body.moly-aqua-day .modal-box .modal-header h3,
+body.moly-aqua-play .modal-box .modal-header h3,
+body.moly-aqua-admin .modal .modal-header h3,
+body.moly-aqua-admin .modal-box .modal-header h3 {
+  color: #0e3a63 !important;
+  font-family: "Baloo 2", "Nunito", sans-serif !important;
+  font-size: 18px !important;
+  margin: 0 !important;
+}
+
+body.moly-aqua-day .modal-close,
+body.moly-aqua-play .modal-close,
+body.moly-aqua-admin .modal-close {
+  color: #486988 !important;
+}
+
+body.moly-aqua-day .modal-close:hover,
+body.moly-aqua-play .modal-close:hover,
+body.moly-aqua-admin .modal-close:hover {
+  color: #ea580c !important;
+}
+
+.modal-scroll-body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  min-height: 0;
+  padding: 16px 20px 18px;
+}
+
+/* Fallback padding for existing modals without .modal-scroll-body wrapper */
+body.moly-aqua-day .modal-box > :not(.modal-header),
+body.moly-aqua-play .modal-box > :not(.modal-header),
+body.moly-aqua-admin .modal > :not(.modal-header) {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+body.moly-aqua-day .modal-box > :last-child:not(.modal-scroll-body),
+body.moly-aqua-play .modal-box > :last-child:not(.modal-scroll-body),
+body.moly-aqua-admin .modal > :last-child:not(.modal-scroll-body) {
+  padding-bottom: 18px;
+}
+
+body.moly-aqua-day .modal-box .modal-scroll-body,
+body.moly-aqua-play .modal-box .modal-scroll-body,
+body.moly-aqua-admin .modal .modal-scroll-body {
+  padding: 16px 20px 18px !important;
+}
+
+/* Clean Aqua Inputs & Tabs inside Modals */
+body.moly-aqua-day .modal-box .modal-label,
+body.moly-aqua-play .modal-box .modal-label,
+body.moly-aqua-admin .modal label,
+body.moly-aqua-admin .input-group label {
+  color: #15406b !important;
+  font-weight: 700 !important;
+  font-size: 12.5px !important;
+  margin-bottom: 4px !important;
+}
+
+body.moly-aqua-day .modal-box .modal-input,
+body.moly-aqua-day .modal-box input[type="text"],
+body.moly-aqua-day .modal-box input[type="password"],
+body.moly-aqua-day .modal-box input[type="email"],
+body.moly-aqua-day .modal-box input[type="date"],
+body.moly-aqua-day .modal-box select,
+body.moly-aqua-day .modal-box textarea,
+body.moly-aqua-play .modal-box .modal-input,
+body.moly-aqua-play .modal-box input[type="text"],
+body.moly-aqua-play .modal-box input[type="password"],
+body.moly-aqua-play .modal-box input[type="email"],
+body.moly-aqua-play .modal-box input[type="date"],
+body.moly-aqua-play .modal-box select,
+body.moly-aqua-play .modal-box textarea {
+  background: #ffffff !important;
+  color: #16324f !important;
+  border: 1.5px solid rgba(74, 178, 248, 0.55) !important;
+  border-radius: 12px !important;
+  padding: 9px 12px !important;
+  margin-bottom: 10px !important;
+  box-shadow: inset 0 2px 4px rgba(14, 68, 118, 0.05) !important;
+}
+
+body.moly-aqua-day .modal-box .modal-input:focus,
+body.moly-aqua-play .modal-box .modal-input:focus {
+  border-color: #ea580c !important;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.16) !important;
+}
+
+body.moly-aqua-day .tab-btn-row,
+body.moly-aqua-play:not(.aqua-night) .tab-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  background: rgba(214, 240, 255, 0.78) !important;
+  border: 1.5px solid rgba(74, 178, 248, 0.42) !important;
+  border-radius: 16px !important;
+  margin-bottom: 14px !important;
+  padding: 6px !important;
+}
+
+body.moly-aqua-day .tab-btn-row .tab-btn,
+body.moly-aqua-play .tab-btn-row .tab-btn {
+  padding: 6px 12px !important;
+  border-radius: 999px !important;
+  border: 1.5px solid rgba(74, 178, 248, 0.45) !important;
+  background: rgba(255, 255, 255, 0.85) !important;
+  color: #15406b !important;
+  font-size: 12.5px !important;
+  font-weight: 700 !important;
+}
+
+body.moly-aqua-day .tab-btn-row .tab-btn.active,
+body.moly-aqua-play .tab-btn-row .tab-btn.active {
+  background: linear-gradient(180deg, #ffab2e 0%, #ea580c 100%) !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+  box-shadow: 0 3px 0 #c2410c !important;
+}
+
+body.moly-aqua-day .modal-box .nav-btn,
+body.moly-aqua-play .modal-box .btn-ctrl {
+  border-radius: 999px !important;
+  font-weight: 700 !important;
+}
+
+body.moly-aqua-day .modal-box .nav-btn-primary,
+body.moly-aqua-play .modal-box .btn-ctrl-primary {
+  background: linear-gradient(180deg, #ffab2e 0%, #ea580c 100%) !important;
+  color: #ffffff !important;
+  border: 1.5px solid #ffffff !important;
+  box-shadow: 0 3px 0 #c2410c !important;
+}
+
+/* 2-Column Adaptive Grid for Compact Auth Forms */
+.moly-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 12px;
+}
+
+/* Hide bottom docks when full-screen auth or modal overlays are open */
+body:has(.modal-overlay.open) .moly-launcher-dock,
+body:has(.modal-overlay.open) .moly-mobile-topbar,
+body:has(.modal-overlay.open) .footer-admin-dot,
+body:has(.modal-overlay.open) .moly-sound-btn,
+body:has(.admin-auth-overlay.open) .moly-admin-dock,
+body:has(.modal-overlay.open) .moly-admin-dock {
+  display: none !important;
+}
+
+/* Subtabs & Secondary Buttons inside Daylight Aqua Modals */
+body.moly-aqua-day .modal-box .moly-subtab-bar,
+body.moly-aqua-play .modal-box .moly-subtab-bar {
+  background: rgba(214, 240, 255, 0.72) !important;
+  border: 1.5px solid rgba(74, 178, 248, 0.4) !important;
+  border-radius: 12px !important;
+}
+
+body.moly-aqua-day .modal-box .moly-subtab-bar .btn-ctrl:not(.btn-ctrl-primary),
+body.moly-aqua-play .modal-box .moly-subtab-bar .btn-ctrl:not(.btn-ctrl-primary) {
+  color: #15406b !important;
+}
+
+body.moly-aqua-day .modal-box .nav-btn-secondary,
+body.moly-aqua-day .modal-box button.nav-btn:not(.nav-btn-primary):not(.nav-btn-green):not(.nav-btn-blue),
+body.moly-aqua-play .modal-box button.btn-ctrl:not(.btn-ctrl-primary):not(.btn-ctrl-green):not(.btn-ctrl-blue) {
+  background: #e2e8f0 !important;
+  color: #1e293b !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+body.moly-aqua-day .modal-box .modal-link-muted,
+body.moly-aqua-play .modal-box .modal-link-muted {
+  color: #0369a1 !important;
+}
+
+/* Harmonize dark inline sub-cards inside Daylight Aqua Modals & Profile */
+body.moly-aqua-day .modal-box [style*="#0f172a"],
+body.moly-aqua-day .modal-box [style*="#1e293b"],
+body.moly-aqua-play:not(.aqua-night) .modal-box [style*="#0f172a"],
+body.moly-aqua-play:not(.aqua-night) .modal-box [style*="#1e293b"] {
+  background: rgba(255, 255, 255, 0.88) !important;
+  border-color: rgba(74, 178, 248, 0.45) !important;
+  color: #16324f !important;
+}
+
+body.moly-aqua-day .modal-box h4,
+body.moly-aqua-play:not(.aqua-night) .modal-box h4,
+body.moly-aqua-day .modal-box #dash-username,
+body.moly-aqua-play:not(.aqua-night) .modal-box #dash-username,
+body.moly-aqua-day .modal-box #rc-logged-nickname,
+body.moly-aqua-play:not(.aqua-night) .modal-box #rc-logged-nickname {
+  color: #0e3a63 !important;
+}
+
+body.moly-aqua-day .profile-panel [style*="rgba(15, 23, 42"] {
+  background: rgba(255, 255, 255, 0.85) !important;
+  border: 1.5px solid rgba(74, 178, 248, 0.4) !important;
+  color: #16324f !important;
+}
+
+body.moly-aqua-day .profile-panel .progress-bar-bg {
+  background: rgba(203, 235, 255, 0.9) !important;
+  border: 1px solid rgba(74, 178, 248, 0.45) !important;
+}
+
+body.moly-aqua-admin:not(.aqua-night) [style*="rgba(15, 23, 42"],
+body.moly-aqua-admin:not(.aqua-night) [style*="rgba(30, 41, 59"] {
+  background: rgba(255, 255, 255, 0.88) !important;
+  border-color: rgba(74, 178, 248, 0.48) !important;
+  color: #16324f !important;
+}
+
+body.moly-aqua-admin:not(.aqua-night) .text-muted {
+  color: #486988 !important;
+}
+
+/* Night-mode play.html keeps crisp dark modal if toggled */
+body.moly-aqua-play.aqua-night .modal-box {
+  background: rgba(15, 28, 48, 0.96) !important;
+  color: #f8fafc !important;
+  border-color: rgba(96, 179, 247, 0.45) !important;
+}
+
+body.moly-aqua-play.aqua-night .modal-box .modal-header {
+  background: rgba(15, 28, 48, 0.98) !important;
+}
+
+body.moly-aqua-play.aqua-night .modal-box .modal-header h3,
+body.moly-aqua-play.aqua-night .modal-box .modal-label {
+  color: #e2e8f0 !important;
+}
+
+body.moly-aqua-play.aqua-night .modal-box .modal-input {
+  background: rgba(15, 23, 42, 0.85) !important;
+  color: #f8fafc !important;
+}
+
+/* Daylight Aqua Footer + Discreet Corner Admin Entry */
 body.moly-aqua-day footer {
-  background: rgba(255, 255, 255, 0.78) !important;
+  position: relative;
+  background: rgba(255, 255, 255, 0.84) !important;
   backdrop-filter: blur(12px);
   border-top: 2px solid rgba(74, 178, 248, 0.45);
   color: #365775 !important;
+  padding: 18px 44px 18px 18px !important;
+}
+
+.footer-admin-dot {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  z-index: 45;
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  opacity: 0.16;
+  transition: opacity 0.25s ease, transform 0.2s ease;
+  text-decoration: none;
+}
+
+.footer-admin-dot:hover {
+  opacity: 0.72;
+  transform: scale(1.08);
+}
+
+.footer-admin-dot img {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .footer-admin-dot {
+    bottom: 84px;
+    right: 10px;
+  }
+}
+
+/* ================= PROFILE & ADMIN AQUA DAY/NIGHT SUPPORT ================= */
+body.moly-aqua-day .profile-hero-card,
+body.moly-aqua-day .profile-panel {
+  background: var(--aqua-glass) !important;
+  backdrop-filter: blur(var(--aqua-blur)) saturate(160%) !important;
+  border: 2px solid var(--aqua-border-sky) !important;
+  border-radius: 22px !important;
+  box-shadow: var(--aqua-shadow) !important;
+  color: #16324f !important;
+}
+
+body.moly-aqua-day .profile-panel-title,
+body.moly-aqua-day .profile-hero-card h1 {
+  color: #0e3a63 !important;
+  text-shadow: none !important;
+}
+
+body.moly-aqua-day .profile-hero-card span,
+body.moly-aqua-day .profile-panel p,
+body.moly-aqua-day .profile-panel label {
+  color: #365775 !important;
+}
+
+body.moly-aqua-day .profile-hero-card #prof-username {
+  color: #0e3a63 !important;
+}
+
+body.moly-aqua-day .profile-hero-card #prof-uid {
+  color: #ea580c !important;
+}
+
+body.moly-aqua-day .profile-hero-card .btn:not(.btn-primary):not(.btn-web) {
+  color: #0e3a63 !important;
+  text-shadow: none !important;
+}
+
+body.moly-aqua-day .profile-hero-card .btn.moly-logout-btn {
+  color: #b91c1c !important;
+  background: #fee2e2 !important;
+  border: 1.5px solid #f87171 !important;
+}
+
+body.moly-aqua-day .profile-panel .inventory-item-card {
+  background: rgba(255, 255, 255, 0.85) !important;
+  border: 1.5px solid rgba(74, 178, 248, 0.45) !important;
+  color: #143b61 !important;
+}
+
+body.moly-aqua-day .profile-panel input {
+  background: #ffffff !important;
+  color: #16324f !important;
+  border: 1.5px solid rgba(74, 178, 248, 0.5) !important;
+}
+
+body.moly-aqua-day .moly-admin-dock {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.94) 0%, rgba(226, 244, 255, 0.90) 100%) !important;
+  border: 2px solid var(--aqua-border-sky) !important;
+  box-shadow: 0 -4px 20px rgba(14, 68, 118, 0.16) !important;
+}
+
+body.moly-aqua-day .moly-admin-dock-btn {
+  color: #15406b !important;
+}
+
+/* Admin Daylight Aqua Mode + Night Toggle */
+body.moly-aqua-admin {
+  background-color: #bfeaff !important;
+  background-image:
+    linear-gradient(to bottom var(--in-oklab), rgba(40, 176, 255, 0.68) 0%, rgba(168, 232, 255, 0.54) 48%, rgba(226, 248, 255, 0.88) 100%),
+    url('/assets/game_bg_square.jpg') !important;
+  background-size: cover !important;
+  background-attachment: fixed !important;
+  color: #16324f !important;
+  font-family: "Nunito", "Segoe UI", Arial, sans-serif !important;
+}
+
+body.moly-aqua-admin .card,
+body.moly-aqua-admin .stat-card,
+body.moly-aqua-admin .tabs,
+body.moly-aqua-admin header .brand,
+body.moly-aqua-admin header .user-pill {
+  background: var(--aqua-glass) !important;
+  backdrop-filter: blur(14px) saturate(160%) !important;
+  border: 2px solid var(--aqua-border-sky) !important;
+  box-shadow: var(--aqua-shadow) !important;
+  color: #16324f !important;
+}
+
+body.moly-aqua-admin header .brand span,
+body.moly-aqua-admin .card-title,
+body.moly-aqua-admin h2,
+body.moly-aqua-admin h3,
+body.moly-aqua-admin h4 {
+  color: #0e3a63 !important;
+}
+
+body.moly-aqua-admin:not(.aqua-night) header .brand span {
+  background: none !important;
+  -webkit-background-clip: initial !important;
+  -webkit-text-fill-color: #0e3a63 !important;
+  color: #0e3a63 !important;
+}
+
+body.moly-aqua-admin:not(.aqua-night) header .user-pill .btn:not(.btn-primary):not(.btn-warning):not(.btn-danger):not(.btn-success):not(.btn-logout),
+body.moly-aqua-admin:not(.aqua-night) .admin-auth-head .btn {
+  color: #0e3a63 !important;
+  text-shadow: none !important;
+  background: #e0f2fe !important;
+  border: 1.5px solid #7dd3fc !important;
+}
+
+body.moly-aqua-admin:not(.aqua-night) #btn-open-pwd-modal.btn-warning {
+  background: linear-gradient(180deg, #f59e0b 0%, #d97706 100%) !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+body.moly-aqua-admin:not(.aqua-night) #adm-session-badge {
+  background: #e0f2fe !important;
+  border-color: #7dd3fc !important;
+  color: #0369a1 !important;
+  font-weight: 800 !important;
+}
+
+body.moly-aqua-admin .container {
+  padding-bottom: 105px !important;
+}
+
+@media (max-width: 1180px) {
+  body.moly-aqua-admin header {
+    width: calc(100% - 20px) !important;
+    max-width: 100% !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 10px !important;
+  }
+  body.moly-aqua-admin header .user-pill {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    max-width: 100% !important;
+    border-radius: 20px !important;
+    padding: 8px 12px !important;
+    gap: 6px !important;
+  }
+  body.moly-aqua-admin .tabs {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    border-radius: 20px !important;
+    padding: 8px !important;
+    gap: 6px !important;
+  }
+  body.moly-aqua-admin .tabs .tab-btn {
+    flex: 0 1 auto !important;
+  }
+}
+
+body.moly-aqua-admin .stat-title,
+body.moly-aqua-admin .stat-desc {
+  color: #3b5f80 !important;
+}
+
+body.moly-aqua-admin .tab-btn {
+  color: #15406b !important;
+  background: rgba(255, 255, 255, 0.72) !important;
+  border: 1.5px solid rgba(74, 178, 248, 0.4) !important;
+}
+
+body.moly-aqua-admin .tab-btn.active {
+  background: linear-gradient(180deg, #ffab2e 0%, #ea580c 100%) !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+body.moly-aqua-admin th {
+  background: rgba(214, 240, 255, 0.92) !important;
+  color: #0e3a63 !important;
+}
+
+body.moly-aqua-admin td {
+  color: #16324f !important;
+  border-bottom-color: rgba(74, 178, 248, 0.25) !important;
+}
+
+body.moly-aqua-admin input[type="text"],
+body.moly-aqua-admin input[type="password"],
+body.moly-aqua-admin input[type="email"],
+body.moly-aqua-admin input[type="number"],
+body.moly-aqua-admin select,
+body.moly-aqua-admin textarea,
+body.moly-aqua-admin .search-input {
+  background: #ffffff !important;
+  color: #16324f !important;
+  border: 1.5px solid rgba(74, 178, 248, 0.55) !important;
+  border-radius: 10px !important;
+}
+
+body.moly-aqua-admin .moly-admin-dock {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.94) 0%, rgba(226, 244, 255, 0.90) 100%) !important;
+  border: 2px solid var(--aqua-border-sky) !important;
+}
+
+body.moly-aqua-admin .moly-admin-dock-btn {
+  color: #15406b !important;
+}
+
+/* Admin Night Toggle (.aqua-night) */
+body.moly-aqua-admin.aqua-night {
+  background-color: #0b1324 !important;
+  background-image:
+    linear-gradient(to bottom var(--in-oklab), rgba(10, 20, 42, 0.88) 0%, rgba(15, 28, 56, 0.86) 100%),
+    url('/assets/game_bg_square.jpg') !important;
+  color: #f8fafc !important;
+}
+
+body.moly-aqua-admin.aqua-night .card,
+body.moly-aqua-admin.aqua-night .stat-card,
+body.moly-aqua-admin.aqua-night .tabs,
+body.moly-aqua-admin.aqua-night header .brand,
+body.moly-aqua-admin.aqua-night header .user-pill,
+body.moly-aqua-admin.aqua-night .modal,
+body.moly-aqua-admin.aqua-night .modal-box,
+body.moly-aqua-admin.aqua-night .login-box {
+  background: rgba(18, 28, 48, 0.92) !important;
+  border-color: rgba(74, 178, 248, 0.35) !important;
+  color: #f8fafc !important;
+}
+
+body.moly-aqua-admin.aqua-night .modal .modal-header,
+body.moly-aqua-admin.aqua-night .modal-box .modal-header {
+  background: rgba(18, 28, 48, 0.98) !important;
+}
+
+body.moly-aqua-admin.aqua-night header .brand span,
+body.moly-aqua-admin.aqua-night .card-title,
+body.moly-aqua-admin.aqua-night h2,
+body.moly-aqua-admin.aqua-night h3,
+body.moly-aqua-admin.aqua-night h4,
+body.moly-aqua-admin.aqua-night .modal label,
+body.moly-aqua-admin.aqua-night .input-group label {
+  color: #f8fafc !important;
+}
+
+body.moly-aqua-admin.aqua-night .stat-title,
+body.moly-aqua-admin.aqua-night .stat-desc {
+  color: #94a3b8 !important;
+}
+
+body.moly-aqua-admin.aqua-night .tab-btn {
+  background: rgba(30, 41, 59, 0.85) !important;
+  color: #e2e8f0 !important;
+}
+
+body.moly-aqua-admin.aqua-night th {
+  background: rgba(15, 23, 42, 0.94) !important;
+  color: #94a3b8 !important;
+}
+
+body.moly-aqua-admin.aqua-night td {
+  color: #e2e8f0 !important;
+}
+
+body.moly-aqua-admin.aqua-night input[type="text"],
+body.moly-aqua-admin.aqua-night input[type="password"],
+body.moly-aqua-admin.aqua-night input[type="email"],
+body.moly-aqua-admin.aqua-night input[type="number"],
+body.moly-aqua-admin.aqua-night select,
+body.moly-aqua-admin.aqua-night textarea,
+body.moly-aqua-admin.aqua-night .search-input {
+  background: #0f172a !important;
+  color: #f8fafc !important;
+}
+
+body.moly-aqua-admin.aqua-night .moly-admin-dock {
+  background: rgba(15, 23, 42, 0.92) !important;
+}
+
+body.moly-aqua-admin.aqua-night .moly-admin-dock-btn {
+  color: #cbd5e1 !important;
+}
+
+/* Separate 2-Layer Admin Gate Overlays */
+.admin-auth-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(14, 48, 86, 0.45);
+  backdrop-filter: blur(10px);
+  display: none;
+  align-items: safe center;
+  justify-content: center;
+  z-index: 999;
+  padding: clamp(16px, 4dvh, 44px) clamp(12px, 4vw, 32px);
+  overflow-y: auto;
+}
+
+.admin-auth-overlay.open {
+  display: flex;
+}
+
+.admin-auth-card {
+  width: min(100%, 400px);
+  max-height: calc(100dvh - clamp(44px, 9dvh, 92px));
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 22px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.98) 0%, rgba(235, 248, 255, 0.96) 100%);
+  border: 2px solid rgba(74, 178, 248, 0.72);
+  box-shadow: 0 24px 56px rgba(14, 68, 118, 0.30), inset 0 2px 0 #ffffff;
+  color: #16324f;
+}
+
+body.moly-aqua-admin.aqua-night .admin-auth-card {
+  background: rgba(18, 28, 48, 0.97);
+  border-color: rgba(74, 178, 248, 0.45);
+  color: #f8fafc;
+}
+
+body.moly-aqua-admin.aqua-night header .brand span {
+  -webkit-text-fill-color: #f8fafc !important;
+  color: #f8fafc !important;
+}
+
+.admin-auth-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 18px;
+  border-bottom: 1.5px solid rgba(74, 178, 248, 0.3);
+  flex-shrink: 0;
+}
+
+.admin-auth-head h3 {
+  font-family: "Baloo 2", "Nunito", sans-serif;
+  font-size: 17px;
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.admin-auth-body {
+  padding: 18px 20px 20px;
+  overflow-y: auto;
+  min-height: 0;
+}
+
+.admin-step-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 800;
+  background: #e0f2fe;
+  color: #0369a1;
+  border: 1px solid #7dd3fc;
+  margin-bottom: 10px;
+}
+
+body.moly-aqua-admin.aqua-night .admin-step-badge {
+  background: rgba(56, 189, 248, 0.16);
+  color: #38bdf8;
+  border-color: rgba(56, 189, 248, 0.4);
+}
+
+.pin-digits-input {
+  width: 100%;
+  padding: 12px 14px !important;
+  font-size: 22px !important;
+  font-weight: 800 !important;
+  letter-spacing: 8px !important;
+  text-align: center !important;
+  border-radius: 14px !important;
+}
+
+@media (max-width: 640px) {
+  .moly-form-grid {
+    grid-template-columns: 1fr;
+  }
+  body.moly-aqua-day .modal-box,
+  body.moly-aqua-play .modal-box,
+  body.moly-aqua-admin .modal,
+  .admin-auth-card {
+    border-radius: 18px !important;
+  }
+  .modal-scroll-body {
+    padding: 14px 16px !important;
+  }
 }
 
 /* ================= AQUA PLAY VIEWPORT (play.html) ================= */

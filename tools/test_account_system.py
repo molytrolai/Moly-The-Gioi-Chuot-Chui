@@ -143,6 +143,15 @@ class AccountSystemTest(unittest.TestCase):
         self.assertIn("knight", profs)
         self.assertEqual(profs["knight"]["level"], 2)
 
+    def test_verify_admin_pin(self) -> None:
+        self.assertTrue(self.mgr.verify_admin_pin("888888"))
+        self.assertFalse(self.mgr.verify_admin_pin("000000"))
+        self.assertFalse(self.mgr.verify_admin_pin(""))
+        ok, _ = self.mgr.change_admin_pin(DEFAULT_MOLY_ADMIN_ID, "888888", "654321")
+        self.assertTrue(ok)
+        self.assertTrue(self.mgr.verify_admin_pin("654321"))
+        self.assertFalse(self.mgr.verify_admin_pin("888888"))
+
 
 if __name__ == "__main__":
     unittest.main()

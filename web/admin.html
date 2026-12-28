@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bảng Điều Khiển Quản Trị - Moly - Thế Giới Chuột Chũi VN</title>
+  <title>Quản Trị Hệ Thống | Moly - Thế Giới Chuột Chũi VN</title>
   <link rel="icon" type="image/png" href="/assets/logo-square.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
   <script src="/js/moly-audio.js"></script>
   <script src="/js/moly-notify.js"></script>
   <style>
@@ -294,71 +297,91 @@
     .modal-actions { display: flex; gap: 10px; margin-top: 24px; justify-content: flex-end; }
   </style>
   <link rel="stylesheet" href="/css/moly-theme-2.0.css?v=2.6">
+  <link rel="stylesheet" href="/css/moly-aqua-portal.css?v=1.0">
 </head>
-<body>
+<body class="moly-aqua-admin">
+  <script>
+    if (localStorage.getItem("moly_admin_night") === "1") {
+      document.body.classList.add("aqua-night");
+    }
+  </script>
 
-  <!-- Login Modal (2-Factor: Password + PIN) -->
-  <div id="login-overlay" onclick="if(event.target===this){window.location.href='/';}" style="cursor: pointer;">
-    <div class="login-box" style="max-width: 440px; position: relative; cursor: default;">
-      <div class="modal-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; border-bottom: 1px solid var(--card-border); padding-bottom: 10px;">
-        <a href="/" class="btn btn-sm" style="background: #334155; color: #fff; text-decoration: none; font-size: 12px; padding: 4px 10px; border-radius: 6px;">← Trở lại</a>
-        <h3 style="font-size: 15px; color: #fff; margin: 0; font-weight: 700;"><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""> Quản Trị Hệ Thống</h3>
-        <a href="/" class="modal-close" style="color: #94a3b8; font-size: 24px; text-decoration: none; line-height: 1; cursor: pointer;" title="Đóng &amp; Thoát về Trang Chủ (ESC)">&times;</a>
+  <!-- Lớp 1: Xác Thực Mã PIN (Popup Độc Lập) -->
+  <div id="admin-pin-overlay" class="admin-auth-overlay open" onclick="if(event.target===this){window.location.href='/';}">
+    <div class="admin-auth-card" onclick="event.stopPropagation();">
+      <div class="admin-auth-head">
+        <a href="/" class="btn btn-sm" style="background: #e2e8f0; color: #1e293b; text-decoration: none; font-size: 12px; padding: 4px 10px; border-radius: 999px;">← Trang Chủ</a>
+        <h3><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""> Xác Thực Mã PIN</h3>
+        <a href="/" class="modal-close" style="font-size: 24px; text-decoration: none; line-height: 1;" title="Thoát">&times;</a>
       </div>
-
-      <img src="/assets/logo-square.png" alt="Moly Viet Logo" style="width: 70px; height: 70px; border-radius: 14px; margin-bottom: 10px;">
-      <h2>Trung Tâm Quản Trị Moly</h2>
-      <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 18px;">
-        Xác thực bảo mật 2 lớp: <strong>Mật Khẩu Quản Trị</strong> &amp; <strong>Mã PIN Cấp Cao</strong>
-      </p>
-
-      <!-- Form Đăng Nhập Quản Trị -->
-      <form id="login-form">
-        <div class="input-group">
-          <label>Tên Tài Khoản Quản Trị</label>
-          <input type="text" id="login-username" value="" placeholder="Nhập tên tài khoản quản trị..." autocomplete="username" required autofocus>
-          <div style="font-size: 11px; color: #64748b; margin-top: 4px;">Nhập tên tài khoản quản trị viên được cấp quyền truy cập.</div>
+      <div class="admin-auth-body">
+        <div style="text-align: center; margin-bottom: 12px;">
+          <span class="admin-step-badge">Lớp 1 / 2 &bull; Mã PIN Bảo Mật</span>
         </div>
-        <div class="input-group">
-          <label>Mật Khẩu Quản Trị</label>
-          <div style="position: relative;">
-            <input type="password" id="login-password" value="" placeholder="Nhập mật khẩu quản trị..." autocomplete="current-password" required style="padding-right: 44px; width: 100%;">
-            <button type="button" onclick="toggleAdmFieldVis('login-password', this)" style="position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:none;color:#64748b;cursor:pointer;font-size:18px;padding:4px;line-height:1;" title="Hiện/Ẩn mật khẩu">👁</button>
+        <form id="admin-pin-form">
+          <div class="input-group">
+            <label>Nhập Mã PIN (6 chữ số)</label>
+            <div style="position: relative;">
+              <input type="password" id="pin-step-input" class="pin-digits-input" value="" placeholder="••••••" maxlength="6" pattern="[0-9]{6}" inputmode="numeric" autocomplete="off" required autofocus style="padding-right: 42px;">
+              <button type="button" onclick="toggleAdmFieldVis('pin-step-input', this)" style="position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:none;color:#64748b;cursor:pointer;font-size:18px;padding:4px;line-height:1;" title="Hiện/Ẩn PIN">👁</button>
+            </div>
           </div>
-        </div>
-        <div class="input-group">
-          <label>Mã PIN Bảo Mật Hệ Thống (6 số bí mật)</label>
-          <div style="position: relative;">
-            <input type="password" id="login-pin" value="" placeholder="Nhập mã PIN bảo mật 6 số..." maxlength="6" pattern="[0-9]{6}" autocomplete="off" required style="padding-right: 44px; width: 100%;">
-            <button type="button" onclick="toggleAdmFieldVis('login-pin', this)" style="position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:none;color:#64748b;cursor:pointer;font-size:18px;padding:4px;line-height:1;" title="Hiện/Ẩn mã PIN">👁</button>
+          <div id="pin-step-error" style="color: #ef4444; font-size: 13px; margin-bottom: 10px; display: none;"></div>
+          <button type="submit" class="btn btn-primary" id="btn-verify-pin-step" style="width: 100%; border-radius: 999px; font-weight: 800; padding: 10px;">Tiếp Tục →</button>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 12px; font-size: 12px;">
+            <a href="javascript:void(0)" onclick="openAdminForgotModal()" style="color: #0369a1; text-decoration: none; font-weight: 700;">Quên Mật Khẩu / PIN?</a>
+            <a href="/" style="color: #64748b; text-decoration: none;">Thoát</a>
           </div>
-          <div style="font-size: 11px; color: #94a3b8; margin-top: 4px;">Lớp bảo mật thứ 2 bắt buộc để kích hoạt quyền điều khiển máy chủ.</div>
-        </div>
+        </form>
+      </div>
+    </div>
+  </div>
 
-        <!-- Tùy Chọn: Lưu Tài Khoản / Mật Khẩu & Duy Trì Đăng Nhập (Tự động đăng xuất sau 3h) -->
-        <div style="background: rgba(15, 23, 42, 0.65); border: 1px solid rgba(51, 65, 85, 0.7); border-radius: 8px; padding: 10px 12px; margin: 12px 0 16px 0; font-size: 12px; display: flex; flex-direction: column; gap: 8px;">
-          <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; color: #cbd5e1; user-select: none;">
-            <input type="checkbox" id="adm-remember-creds" style="width: 15px; height: 15px; accent-color: #3b82f6; cursor: pointer;">
-            <span><img src="/assets/icons/game-backup.png" class="moly-ui-ico" alt=""> <strong>Lưu tài khoản &amp; mật khẩu</strong> trên trình duyệt này</span>
-          </label>
-          <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; color: #cbd5e1; user-select: none;">
-            <input type="checkbox" id="adm-keep-logged-in" style="width: 15px; height: 15px; accent-color: #3b82f6; cursor: pointer;">
-            <span><img src="/assets/icons/game-clock.png" class="moly-ui-ico" alt=""> <strong>Duy trì đăng nhập</strong> (không tự động đăng xuất)</span>
-          </label>
+  <!-- Lớp 2: Đăng Nhập Quản Trị (Popup Độc Lập Sau Khi Đạt Mã PIN) -->
+  <div id="admin-login-overlay" class="admin-auth-overlay" onclick="if(event.target===this){window.location.href='/';}">
+    <div class="admin-auth-card" onclick="event.stopPropagation();">
+      <div class="admin-auth-head">
+        <button type="button" class="btn btn-sm" style="background: #e2e8f0; color: #1e293b; font-size: 12px; padding: 4px 10px; border-radius: 999px;" onclick="backToAdminPinLayer()">← Đổi PIN</button>
+        <h3><img src="/assets/icons/game-key.png" class="moly-ui-ico" alt=""> Đăng Nhập</h3>
+        <a href="/" class="modal-close" style="font-size: 24px; text-decoration: none; line-height: 1;" title="Thoát">&times;</a>
+      </div>
+      <div class="admin-auth-body">
+        <div style="text-align: center; margin-bottom: 12px;">
+          <span class="admin-step-badge">Lớp 2 / 2 &bull; Tài Khoản Quản Trị</span>
         </div>
+        <form id="login-form">
+          <div class="input-group">
+            <label>Tên Tài Khoản</label>
+            <input type="text" id="login-username" value="" placeholder="Nhập tài khoản quản trị..." autocomplete="username" required>
+          </div>
+          <div class="input-group">
+            <label>Mật Khẩu</label>
+            <div style="position: relative;">
+              <input type="password" id="login-password" value="" placeholder="Nhập mật khẩu..." autocomplete="current-password" required style="padding-right: 44px; width: 100%;">
+              <button type="button" onclick="toggleAdmFieldVis('login-password', this)" style="position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:none;color:#64748b;cursor:pointer;font-size:18px;padding:4px;line-height:1;" title="Hiện/Ẩn mật khẩu">👁</button>
+            </div>
+          </div>
 
-        <div style="display: flex; justify-content: flex-end; align-items: center; margin-bottom: 14px;">
-          <a href="javascript:void(0)" onclick="openAdminForgotModal()" style="color: #38bdf8; font-size: 12px; text-decoration: none;"><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""> Quên Mật Khẩu / Mã PIN?</a>
-        </div>
+          <div style="display: flex; flex-direction: column; gap: 6px; margin: 10px 0 14px; font-size: 12.5px;">
+            <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; user-select: none;">
+              <input type="checkbox" id="adm-remember-creds" style="width: 15px; height: 15px; accent-color: #0284c7; cursor: pointer;">
+              <span>Lưu tài khoản &amp; mật khẩu</span>
+            </label>
+            <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; user-select: none;">
+              <input type="checkbox" id="adm-keep-logged-in" style="width: 15px; height: 15px; accent-color: #0284c7; cursor: pointer;">
+              <span>Duy trì đăng nhập</span>
+            </label>
+          </div>
 
-        <button type="submit" class="btn btn-primary" id="btn-submit-login">Xác Thực &amp; Vào Bảng Quản Trị</button>
-        <div id="login-error" style="color: #ef4444; font-size: 13px; margin-top: 14px; display: none;"></div>
+          <div id="login-error" style="color: #ef4444; font-size: 13px; margin-bottom: 10px; display: none;"></div>
+          <button type="submit" class="btn btn-primary" id="btn-submit-login" style="width: 100%; border-radius: 999px; font-weight: 800; padding: 10px;">Đăng Nhập</button>
 
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 16px; padding-top: 12px; border-top: 1px solid #334155;">
-          <a href="/" class="btn btn-sm" style="background: #334155; color: #fff; text-decoration: none; padding: 6px 14px; font-size: 12px; border-radius: 6px;">← Trở Lại Trang Chủ</a>
-          <a href="/" class="btn btn-sm" style="background: #1e293b; color: #94a3b8; text-decoration: none; padding: 6px 14px; font-size: 12px; border-radius: 6px;">✕ Đóng Cửa Sổ</a>
-        </div>
-      </form>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 12px; font-size: 12px;">
+            <a href="javascript:void(0)" onclick="openAdminForgotModal()" style="color: #0369a1; text-decoration: none; font-weight: 700;">Quên Mật Khẩu / PIN?</a>
+            <a href="/" style="color: #64748b; text-decoration: none;">Về Trang Chủ</a>
+          </div>
+        </form>
+      </div>
     </div>
   </div>
 
@@ -425,14 +448,14 @@
   <header>
     <div class="brand">
       <img src="/assets/logo-square.png" alt="Logo">
-      <span>Moly - Thế Giới Chuột Chũi VN • Bảng Quản Trị Tối Cao</span>
+      <span>Moly VN &bull; Quản Trị</span>
     </div>
     <div class="user-pill">
-      <span id="adm-session-badge" style="display: inline-flex; align-items: center; gap: 4px; font-size: 11px; background: rgba(59, 130, 246, 0.2); border: 1px solid rgba(59, 130, 246, 0.4); color: #93c5fd; padding: 4px 10px; border-radius: 999px; margin-right: 6px;"><img src="/assets/icons/game-clock.png" class="moly-ui-ico" alt=""> Phiên: 03:00:00</span>
-      <span>🟢 Quản Trị Viên: <strong id="admin-user-display">00000000</strong> (VIP 19)</span>
-      <button class="btn btn-sm" style="background: linear-gradient(135deg, #7c3aed, #4f46e5); color: #fff; padding: 4px 10px; font-size: 12px; margin-left: 6px; font-weight: bold; border-radius: 6px;" onclick="switchToAdminHub()"><img src="/assets/icons/game-crown.png" class="moly-ui-ico" alt=""> Trung Tâm Admin</button>
+      <span id="adm-session-badge" style="display: inline-flex; align-items: center; gap: 4px; font-size: 11px; background: rgba(59, 130, 246, 0.14); border: 1px solid rgba(59, 130, 246, 0.35); color: #0369a1; padding: 4px 10px; border-radius: 999px; margin-right: 6px;"><img src="/assets/icons/game-clock.png" class="moly-ui-ico" alt=""> Phiên: 03:00:00</span>
+      <span>🟢 Admin: <strong id="admin-user-display">00000000</strong></span>
+      <button type="button" id="btn-admin-theme" class="btn btn-sm" style="background: rgba(255, 255, 255, 0.85); color: #15406b; border: 1.5px solid rgba(74, 178, 248, 0.55); padding: 4px 10px; font-size: 12px; margin-left: 6px; font-weight: 700; border-radius: 999px;" onclick="toggleAdminAquaNight()" title="Đổi giao diện Sáng / Đêm">🌙 Nền Tối</button>
       <button class="btn btn-sm btn-warning" id="btn-open-pwd-modal" style="padding: 4px 10px; font-size: 12px; margin-left: 4px;" onclick="openPasswordModal()"><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""> Đổi Pass &amp; PIN</button>
-      <a href="/" class="btn btn-sm" style="background: #334155; color: #fff; text-decoration: none; padding: 4px 10px; font-size: 12px; margin-left: 4px;"><img src="/assets/icons/game-map.png" class="moly-ui-ico" alt=""> Về Trang Chủ</a>
+      <a href="/" class="btn btn-sm" style="background: #e2e8f0; color: #1e293b; text-decoration: none; padding: 4px 10px; font-size: 12px; margin-left: 4px; border-radius: 999px;"><img src="/assets/icons/game-home.png" class="moly-ui-ico" alt=""> Trang Chủ</a>
       <button type="button" class="moly-sound-btn" onclick="MolyAudio.toggle()" style="margin-left: 4px;"><span class="sound-icon"><img src="/assets/icons/game-sound.png" class="moly-ui-ico" alt=""></span> <span class="sound-text">Âm thanh</span></button>
       <button class="btn-logout" id="btn-logout">Đăng Xuất</button>
     </div>
@@ -484,20 +507,18 @@
     <!-- Tab: Trung Tâm Quản Trị Hệ Thống & Admin -->
     <div id="tab-admin-hub">
       <!-- Khung Tiêu Đề Trung Tâm Admin -->
-      <div style="background: linear-gradient(135deg, rgba(88, 28, 135, 0.5) 0%, rgba(30, 27, 75, 0.7) 100%); border: 1px solid #7c3aed; border-radius: 12px; padding: 20px; margin-bottom: 24px;">
+      <div class="card" style="margin-bottom: 20px;">
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px;">
-          <div>
-            <div style="display: flex; align-items: center; gap: 10px;">
-              <span style="font-size: 28px;"><img src="/assets/icons/game-crown.png" class="moly-ui-ico" alt=""></span>
-              <div>
-                <h2 style="font-size: 20px; color: #fff; margin: 0;">Trung Tâm Quản Trị Viên &amp; Điều Hành Hệ Thống</h2>
-                <div style="font-size: 13px; color: #c4b5fd; margin-top: 4px;">Tổng hợp toàn bộ thông tin tài khoản admin, phân quyền phụ tá, an ninh bảo mật và phím tắt điều hành vương quốc Moly.</div>
-              </div>
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <span style="font-size: 26px;"><img src="/assets/icons/game-crown.png" class="moly-ui-ico" alt=""></span>
+            <div>
+              <h2 style="font-size: 19px; margin: 0;">Trung Tâm Quản Trị</h2>
+              <div style="font-size: 12.5px; color: var(--text-muted); margin-top: 2px;">Quản lý tài khoản, phiên đăng nhập và sao lưu hệ thống.</div>
             </div>
           </div>
           <div style="display: flex; gap: 8px;">
-            <button class="btn btn-sm btn-primary" onclick="loadAdminHubInfo()">🔄 Làm Mới Trạng Thái</button>
-            <a href="/api/admin/backup" class="btn btn-sm btn-success" download><img src="/assets/icons/game-backup.png" class="moly-ui-ico" alt=""> Tải Bản Sao Lưu DB (ZIP)</a>
+            <button class="btn btn-sm btn-primary" onclick="loadAdminHubInfo()">🔄 Làm Mới</button>
+            <a href="/api/admin/backup" class="btn btn-sm btn-success" download><img src="/assets/icons/game-backup.png" class="moly-ui-ico" alt=""> Tải Backup (ZIP)</a>
           </div>
         </div>
       </div>
@@ -562,11 +583,10 @@
 
       </div>
 
-      <!-- Trung Tâm Phím Tắt Điều Hành Thần Tốc (6 Quick Action Cards) -->
+      <!-- Phím Tắt Điều Hành (6 Quick Action Cards) -->
       <div class="card" style="margin-bottom: 24px;">
         <div class="card-header">
-          <span class="card-title"><img src="/assets/icons/game-rocket.png" class="moly-ui-ico" alt=""> Ma Trận Phím Tắt Điều Hành Thần Tốc (Quick Action Matrix)</span>
-          <span style="font-size: 12px; color: var(--text-muted);">Bấm để chuyển ngay đến mục tương ứng</span>
+          <span class="card-title"><img src="/assets/icons/game-rocket.png" class="moly-ui-ico" alt=""> Truy Cập Nhanh</span>
         </div>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 6px;">
           
@@ -1479,7 +1499,9 @@
           closeAdminForgotModal();
           document.getElementById("login-username").value = "admin";
           document.getElementById("login-password").value = pwd;
-          document.getElementById("login-pin").value = pin;
+          _verifiedAdminPin = pin;
+          const pinStep = document.getElementById("pin-step-input");
+          if (pinStep) pinStep.value = pin;
         } else {
           msgBox.style.color = "#ef4444";
           msgBox.textContent = "❌ " + res.message;
@@ -1523,7 +1545,9 @@
             closeAdminForgotModal();
             document.getElementById("login-username").value = "admin";
             document.getElementById("login-password").value = pwd;
-            document.getElementById("login-pin").value = pin;
+            _verifiedAdminPin = pin;
+            const pinStep = document.getElementById("pin-step-input");
+            if (pinStep) pinStep.value = pin;
             btn.disabled = false;
             btn.textContent = "Đặt Lại Thông Tin";
           }, 1500);
@@ -1566,7 +1590,49 @@
       }
     }
 
+    let _verifiedAdminPin = "";
+
+    function syncAdminThemeButton() {
+      const btn = document.getElementById("btn-admin-theme");
+      if (!btn) return;
+      const isNight = document.body.classList.contains("aqua-night");
+      btn.textContent = isNight ? "☀️ Nền Sáng" : "🌙 Nền Tối";
+    }
+
+    function toggleAdminAquaNight() {
+      const isNight = document.body.classList.toggle("aqua-night");
+      localStorage.setItem("moly_admin_night", isNight ? "1" : "0");
+      syncAdminThemeButton();
+    }
+
+    function showAdminAuthLayer(layer) {
+      const pinOv = document.getElementById("admin-pin-overlay");
+      const loginOv = document.getElementById("admin-login-overlay");
+      if (layer === "pin") {
+        if (loginOv) loginOv.classList.remove("open");
+        if (pinOv) pinOv.classList.add("open");
+      } else if (layer === "login") {
+        if (pinOv) pinOv.classList.remove("open");
+        if (loginOv) loginOv.classList.add("open");
+      } else {
+        if (pinOv) pinOv.classList.remove("open");
+        if (loginOv) loginOv.classList.remove("open");
+      }
+    }
+
+    function backToAdminPinLayer() {
+      _verifiedAdminPin = "";
+      const errBox = document.getElementById("login-error");
+      if (errBox) errBox.style.display = "none";
+      showAdminAuthLayer("pin");
+      setTimeout(() => {
+        const pinInp = document.getElementById("pin-step-input");
+        if (pinInp) pinInp.focus();
+      }, 60);
+    }
+
     function checkLogin() {
+      syncAdminThemeButton();
       const curToken = localStorage.getItem("moly_admin_token") || "";
       const expiresAt = parseInt(localStorage.getItem("moly_admin_expires_at") || "0", 10);
 
@@ -1576,7 +1642,7 @@
           return;
         }
         token = curToken;
-        document.getElementById("login-overlay").style.display = "none";
+        showAdminAuthLayer("none");
         startSessionCountdown(expiresAt);
         loadStats();
         loadAdminHubInfo();
@@ -1588,14 +1654,16 @@
         switchAdminTab("tab-admin-hub");
       } else {
         token = "";
+        _verifiedAdminPin = "";
         if (sessionTimerInterval) clearInterval(sessionTimerInterval);
-        document.getElementById("login-overlay").style.display = "flex";
+        showAdminAuthLayer("pin");
         initSavedAdminCredentials();
       }
     }
 
     function clearAdminSession(isExpired = false) {
       token = "";
+      _verifiedAdminPin = "";
       localStorage.removeItem("moly_admin_token");
       localStorage.removeItem("moly_admin_expires_at");
       if (sessionTimerInterval) clearInterval(sessionTimerInterval);
@@ -1604,7 +1672,9 @@
       if (isExpired) {
         alert("⏱️ Phiên làm việc quản trị đã hết hạn (sau 3 giờ). Vui lòng đăng nhập lại để tiếp tục quản lý hệ thống.");
       }
-      document.getElementById("login-overlay").style.display = "flex";
+      const pinInp = document.getElementById("pin-step-input");
+      if (pinInp) pinInp.value = "";
+      showAdminAuthLayer("pin");
       initSavedAdminCredentials();
     }
 
@@ -1661,11 +1731,65 @@
       sessionTimerInterval = setInterval(updateBadge, 1000);
     }
 
+    const pinFormEl = document.getElementById("admin-pin-form");
+    if (pinFormEl) {
+      pinFormEl.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const pinInp = document.getElementById("pin-step-input");
+        const pin = (pinInp ? pinInp.value : "").trim();
+        const errBox = document.getElementById("pin-step-error");
+        const btn = document.getElementById("btn-verify-pin-step");
+        if (errBox) errBox.style.display = "none";
+        btn.disabled = true;
+        btn.textContent = "Đang kiểm tra...";
+
+        try {
+          const resp = await fetch("/api/admin/verify_pin", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ pin: pin })
+          });
+          const data = await resp.json();
+          if (data.ok) {
+            _verifiedAdminPin = pin;
+            btn.disabled = false;
+            btn.textContent = "Tiếp Tục →";
+            showAdminAuthLayer("login");
+            initSavedAdminCredentials();
+            setTimeout(() => {
+              const userInp = document.getElementById("login-username");
+              const passInp = document.getElementById("login-password");
+              if (userInp && !userInp.value) userInp.focus();
+              else if (passInp) passInp.focus();
+            }, 60);
+          } else {
+            if (errBox) {
+              errBox.textContent = "❌ " + (data.error || "Mã PIN không chính xác!");
+              errBox.style.display = "block";
+            }
+            btn.disabled = false;
+            btn.textContent = "Tiếp Tục →";
+          }
+        } catch (err) {
+          if (errBox) {
+            errBox.textContent = "❌ Lỗi kết nối máy chủ: " + err.message;
+            errBox.style.display = "block";
+          }
+          btn.disabled = false;
+          btn.textContent = "Tiếp Tục →";
+        }
+      });
+    }
+
     document.getElementById("login-form").addEventListener("submit", async (e) => {
       e.preventDefault();
       const user = document.getElementById("login-username").value.trim();
       const pass = document.getElementById("login-password").value.trim();
-      const pin = document.getElementById("login-pin").value.trim();
+      const pin = _verifiedAdminPin;
+      if (!pin || pin.length !== 6) {
+        backToAdminPinLayer();
+        return;
+      }
       const rememberCreds = document.getElementById("adm-remember-creds")?.checked;
       const keepLoggedIn = document.getElementById("adm-keep-logged-in")?.checked;
       const errBox = document.getElementById("login-error");
@@ -1683,6 +1807,9 @@
         const data = await resp.json();
         if (data.ok && data.token) {
           token = data.token;
+          _verifiedAdminPin = "";
+          const pinInp = document.getElementById("pin-step-input");
+          if (pinInp) pinInp.value = "";
 
           // Lưu hoặc xóa thông tin tài khoản / mật khẩu
           if (rememberCreds) {
@@ -1708,19 +1835,19 @@
           localStorage.setItem("moly_admin_keep_logged_in", keepLoggedIn ? "1" : "0");
 
           btn.disabled = false;
-          btn.textContent = "Xác Thực & Vào Bảng Quản Trị";
+          btn.textContent = "Đăng Nhập";
           checkLogin();
         } else {
-          errBox.textContent = "❌ " + (data.error || "Mật khẩu hoặc mã PIN quản trị không chính xác!");
+          errBox.textContent = "❌ " + (data.error || "Tài khoản hoặc mật khẩu không chính xác!");
           errBox.style.display = "block";
           btn.disabled = false;
-          btn.textContent = "Xác Thực & Vào Bảng Quản Trị";
+          btn.textContent = "Đăng Nhập";
         }
       } catch (err) {
         errBox.textContent = "❌ Không thể kết nối máy chủ quản trị: " + err.message;
         errBox.style.display = "block";
         btn.disabled = false;
-        btn.textContent = "Xác Thực & Vào Bảng Quản Trị";
+        btn.textContent = "Đăng Nhập";
       }
     });
 

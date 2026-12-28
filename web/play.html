@@ -1061,51 +1061,41 @@
     <div class="modal-box">
       <div class="modal-header">
         <div style="display: flex; align-items: center; gap: 8px;">
-          <button type="button" class="btn-ctrl" style="background: #334155; color: #fff; padding: 4px 10px; font-size: 12px; border-radius: 6px;" onclick="closeAccountModal()">← Trở lại</button>
-          <h3 id="modal-account-title"><img src="/assets/icons/game-user.png" class="moly-ui-ico" alt=""> Quản Lý Tài Khoản Cư Dân</h3>
+          <h3 id="modal-account-title"><img src="/assets/icons/game-key.png" class="moly-ui-ico" alt=""> Đăng Nhập</h3>
         </div>
         <button class="modal-close" onclick="closeAccountModal()" title="Đóng cửa sổ (ESC)">&times;</button>
       </div>
 
+      <div class="modal-scroll-body">
       <!-- Navigation Tabs -->
       <div class="tab-btn-row">
         <button id="tab-btn-login" class="tab-btn active" onclick="switchAccountTab('login')">Đăng Nhập</button>
-        <button id="tab-btn-reg" class="tab-btn" onclick="switchAccountTab('reg')">Đăng Ký Mới</button>
-        <button id="tab-btn-forgot" class="tab-btn" onclick="switchAccountTab('forgot')">Quên / Đổi Pass</button>
-        <button id="tab-btn-dashboard" class="tab-btn" style="display: none;" onclick="switchAccountTab('dashboard')"><img src="/assets/icons/game-user.png" class="moly-ui-ico" alt=""> Hồ Sơ Cư Dân</button>
-        <button id="tab-btn-recharge" class="tab-btn" onclick="switchAccountTab('recharge')"><img src="/assets/icons/game-diamond.png" class="moly-ui-ico" alt=""> Mua Đậu &amp; Hội Viên</button>
+        <button id="tab-btn-reg" class="tab-btn" onclick="switchAccountTab('reg')">Đăng Ký</button>
+        <button id="tab-btn-forgot" class="tab-btn" onclick="switchAccountTab('forgot')">Quên Mật Khẩu</button>
+        <button id="tab-btn-dashboard" class="tab-btn" style="display: none;" onclick="switchAccountTab('dashboard')"><img src="/assets/icons/game-user.png" class="moly-ui-ico" alt=""> Hồ Sơ</button>
+        <button id="tab-btn-recharge" class="tab-btn" onclick="switchAccountTab('recharge')"><img src="/assets/icons/game-diamond.png" class="moly-ui-ico" alt=""> Nạp Đậu</button>
       </div>
 
       <!-- Tab 1: Đăng Nhập -->
       <div id="tab-content-login">
         <form onsubmit="handleWebLogin(event)">
-          <label class="modal-label">Tên Đăng Nhập Cư Dân (hoặc ID Moly)</label>
-          <input type="text" id="login-identifier" class="modal-input" placeholder="VD: an_moly2026 (hoặc ID Moly)" required>
+          <label class="modal-label">Tài Khoản / ID Moly</label>
+          <input type="text" id="login-identifier" class="modal-input" placeholder="VD: ten_tai_khoan hoặc ID" required>
           <label class="modal-label">Mật Khẩu</label>
           <input type="password" id="login-password" class="modal-input" placeholder="Nhập mật khẩu..." required>
           
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; font-size: 12px; color: #94a3b8;">
-            <label style="display: flex; align-items: center; gap: 4px; cursor: pointer;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; font-size: 12.5px; color: #486988;">
+            <label style="display: flex; align-items: center; gap: 5px; cursor: pointer;">
               <input type="checkbox" id="login-remember" checked> Ghi nhớ đăng nhập
             </label>
-            <a href="javascript:void(0)" onclick="openForgotTab()" style="color: #38bdf8; text-decoration: none;">Quên mật khẩu?</a>
+            <a href="javascript:void(0)" onclick="openForgotTab()" class="modal-link-muted" style="text-decoration: none; font-weight: 700;">Quên mật khẩu?</a>
           </div>
 
           <div id="login-msg" style="font-size: 13px; margin-bottom: 10px; display: none;"></div>
           
-          <div style="display: flex; justify-content: space-between; align-items: center;">
-            <a href="javascript:void(0)" onclick="openRegisterTab()" style="color: #ff7e1b; font-size: 13px; text-decoration: none; font-weight: 600;">👉 Chưa có tài khoản? Đăng ký ngay</a>
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;">
+            <a href="javascript:void(0)" onclick="openRegisterTab()" style="color: #ea580c; font-size: 13px; text-decoration: none; font-weight: 700;">Chưa có tài khoản? Đăng ký</a>
             <button type="submit" id="btn-submit-login" class="btn-ctrl btn-ctrl-primary">Đăng Nhập</button>
-          </div>
-
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 14px; padding-top: 10px; border-top: 1px solid #334155;">
-            <button type="button" class="btn-ctrl" style="background: #334155; color: #fff;" onclick="closeAccountModal()">← Trở lại</button>
-            <button type="button" class="btn-ctrl" onclick="closeAccountModal()">✕ Đóng</button>
-          </div>
-
-          <!-- Cổng Quản Trị Viên Bí Mật (Chỉ icon nhỏ xíu mờ trong suốt, không hiện chữ) -->
-          <div style="text-align: right; margin-top: 6px; padding-right: 4px;">
-            <a href="/admin.html" style="color: #64748b; font-size: 10px; opacity: 0.12; text-decoration: none; display: inline-block; transition: opacity 0.3s; cursor: pointer;" onmouseover="this.style.opacity='0.5'" onmouseout="this.style.opacity='0.12'" title="" tabindex="-1"><img src="/assets/icons/game-shield.png" class="moly-ui-ico" alt=""></a>
           </div>
         </form>
       </div>
@@ -1113,67 +1103,73 @@
       <!-- Tab 2: Đăng Ký Tài Khoản Mới -->
       <div id="tab-content-reg" style="display: none;">
         <form onsubmit="handleWebRegister(event)">
-          <label class="modal-label">Họ và Tên</label>
-          <input type="text" id="reg-fullname" class="modal-input" placeholder="VD: Nguyễn Văn An" required maxlength="50">
-
-          <label class="modal-label">Tên Đăng Nhập (Username)</label>
-          <input type="text" id="reg-username" class="modal-input" placeholder="VD: an_moly2026 (4-30 ký tự, a-z, 0-9, _)" required pattern="[a-zA-Z0-9_]{4,30}">
-          <div class="modal-hint">⚠️ Tên đăng nhập là định danh cố định, không thể thay đổi sau khi tạo. Không chứa dấu hay ký tự đặc biệt.</div>
-
-          <label class="modal-label">Biệt Danh Trong Game (Nickname)</label>
-          <input type="text" id="reg-nickname" class="modal-input" placeholder="VD: Bé Chuột Chũi Dũng Cảm" required maxlength="16">
+          <div class="moly-form-grid">
+            <div>
+              <label class="modal-label">Họ và Tên</label>
+              <input type="text" id="reg-fullname" class="modal-input" placeholder="VD: Nguyễn Văn An" required maxlength="50">
+            </div>
+            <div>
+              <label class="modal-label">Tên Đăng Nhập</label>
+              <input type="text" id="reg-username" class="modal-input" placeholder="4-30 ký tự (a-z, 0-9, _)" required pattern="[a-zA-Z0-9_]{4,30}">
+            </div>
+            <div>
+              <label class="modal-label">Biệt Danh Game</label>
+              <input type="text" id="reg-nickname" class="modal-input" placeholder="VD: Chuột Chũi Con" required maxlength="16">
+            </div>
+            <div>
+              <label class="modal-label">Ngày Sinh</label>
+              <input type="date" id="reg-birthday" class="modal-input" required value="2008-01-01">
+            </div>
+          </div>
 
           <label class="modal-label">Email / Gmail</label>
-          <input type="email" id="reg-email" class="modal-input" placeholder="VD: annguyen@gmail.com" required>
-          <div class="modal-hint">Dùng để xác thực và khôi phục mật khẩu khi cần.</div>
+          <input type="email" id="reg-email" class="modal-input" placeholder="VD: tenban@gmail.com" required>
 
-          <label class="modal-label">Ngày Tháng Năm Sinh</label>
-          <input type="date" id="reg-birthday" class="modal-input" required value="2008-01-01">
-
-          <label class="modal-label">Mật Khẩu (Tối thiểu 6 ký tự)</label>
-          <input type="password" id="reg-password" class="modal-input" placeholder="Nhập mật khẩu..." required minlength="6">
-
-          <label class="modal-label">Xác Nhận Mật Khẩu</label>
-          <input type="password" id="reg-password-confirm" class="modal-input" placeholder="Nhập lại mật khẩu..." required minlength="6">
+          <div class="moly-form-grid">
+            <div>
+              <label class="modal-label">Mật Khẩu</label>
+              <input type="password" id="reg-password" class="modal-input" placeholder="Tối thiểu 6 ký tự" required minlength="6">
+            </div>
+            <div>
+              <label class="modal-label">Xác Nhận Mật Khẩu</label>
+              <input type="password" id="reg-password-confirm" class="modal-input" placeholder="Nhập lại mật khẩu" required minlength="6">
+            </div>
+          </div>
 
           <div id="reg-msg" style="font-size: 13px; margin-bottom: 10px; display: none;"></div>
 
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 6px;">
-            <a href="javascript:void(0)" onclick="openLoginTab()" style="color: #38bdf8; font-size: 13px; text-decoration: none;">👉 Đã có tài khoản? Đăng nhập ngay</a>
-            <button type="submit" id="btn-submit-reg" class="btn-ctrl btn-ctrl-primary">Tạo Tài Khoản Ngay</button>
-          </div>
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 14px; padding-top: 10px; border-top: 1px solid #334155;">
-            <button type="button" class="btn-ctrl" style="background: #334155; color: #fff;" onclick="openLoginTab()">← Trở lại Đăng Nhập</button>
-            <button type="button" class="btn-ctrl" onclick="closeAccountModal()">✕ Đóng</button>
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 4px; flex-wrap: wrap;">
+            <a href="javascript:void(0)" onclick="openLoginTab()" class="modal-link-muted" style="font-size: 13px; text-decoration: none; font-weight: 700;">Đã có tài khoản? Đăng nhập</a>
+            <button type="submit" id="btn-submit-reg" class="btn-ctrl btn-ctrl-primary">Đăng Ký Ngay</button>
           </div>
         </form>
       </div>
 
-      <!-- Tab 3: Quên / Đặt Lại Mật Khẩu Trước Khi Đăng Nhập -->
+      <!-- Tab 3: Quên / Đặt Lại Mật Khẩu -->
       <div id="tab-content-forgot" style="display: none;">
         <!-- Switch Recovery Sub-tabs -->
-        <div style="display: flex; gap: 6px; margin-bottom: 12px; background: #0f172a; padding: 4px; border-radius: 8px;">
-          <button type="button" id="subtab-btn-otp" class="btn-ctrl btn-ctrl-primary" style="flex: 1; font-size: 11px; padding: 6px 4px;" onclick="switchForgotSubtab('otp')"><img src="/assets/icons/game-mail.png" class="moly-ui-ico" alt=""> Mã OTP Gmail</button>
-          <button type="button" id="subtab-btn-bday" class="btn-ctrl" style="flex: 1; font-size: 11px; padding: 6px 4px; background: transparent; color: #94a3b8;" onclick="switchForgotSubtab('bday')">📅 Ngày Sinh</button>
-          <button type="button" id="subtab-btn-contact" class="btn-ctrl" style="flex: 1; font-size: 11px; padding: 6px 4px; background: transparent; color: #94a3b8;" onclick="switchForgotSubtab('contact')">📞 Liên Hệ QTV</button>
+        <div class="moly-subtab-bar" style="display: flex; gap: 6px; margin-bottom: 12px; padding: 4px;">
+          <button type="button" id="subtab-btn-otp" class="btn-ctrl btn-ctrl-primary" style="flex: 1; font-size: 11px; padding: 6px 4px;" onclick="switchForgotSubtab('otp')"><img src="/assets/icons/game-mail.png" class="moly-ui-ico" alt=""> OTP Gmail</button>
+          <button type="button" id="subtab-btn-bday" class="btn-ctrl" style="flex: 1; font-size: 11px; padding: 6px 4px; background: transparent;" onclick="switchForgotSubtab('bday')">📅 Ngày Sinh</button>
+          <button type="button" id="subtab-btn-contact" class="btn-ctrl" style="flex: 1; font-size: 11px; padding: 6px 4px; background: transparent;" onclick="switchForgotSubtab('contact')">📞 Liên Hệ QTV</button>
         </div>
 
         <!-- Subtab 1: OTP Gmail -->
         <div id="subtab-view-otp">
-          <p style="font-size: 12px; color: #94a3b8; margin-bottom: 12px;">
-            Hệ thống sẽ gửi mã xác thực bí mật gồm 6 chữ số đến địa chỉ Gmail đã đăng ký của bạn.
+          <p style="font-size: 12px; color: #486988; margin-bottom: 10px;">
+            Nhập tài khoản hoặc Email để nhận mã OTP 6 số.
           </p>
 
           <!-- Step 1: Nhập định danh và gửi OTP -->
           <div id="otp-step-1">
-            <label class="modal-label">Tên Đăng Nhập, ID Moly hoặc Email</label>
-            <input type="text" id="otp-identifier" class="modal-input" placeholder="VD: an_moly2026, 64298193 hoặc an@gmail.com" required>
+            <label class="modal-label">Tài Khoản, ID Moly hoặc Email</label>
+            <input type="text" id="otp-identifier" class="modal-input" placeholder="VD: ten_tai_khoan hoặc tenban@gmail.com" required>
             
             <div id="otp-send-msg" style="font-size: 13px; margin-bottom: 10px; display: none;"></div>
 
-            <div style="display: flex; justify-content: space-between; align-items: center;">
-              <a href="javascript:void(0)" onclick="openLoginTab()" style="color: #94a3b8; font-size: 13px; text-decoration: none;">👈 Quay lại Đăng Nhập</a>
-              <button type="button" id="btn-send-otp" class="btn-ctrl btn-ctrl-primary" onclick="handleSendOtp()"><img src="/assets/icons/game-mail.png" class="moly-ui-ico" alt=""> Gửi Mã OTP Đến Gmail</button>
+            <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;">
+              <a href="javascript:void(0)" onclick="openLoginTab()" class="modal-link-muted" style="font-size: 13px; text-decoration: none; font-weight: 700;">← Đăng nhập</a>
+              <button type="button" id="btn-send-otp" class="btn-ctrl btn-ctrl-primary" onclick="handleSendOtp()"><img src="/assets/icons/game-mail.png" class="moly-ui-ico" alt=""> Gửi Mã OTP</button>
             </div>
           </div>
 
@@ -1369,8 +1365,8 @@
 
       <!-- Tab 5: Mua Đậu & Trở Thành Hội Viên Siêu Cấp -->
       <div id="tab-content-recharge" style="display: none;">
-        <p style="font-size: 12.5px; color: #94a3b8; margin-bottom: 12px; line-height: 1.5;">
-          Kích hoạt quyền lợi chỉ từ <strong style="color: #fde047;">10.000đ</strong> để nhận <strong style="color: #fde047;">100 Đậu Vàng</strong> và đạt cấp <strong style="color: #c084fc;">Hội Viên Siêu Cấp VIP 2</strong>. Điểm tích lũy được <strong>bảo lưu vĩnh viễn</strong>, cấp bậc tối đa lên đến <strong style="color: #fbbf24;">VIP 19 Thần Thoại</strong>!
+        <p style="font-size: 12px; color: #486988; margin-bottom: 10px; line-height: 1.4;">
+          Từ <strong>10.000đ</strong> = <strong>100 Đậu Vàng</strong> + <strong>VIP 2</strong> (bảo lưu vĩnh viễn tới <strong>VIP 19</strong>).
         </p>
 
         <div class="recharge-layout-grid">
@@ -1598,6 +1594,7 @@
           </div>
         </div>
       </div>
+      </div><!-- /.modal-scroll-body -->
     </div>
   </div>
 
@@ -2239,15 +2236,16 @@
       if (btn) btn.classList.add("active");
 
       const titleEl = document.getElementById("modal-account-title");
-      if (tab === "login" && titleEl) titleEl.textContent = "🔑 Đăng Nhập Cư Dân";
-      else if (tab === "reg" && titleEl) titleEl.textContent = "➕ Tạo Tài Khoản Cư Dân Mới";
+      const ico = (f) => `<img src="/assets/icons/${f}" class="moly-ui-ico" alt=""> `;
+      if (tab === "login" && titleEl) titleEl.innerHTML = ico("game-key.png") + "Đăng Nhập";
+      else if (tab === "reg" && titleEl) titleEl.innerHTML = ico("game-plus.png") + "Đăng Ký";
       else if (tab === "forgot") {
-        if (titleEl) titleEl.textContent = "🔒 Quên / Đặt Lại Mật Khẩu";
+        if (titleEl) titleEl.innerHTML = ico("game-shield.png") + "Quên Mật Khẩu";
         if (typeof switchForgotSubtab === 'function') switchForgotSubtab('otp');
       }
-      else if (tab === "dashboard" && titleEl) titleEl.textContent = "👤 Bảng Quản Lý Hồ Sơ Cư Dân";
+      else if (tab === "dashboard" && titleEl) titleEl.innerHTML = ico("game-user.png") + "Hồ Sơ";
       else if (tab === "recharge") {
-        if (titleEl) titleEl.textContent = "💎 Cửa Hàng Đậu Vàng & Hội Viên Siêu Cấp";
+        if (titleEl) titleEl.innerHTML = ico("game-diamond.png") + "Nạp Đậu & VIP";
         prepareRechargeUI();
       }
     }
