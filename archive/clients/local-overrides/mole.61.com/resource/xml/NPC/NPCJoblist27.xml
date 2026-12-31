@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListAll>   
+ 
+      <item NPCID="1004" NPCname="David" NPCnamess="1004_">
+		 <npcTips msg="no" tips="no" changID="no" Job="yes" />
+	     <JobList JobID="63" msg0="Bạn đã đến Đài phun nước quyền năng chưa? Cái đầu đầy lông từ Rừng Đen đã trở lại! rr Cái gì, cậu không hiểu Maomaotou đang nói gì à? rr Thật ra thì tôi cũng... rr Nhưng với tư cách là một nhà phát minh, tôi dự định phát triển một bộ thiết bị có thể dịch ngôn ngữ Rừng Đen. rr Bạn có muốn chế tạo thiết bị này với tôi không?" msg1="Chúng tôi vẫn chưa hoàn thành việc phát minh ra thiết bị dịch các ngôn ngữ của Rừng Đen. Hãy tiếp tục công việc khó khăn! Chỉ cần bạn có thể giúp tôi tìm tài liệu một cách cẩn thận, David, tôi tin rằng nó sẽ thành công!" msg2="Bạn thật tuyệt vời, bạn đã tìm thấy tất cả những kho báu quý hiếm này. rr Tôi tin đây sẽ là một phát minh vĩ đại chưa từng có, haha! rr Bây giờ tôi bắt đầu làm nó!" msg3="Xin chào, Mũ phiên dịch Maomao đã có sẵn trong rương kho báu của bạn, hãy đội nó vào và đi đến khu rừng mọng! Mao Mao Tou có rất nhiều điều muốn nói với bạn. Chúc bạn trò chuyện vui vẻ với Mao Mao Tou!" needGood="190192;190193;190194;190195" getGood="12543" needGoodname="Lá dưới lâu đài, da rơi, rượu lửa đóng chai, quả mọng đen kỳ lạ" getGoodname="Mũ dịch thuật Maomaotou" changID="no" />
+      </item>
+      
+</ListAll>

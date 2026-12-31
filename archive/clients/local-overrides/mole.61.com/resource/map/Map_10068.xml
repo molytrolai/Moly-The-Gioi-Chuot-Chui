@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 	</NpcList>
@@ -8,8 +8,8 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10007" Face="正常" Msg="这次的Lamu运动会，举办胡相当成功啊" Option="运动会大队颁奖$MVP小队颁奖$Lamu装扮领取$伙还有事！$" Cmd="none" Param="6" AddTaskOption="1" />
-		<Talk ID="2" NpcID="10150" Face="正常" Msg="{$username}，谢谢你为我们传递圣火，我将施法为圣坛灌注能量，让我们共同期待3月3日19:30，圣坛被点燃的那一刻！" Option="嗯，好呀！" Cmd="act" Param="lamuSportsEnd" />
+		<Talk ID="1" NpcID="10007" Face="正常" Msg="Trò chơi Lamu này khá thành công." Option="Giải thưởng đội đại hội thể thao$Giải thưởng đội MVP$Bộ sưu tập trang phục Lamu$Có điều gì đó khác đang diễn ra!$" Cmd="none" Param="6" AddTaskOption="1" />
+		<Talk ID="2" NpcID="10150" Face="正常" Msg="{$username}，谢谢你为我们传递圣火，我将施法为圣坛灌注能量，让我们共同期待3月3日19:30，圣坛被点燃的那一刻！" Option="Vâng, tốt!" Cmd="act" Param="lamuSportsEnd" />
 	</Talks>
 	
 	<Triggers>

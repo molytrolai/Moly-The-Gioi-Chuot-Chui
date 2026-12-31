@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 	
@@ -9,6 +9,6 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10015" Face="正常" Msg="什么时候我要去采访一下天使，天使真是太厉害了，我亲眼见过天使把暗黑势力给打败了。" Option="我Biết rồi nha!" Cmd="none" Param="1" AddTaskOption="1" />
+		<Talk ID="1" NpcID="10015" Face="正常" Msg="Thỉnh thoảng tôi sẽ phỏng vấn các thiên thần. Các thiên thần rất mạnh mẽ. Tôi đã tận mắt chứng kiến ​​họ đánh bại thế lực bóng tối." Option="Mình Biết rồi nha!" Cmd="none" Param="1" AddTaskOption="1" />
 	</Talks>
 </Map>

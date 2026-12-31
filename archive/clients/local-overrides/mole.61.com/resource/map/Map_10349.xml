@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
-		<Npc ID="10231" Layer="depthLevel" Name="莎士比亚" Ex="495" Ey="495" Cmd="none" Param="1" AddTaskOption="1" />
+		<Npc ID="10231" Layer="depthLevel" Name="Shakespeare" Ex="495" Ey="495" Cmd="none" Param="1" AddTaskOption="1" />
 	</NpcList>
 	
 	<Triggers>

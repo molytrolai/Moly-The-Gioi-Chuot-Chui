@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 		
@@ -16,14 +16,14 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10148" Face="正常" Msg="谢谢你，{$username}，又找到了一颗黑暗种子，送你一些礼物以表谢意！我们一定要阻止零的阴谋！" Option="Đúng vậy! Tuyệt đối không để hắn đạt được mục đích!" Cmd="act" Param="getItemTwo" AddTaskOption="1" />
-		<Talk ID="2" NpcID="10014" Face="正常" Msg="海的歌声也抚平不了我的忧伤，寂寞的心事填满我的心房……" Option="了解美人鱼的故事$制造心形五彩珍珠项链$Không có việc gì đâu" Cmd="none" Param="1" AddTaskOption="1" />
+		<Talk ID="1" NpcID="10148" Face="正常" Msg="cảm ơn bạn,{$username}, Tôi đã tìm thấy một hạt giống bóng tối khác, và tôi sẽ tặng bạn một số quà để bày tỏ lòng biết ơn của mình! Chúng ta phải ngăn chặn âm mưu của Zero!" Option="Đúng vậy! Tuyệt đối không để hắn đạt được mục đích!" Cmd="act" Param="getItemTwo" AddTaskOption="1" />
+		<Talk ID="2" NpcID="10014" Face="正常" Msg="Tiếng hát của biển không thể chữa lành nỗi buồn của tôi, và những suy nghĩ cô đơn tràn ngập trái tim tôi..." Option="Tìm hiểu câu chuyện nàng tiên cá$Làm dây chuyền ngọc trai nhiều màu hình trái tim$Không có việc gì đâu" Cmd="none" Param="1" AddTaskOption="1" />
 		
-		<Talk ID="3" NpcID="10013" Face="正常" Msg="快来看看Cô Hoa的压箱宝呀！压箱宝里有宝贝哟！不看不知道，一看吓一跳呀！走过路过千万别错过！" Option="我要买卖东西$Lần sau lại đến nhé！" Cmd="act$none" Param="openAgicalGoods$1" AddTaskOption="1" />
-		<Talk ID="422" NpcID="10249" Face="开心" Msg="这~可不是我干的哦~~~~" Option="Ừm, tôi tin bạn rồi!" Cmd="act" Param="dandanAct" AddTaskOption="1" />
-		<Talk ID="423" NpcID="10249" Face="开心" Msg="这~可不是我干的哦~~~~" Option="Giả vờ dễ thương cũng vô ích thôi! Lần này bị bắt quả tang rồi nhé!" Cmd="act" Param="dandanAct" AddTaskOption="1" />
+		<Talk ID="3" NpcID="10013" Face="正常" Msg="Hãy đến và chiêm ngưỡng kho báu đặc biệt của Cô Hoa! Có một kho báu trong hộp kho báu! Không xem thì không biết nhưng khi nhìn thấy bạn sẽ bị sốc đấy! Đừng bỏ lỡ nếu bạn đi ngang qua!" Option="Tôi muốn mua hoặc bán thứ gì đó$Lần sau lại đến nhé！" Cmd="act$none" Param="openAgicalGoods$1" AddTaskOption="1" />
+		<Talk ID="422" NpcID="10249" Face="开心" Msg="Đây không phải là điều tôi đã làm~~~~" Option="Ừm, tôi tin bạn rồi!" Cmd="act" Param="dandanAct" AddTaskOption="1" />
+		<Talk ID="423" NpcID="10249" Face="开心" Msg="Đây không phải là điều tôi đã làm~~~~" Option="Giả vờ dễ thương cũng vô ích thôi! Lần này bị bắt quả tang rồi nhé!" Cmd="act" Param="dandanAct" AddTaskOption="1" />
 		
-		<Talk ID="3333" NpcID="10287" Face="正常" Msg="又被你找到了……不理你了(╰_╯)#" Option="么么哒，小C那么好，怎么舍得不理人家(╯3╰)" Cmd="act" Param="xiaocfind" AddTaskOption="1" IsHideClose="1" />
+		<Talk ID="3333" NpcID="10287" Face="正常" Msg="Tôi lại bị bạn tìm thấy...Bỏ qua bạn (╰_╯)#" Option="Ờ, bé C tốt bụng thế sao anh lại nỡ lờ cô ấy đi (╯3╰)" Cmd="act" Param="xiaocfind" AddTaskOption="1" IsHideClose="1" />
 		
 	</Talks>
 </Map>

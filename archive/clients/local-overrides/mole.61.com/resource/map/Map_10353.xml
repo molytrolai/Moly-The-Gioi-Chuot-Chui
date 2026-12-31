@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 	</NpcList>
@@ -7,13 +7,13 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10234" Face="正常" Msg="站住！说你呢！" Option="老摩尔王的礼物$我想来帮忙！$Không có việc gì đâu" Cmd="act$act$none" Param="step2Talk$helpEvent$0" />
-		<Talk ID="2" NpcID="10234" Face="正常" Msg="你说你要找Yurick？你们是Yurick的什么人？" Option="我们是他的朋友" Cmd="s" Param="3" />
-		<Talk ID="3" NpcID="10234" Face="正常" Msg="有朋友？真奇怪，他现在正在遗迹大厅那边站岗呢！" Option="遗迹大厅怎么去？" Cmd="s" Param="4" />
-		<Talk ID="4" NpcID="10234" Face="正常" Msg="那边啊？先要去到古树，然后向古树投掷10次水弹就能进去了。" Option="Được rồi，谢谢！" Cmd="act" Param="moleKingStep3" />
+		<Talk ID="1" NpcID="10234" Face="正常" Msg="Dừng lại! Đang nói về bạn!" Option="Món quà từ vị vua Moorish cũ$Tôi muốn giúp đỡ!$Không có việc gì đâu" Cmd="act$act$none" Param="step2Talk$helpEvent$0" />
+		<Talk ID="2" NpcID="10234" Face="正常" Msg="Bạn nói bạn đang tìm Yurick? Bạn là ai đến từ Yurick?" Option="chúng tôi là bạn của anh ấy" Cmd="s" Param="3" />
+		<Talk ID="3" NpcID="10234" Face="正常" Msg="Có bạn bè không? Thật kỳ lạ khi bây giờ anh ấy lại đứng canh gác ở sảnh tàn tích đó!" Option="Làm thế nào để đến hội trường tàn tích?" Cmd="s" Param="4" />
+		<Talk ID="4" NpcID="10234" Face="正常" Msg="Ở đó? Bạn cần phải đến chỗ cây cổ thụ trước, sau đó ném bom nước vào cây cổ thụ 10 lần mới vào được." Option="Được rồi, cảm ơn bạn!" Cmd="act" Param="moleKingStep3" />
 		
-		<Talk ID="5" NpcID="10234" Face="正常" Msg="帮忙？嗯！对了，我们最近刚打败黑龙，又累又饿，大家都好想饱餐一顿，给我带2只鸭子，1只红猪，5个磷虾来。" Option="这，我去去就来。$算了吧！" Cmd="s$none" Param="6$0" />
-		<Talk ID="6" NpcID="10234" Face="正常" Msg="好了吗？" Option="好了！$稍等" Cmd="act$none" Param="helpEventTask0$0" />
-		<Talk ID="11" NpcID="10234" Face="正常" Msg="哎呀，太感谢你了，这个就给你吧！明天继续来哦！" Option="不客气" Cmd="act" Param="helpTask0Over" />
+		<Talk ID="5" NpcID="10234" Face="正常" Msg="Giúp đỡ? Ừm! Nhân tiện, chúng tôi vừa đánh bại con rồng đen gần đây. Chúng tôi mệt và đói. Tất cả chúng ta đều muốn có một bữa ăn đầy đủ. Mang cho tôi 2 con vịt, 1 con lợn đỏ và 5 con nhuyễn thể." Option="Đây, tôi sẽ đến ngay khi tôi đi.$Quên nó đi!" Cmd="s$none" Param="6$0" />
+		<Talk ID="6" NpcID="10234" Face="正常" Msg="Bạn đã sẵn sàng chưa?" Option="Được rồi!$đợi một lát" Cmd="act$none" Param="helpEventTask0$0" />
+		<Talk ID="11" NpcID="10234" Face="正常" Msg="Ồ, cảm ơn bạn rất nhiều, tôi sẽ tặng bạn cái này! Hãy đến lần nữa vào ngày mai!" Option="không có gì" Cmd="act" Param="helpTask0Over" />
 	</Talks>
 </Map>

@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
-		<Npc ID="10063" Layer="depthLevel" Name="汤米" Ex="624" Ey="318" Cmd="s" Param="1" />
+		<Npc ID="10063" Layer="depthLevel" Name="Tommy" Ex="624" Ey="318" Cmd="s" Param="1" />
 	</NpcList>
 	
 	<Triggers>
@@ -17,6 +17,6 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10063" Face="正常" Msg="你也是来帮忙的吗？支援木材请点收集处的木牌，参与建设工程请点水车边的建设台哦！" Option="Tôi hiểu rồi!" Cmd="none" />
+		<Talk ID="1" NpcID="10063" Face="正常" Msg="Bạn cũng ở đây để giúp đỡ à? Để hỗ trợ gỗ, vui lòng bấm vào bảng gỗ tại điểm thu gom. Để tham gia vào dự án xây dựng, vui lòng nhấp vào bệ xây dựng bên cạnh guồng nước!" Option="Tôi hiểu rồi!" Cmd="none" />
 	</Talks>
 </Map>

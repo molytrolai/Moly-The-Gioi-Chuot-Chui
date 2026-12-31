@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
-		<Npc ID="10059" Layer="controlLevel" Name="老脑袋" Ex="618" Ey="201" Cmd="s" Param="1" />
-		<Npc ID="10060" Layer="controlLevel" Name="土林长老" Ex="703" Ey="219" Cmd="s" Param="2" />
+		<Npc ID="10059" Layer="controlLevel" Name="đầu già" Ex="618" Ey="201" Cmd="s" Param="1" />
+		<Npc ID="10060" Layer="controlLevel" Name="Trưởng Lão Tú Lâm" Ex="703" Ey="219" Cmd="s" Param="2" />
 	</NpcList>
 	
 	<Triggers>
@@ -10,21 +10,21 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10059" Face="正常" Msg="我看不太清，你是谁？我的眼镜可能需要换一下了，土林长老那副眼镜可能也得换一副。" Option="查看训练成绩$森林训练规则$Mình có việc, đi trước nhé！" Cmd="act$act$none" Param="turinPet_queryTrainResult$turinPet_openRuleUI$" AddTaskOption="1" />
+		<Talk ID="1" NpcID="10059" Face="正常" Msg="Tôi không thể nhìn rõ. Bạn là ai? Kính của tôi có thể cần phải thay, và kính của Trưởng lão Tu Lin cũng có thể cần phải thay." Option="Xem kết quả đào tạo$Nội quy huấn luyện rừng$Mình có việc, đi trước nhé！" Cmd="act$act$none" Param="turinPet_queryTrainResult$turinPet_openRuleUI$" AddTaskOption="1" />
 		
-		<Talk ID="2" NpcID="10060" Face="正常" Msg="我是土林长老！这片古老的森林训练场一直由我守护！你找我何事？" Option="我有事先走了$大长老的委托" Cmd="none$act" Param="1$selectSay" AddTaskOption="1" />
-		<Talk ID="3" NpcID="10060" Face="正常" Msg="我是土林长老！这片古老的森林训练场一直由我守护！你找我何事？" Option="是不是遇到过一个奇怪的年轻人？$地灵骑士$我有事先走了" Cmd="act$act$none" Param="moleKingStep60$hopeKnight$1" AddTaskOption="1" />
+		<Talk ID="2" NpcID="10060" Face="正常" Msg="Tôi là trưởng lão của Tulin! Sân tập trong rừng cổ xưa này luôn được tôi canh gác! Bạn muốn gì ở tôi?" Option="Tôi phải rời đi trước$Ủy ban của trưởng lão vĩ đại" Cmd="none$act" Param="1$selectSay" AddTaskOption="1" />
+		<Talk ID="3" NpcID="10060" Face="正常" Msg="Tôi là trưởng lão của Tulin! Sân tập trong rừng cổ xưa này luôn được tôi canh gác! Bạn muốn gì ở tôi?" Option="Bạn đã bao giờ gặp một chàng trai trẻ kỳ lạ chưa?$Hiệp sĩ tinh thần đất$Tôi phải rời đi trước" Cmd="act$act$none" Param="moleKingStep60$hopeKnight$1" AddTaskOption="1" />
 		
-		<Talk ID="17" NpcID="10060" Face="正常" Option="谢谢你!" Cmd="act" Param="turingTaskOven" AddTaskOption="1" Msg="看来不服老不行呀，我这3张珍藏多年的卡牌就交给你了，相信森林骑士团有了你们这些新鲜的血液，一定会再现辉煌的。" />
-		<Talk ID="18" NpcID="10060" Face="正常" Msg="做的不错，给你地灵骑士资格证，加油哦~" Option="Tôi đã hiểu" Cmd="none" Param="1" AddTaskOption="1" />
-		<Talk ID="19" NpcID="10060" Face="正常" Msg="你还没有地灵原石，等你得到了地灵原石再来找我吧~" Option="Tôi đã hiểu" Cmd="none" Param="1" AddTaskOption="1" />
+		<Talk ID="17" NpcID="10060" Face="正常" Option="Cảm ơn bạn!" Cmd="act" Param="turingTaskOven" AddTaskOption="1" Msg="Có vẻ như bạn không thể chấp nhận được nữa. Tôi sẽ giao ba tấm thẻ mà tôi đã sưu tầm trong nhiều năm này cho bạn. Tôi tin rằng với dòng máu tươi như bạn, Kỵ Sĩ Rừng nhất định sẽ lấy lại được vinh quang." />
+		<Talk ID="18" NpcID="10060" Face="正常" Msg="Làm tốt lắm, tôi sẽ trao cho bạn chứng chỉ đủ tư cách Hiệp sĩ Trái đất, cố lên ~" Option="Tôi đã hiểu" Cmd="none" Param="1" AddTaskOption="1" />
+		<Talk ID="19" NpcID="10060" Face="正常" Msg="Bạn chưa có Thổ Linh Đá Thô. Hãy đến với tôi khi bạn nhận được Đá thô Thổ Linh~" Option="Tôi đã hiểu" Cmd="none" Param="1" AddTaskOption="1" />
 		
-		<Talk ID="20" NpcID="10060" Face="正常" Msg="嗯，是啊！你怎么知道的？昨天的确有个奇怪的年轻人来过，非要和我下棋，被杀的片甲不留，灰溜溜的走了。" Option="那今天呢？" Cmd="s" Param="21" />
-		<Talk ID="21" NpcID="10060" Face="正常" Msg="本来我还想等他继续陪我下棋呢，可是今天不知为何没有来。" Option="那他有没有说过今天准备去哪？" Cmd="s" Param="22" />
-		<Talk ID="22" NpcID="10060" Face="正常" Msg="哦！对了，昨天他还问我哪里可以遇见美人鱼来着，我就告诉他海底冰泉广场的亲亲鱼池可以。" Option="哦？原来是这样！" Cmd="act" Param="moleKingStep61" />
+		<Talk ID="20" NpcID="10060" Face="正常" Msg="Vâng, vâng! Làm sao bạn biết? Quả thực hôm qua có một thanh niên kỳ lạ tới đây và đòi chơi cờ với tôi. Anh ta bị giết và bỏ đi trong tuyệt vọng." Option="Còn hôm nay thì sao?" Cmd="s" Param="21" />
+		<Talk ID="21" NpcID="10060" Face="正常" Msg="Vốn dĩ tôi muốn đợi anh ấy tiếp tục chơi cờ với tôi, nhưng không hiểu sao hôm nay anh ấy lại không đến." Option="Anh ấy có nói hôm nay anh ấy đi đâu không?" Cmd="s" Param="22" />
+		<Talk ID="22" NpcID="10060" Face="正常" Msg="Ôi! Nhân tiện, hôm qua anh ấy hỏi tôi có thể gặp nàng tiên cá ở đâu, nên tôi nói với anh ấy rằng Ao Cá Hôn nhau ở Undersea Ice Spring Plaza là nơi nên đến." Option="Ồ? Thế là xong!" Cmd="act" Param="moleKingStep61" />
 		
-		<Talk ID="100" NpcID="10060" Face="正常" Msg="这不是{$username}么，真是好久没见到你了呀。" Option="摩灵世界与庄园的通道开启了。这事您知道么。" Cmd="s" Param="101" />
-		<Talk ID="101" NpcID="10060" Face="正常" Msg=" 呵呵，摩灵世界的通道就在黑森林。我当然知道了。是不是那个叫泰尼的摩灵叫你来找我的？回去吧，告诉它我已经知道了。" Option="真厉害，什么都瞒不过您。" Cmd="act" Param="letterTaskOver" />
+		<Talk ID="100" NpcID="10060" Face="正常" Msg="đây không phải là{$username}Chà, đã lâu rồi kể từ lần cuối tôi gặp bạn." Option="Lối đi giữa Thế giới Moring và Trang viên đã được mở. Bạn có biết điều này không?" Cmd="s" Param="101" />
+		<Talk ID="101" NpcID="10060" Face="正常" Msg="Haha, lối đi đến Thế giới Moring nằm trong Rừng Đen. Tất nhiên là tôi đã làm vậy. Có phải Moling tên Tiny đã mời bạn đến gặp tôi không? Quay lại và nói với nó rằng tôi đã biết." Option="Thật tuyệt vời, tôi không thể giấu bạn bất cứ điều gì." Cmd="act" Param="letterTaskOver" />
 		
 	</Talks>
 </Map>

@@ -149,20 +149,20 @@ def main():
         swf_name = f"{mod_name}.swf"
         src_swf = MIRROR_EXT / swf_name
         dst_swf = OVERRIDES_EXT / swf_name
-        txt_dir = TEXTS_BASE / mod_name
-        
+        txt_parent = TEXTS_BASE / mod_name
+        txt_dir = txt_parent / "texts"
         if not src_swf.exists():
             print(f"  [WARN] Source SWF not found: {src_swf}")
             continue
             
         txt_dir.mkdir(parents=True, exist_ok=True)
-        # 1. Update text files
+        # 1. Update text files inside <parent>/texts/ (required by FFDec -importText)
         for fname, val in rep_dict.items():
             (txt_dir / fname).write_text(val, encoding="utf-8")
             
         # 2. Recompile SWF with FFDec -importText
         tmp_swf = WORK_DIR / f"temp_{swf_name}"
-        cmd = [JAVA_EXE, "-jar", FFDEC_JAR, "-importText", str(src_swf), str(tmp_swf), str(txt_dir)]
+        cmd = [JAVA_EXE, "-jar", FFDEC_JAR, "-importText", str(src_swf), str(tmp_swf), str(txt_parent)]
         res = subprocess.run(cmd, capture_output=True, text=True)
         if res.returncode == 0:
             shutil.copy2(tmp_swf, dst_swf)

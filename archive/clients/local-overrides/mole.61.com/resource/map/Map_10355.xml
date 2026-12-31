@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 
@@ -10,6 +10,6 @@
 	</Triggers>
 	 
 	<Talks>
-		<Talk ID="100" NpcID="10308" Face="正常" Msg="喵最喜欢小老鼠啦，萌萌哒~" Option="我发现你啦~  " Cmd="act" Param="overGame" />
+		<Talk ID="100" NpcID="10308" Face="正常" Msg="Meow thích những chú chuột nhỏ nhất, chúng dễ thương quá~" Option="Tôi đã tìm thấy bạn~" Cmd="act" Param="overGame" />
 	</Talks>
 </Map>

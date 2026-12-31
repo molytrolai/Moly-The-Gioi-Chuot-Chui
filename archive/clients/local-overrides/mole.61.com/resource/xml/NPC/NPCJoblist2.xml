@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListAll>   
+ 
+	  <item NPCID="2" NPCname="chú thỏ" NPCnamess="tutu">
+	     <npcTips msg="no" tips="no" changID="no" Job="ok" />
+	     <JobList JobID="60" msg0="Lễ hội vui vẻ ngày 1 tháng 5 tại Vương Quốc Moly! Trong lễ hội đặc biệt này, chắc hẳn việc tự mình làm một cuốn sách lễ hội vui vẻ chắc chắn sẽ rất ý nghĩa phải không nào! rr Mọi ngóc ngách của trang viên đều rải rác những mảnh vụn của quá khứ. Hãy vận dụng trí tuệ nhỏ bé của mình và dựa vào sức lực của chính mình để tạo nên cuốn nhật ký đầy ý nghĩa và vui tươi này nhé!" msg1="Bạn chưa thu thập hết các trang lễ hội vui vẻ rải rác bên ngoài! Hãy xem xét kỹ lại nhé!" msg2="Chúc mừng bạn đã hoàn thành việc tạo Tạp chí Lễ hội Vui vẻ! Tạp chí Happy Festival ở ngay bên cạnh, các bạn có thể click vào và xem qua nhé!" msg3="Tạp chí Lễ hội vui vẻ đã được hoàn thành. Nó ở bên cạnh tôi. Bạn có thể mở nó ra và xem qua!" needGood="190172;190173;190174;190175;190176;190177;190178;190179" getGood="12511" needGoodname="trang rải rác 1;trang rải rác 2;trang rải rác 3;trang rải rác 4;trang rải rác 5;trang rải rác 6;trang rải rác 7;trang sách rải rác 8" getGoodname="Áo choàng mừng lễ hội vui vẻ" changID="no" />
+		 
+      </item>
+
+</ListAll>

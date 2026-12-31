@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 		
@@ -9,6 +9,6 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10161" Face="正常" Msg="Cư dân Moly身上还没有小小探险帽，无法进入哦！" Option="好吧!这么悲剧！" Cmd="none" Param="6" AddTaskOption="1" />
+		<Talk ID="1" NpcID="10161" Face="正常" Msg="Cư dân Moly trên người không đội một chiếc mũ phiêu lưu nhỏ nên không thể vào được!" Option="Được rồi! Thật là một bi kịch!" Cmd="none" Param="6" AddTaskOption="1" />
 	</Talks>
 </Map>

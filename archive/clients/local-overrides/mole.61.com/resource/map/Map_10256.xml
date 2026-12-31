@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 	
@@ -12,14 +12,14 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10101" Face="正常" Option="怎样获得游戏币$礼券兑换奖励$Tôi hiểu rồi!" Cmd="s$act$none" Param="2$openSwap$0" AddTaskOption="1" Msg="这里是海底世界最华丽，最好玩的乐园。每年都会有很多来自世界各地的游客到此参观。您需要帮忙吗？" />
-		<Talk ID="2" NpcID="10101" Face="正常" Option="Tôi hiểu rồi!" Cmd="none" Param="2" AddTaskOption="1" Msg="1、参加超级大水桶，有机会获得海量游戏币。2、被水柱喷到，有机会进入神秘关卡，赚取大量游戏币。3、在海底熔洞参加迷失的海底乐园系列活动。" />
-		<Talk ID="3" NpcID="10101" Face="正常" Option="Tôi hiểu rồi!" Cmd="none" Param="2" AddTaskOption="1" Msg="做的不错，给你水灵骑士资格证，加油哦~" />
-		<Talk ID="4" NpcID="10101" Face="正常" Option="Tôi hiểu rồi!" Cmd="none" Param="2" AddTaskOption="1" Msg="你还没有水之结晶，等你得到了水之结晶再来找我吧~" />
+		<Talk ID="1" NpcID="10101" Face="正常" Option="Cách nhận tiền trò chơi$Phần thưởng đổi phiếu quà tặng$Tôi hiểu rồi!" Cmd="s$act$none" Param="2$openSwap$0" AddTaskOption="1" Msg="Đây là thiên đường tuyệt đẹp và vui nhộn nhất trong thế giới dưới nước. Rất nhiều khách du lịch từ khắp nơi trên thế giới ghé thăm nơi đây hàng năm. Bạn có cần giúp đỡ không?" />
+		<Talk ID="2" NpcID="10101" Face="正常" Option="Tôi hiểu rồi!" Cmd="none" Param="2" AddTaskOption="1" Msg="1. Tham gia Super Big Bucket và có cơ hội nhận được số xu trò chơi khổng lồ. 2. Nếu bị tia nước phun, bạn sẽ có cơ hội bước vào cấp độ bí ẩn và kiếm được nhiều xu trong trò chơi. 3. Tham gia chuỗi hoạt động Lost Undersea Paradise trong hang động tan chảy dưới nước." />
+		<Talk ID="3" NpcID="10101" Face="正常" Option="Tôi hiểu rồi!" Cmd="none" Param="2" AddTaskOption="1" Msg="Làm tốt lắm, tôi sẽ trao cho bạn chứng chỉ đủ tư cách Hiệp sĩ Thủy linh, cố lên nào ~" />
+		<Talk ID="4" NpcID="10101" Face="正常" Option="Tôi hiểu rồi!" Cmd="none" Param="2" AddTaskOption="1" Msg="Bạn chưa có tinh thể nước. Hãy đến với tôi khi bạn nhận được tinh thể nước~" />
 		<Talk ID="8" NpcID="10097" Face="正常" Option="" Cmd="s" Param="2" AddTaskOption="1" Msg="" />
 		
-		<Talk ID="431" NpcID="10101" Face="正常" Option="怎样获得游戏币$礼券兑换奖励$Tôi hiểu rồi!" Cmd="s$act$none" Param="2$openSwap$0" AddTaskOption="1" Msg="这里是海底世界最华丽，最好玩的乐园。每年都会有很多来自世界各地的游客到此参观。您需要帮忙吗？" />
-		<Talk ID="432" NpcID="10101" Face="正常" Option="珍妮，你好呀！$怎样获得游戏币$礼券兑换奖励$Tôi hiểu rồi!" Cmd="s$s$act$none" Param="433$2$openSwap$0" AddTaskOption="1" Msg="这里是海底世界最华丽，最好玩的乐园。每年都会有很多来自世界各地的游客到此参观。您需要帮忙吗？" />
-		<Talk ID="433" NpcID="10101" Face="正常" Option="嗯，新年快乐！" Cmd="act" Param="npcSwapPrize" AddTaskOption="1" Msg="Cư dân Moly，你怎么来了~新年快乐哈~" Data="3" />
+		<Talk ID="431" NpcID="10101" Face="正常" Option="Cách nhận tiền trò chơi$Phần thưởng đổi phiếu quà tặng$Tôi hiểu rồi!" Cmd="s$act$none" Param="2$openSwap$0" AddTaskOption="1" Msg="Đây là thiên đường tuyệt đẹp và vui nhộn nhất trong thế giới dưới nước. Rất nhiều khách du lịch từ khắp nơi trên thế giới ghé thăm nơi đây hàng năm. Bạn có cần giúp đỡ không?" />
+		<Talk ID="432" NpcID="10101" Face="正常" Option="Xin chào Jenny!$Cách nhận tiền trò chơi$Phần thưởng đổi phiếu quà tặng$Tôi hiểu rồi!" Cmd="s$s$act$none" Param="433$2$openSwap$0" AddTaskOption="1" Msg="Đây là thiên đường tuyệt đẹp và vui nhộn nhất trong thế giới dưới nước. Rất nhiều khách du lịch từ khắp nơi trên thế giới ghé thăm nơi đây hàng năm. Bạn có cần giúp đỡ không?" />
+		<Talk ID="433" NpcID="10101" Face="正常" Option="Vâng, chúc mừng năm mới!" Cmd="act" Param="npcSwapPrize" AddTaskOption="1" Msg="Cư dân Moly sao bạn lại ở đây~Chúc mừng năm mới~" Data="3" />
 	</Talks>
 </Map>

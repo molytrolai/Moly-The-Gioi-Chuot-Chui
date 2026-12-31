@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 	</NpcList>
@@ -27,12 +27,12 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10013" Face="正常" Msg="快来看看Cô Hoa的压箱宝呀！压箱宝里有宝贝哟！不看不知道，一看吓一跳呀！走过路过千万别错过！" Option="我要买卖东西!$Lần sau lại đến nhé" Cmd="null" Param="2" />
-		<Talk ID="2" NpcID="10191" Face="开心" Msg="哇！这里就是Thế Giới Chuột Chũi Moly啊！你~你~~你~~~，真的有Cư dân Moly啊！" Option="蒸的？还煮的呢！你是谁呀？" Cmd="s" Param="2" />
-		<Talk ID="3" NpcID="10191" Face="开心" Msg="我叫偶得，来自《宝贝》剧组，我平时最喜欢玩的就是Thế Giới Chuột Chũi Moly了！" Option="欢迎您" Cmd="null" Param="null" />
-		<Talk ID="4" NpcID="10207" Face="正常" Msg="我们是代表热情的火焰队，我们的口号是“激情似火，冠军归我！”我们的主场一定会是最热火朝天的一个~火元素的各位，都来给火焰队加油哦！ " Option="Tham gia Cúp Hỏa Thần" Cmd="act" Param="sport1" />
-		<Talk ID="422" NpcID="10249" Face="开心" Msg="这~可不是我干的哦~~~~" Option="Ừm, tôi tin bạn rồi!" Cmd="act" Param="dandanAct" AddTaskOption="1" />
-		<Talk ID="423" NpcID="10249" Face="开心" Msg="这~可不是我干的哦~~~~" Option="Giả vờ dễ thương cũng vô ích thôi! Lần này bị bắt quả tang rồi nhé!" Cmd="act" Param="dandanAct" AddTaskOption="1" />
-		<Talk ID="8888" NpcID="10207" Face="正常" Msg="你已经是我们火元素队的队员咯！" Option="Tôi muốn nộp huân chương$Nhận băng tay$Nhận đồng phục đội" Cmd="act$act$act" Param="sport2$sport3$sport4" />
+		<Talk ID="1" NpcID="10013" Face="正常" Msg="Hãy đến và chiêm ngưỡng kho báu đặc biệt của Cô Hoa! Có một kho báu trong hộp kho báu! Không xem thì không biết nhưng khi nhìn thấy bạn sẽ bị sốc đấy! Đừng bỏ lỡ nếu bạn đi ngang qua!" Option="Tôi muốn mua hoặc bán một cái gì đó!$Lần sau lại đến nhé" Cmd="null" Param="2" />
+		<Talk ID="2" NpcID="10191" Face="开心" Msg="Ôi! Đây là Thế Giới Chuột Chũi Moly! Bạn~bạn~~bạn~~~, bạn thực sự có Cư dân Moly!" Option="Hấp? Nó vẫn được nấu chín! Bạn là ai?" Cmd="s" Param="2" />
+		<Talk ID="3" NpcID="10191" Face="开心" Msg="Tên tôi là Oude, đến từ đoàn làm phim &quot;Baby&quot;. Con thích chơi nhất là Thế Giới Chuột Chũi Moly!" Option="chào mừng" Cmd="null" Param="null" />
+		<Talk ID="4" NpcID="10207" Face="正常" Msg="Chúng tôi là đội Flames đại diện cho niềm đam mê. Khẩu hiệu của chúng tôi là &quot;Đam mê như lửa, chức vô địch thuộc về tôi!&quot; Sân nhà của chúng ta chắc chắn sẽ là sân nóng nhất. Mọi người thuộc yếu tố lửa hãy đến cổ vũ cho đội Ngọn lửa nhé!" Option="Tham gia Cúp Hỏa Thần" Cmd="act" Param="sport1" />
+		<Talk ID="422" NpcID="10249" Face="开心" Msg="Đây không phải là điều tôi đã làm~~~~" Option="Ừm, tôi tin bạn rồi!" Cmd="act" Param="dandanAct" AddTaskOption="1" />
+		<Talk ID="423" NpcID="10249" Face="开心" Msg="Đây không phải là điều tôi đã làm~~~~" Option="Giả vờ dễ thương cũng vô ích thôi! Lần này bị bắt quả tang rồi nhé!" Cmd="act" Param="dandanAct" AddTaskOption="1" />
+		<Talk ID="8888" NpcID="10207" Face="正常" Msg="Bạn đã là thành viên của nhóm yếu tố lửa của chúng tôi!" Option="Tôi muốn nộp huân chương$Nhận băng tay$Nhận đồng phục đội" Cmd="act$act$act" Param="sport2$sport3$sport4" />
 	</Talks>
 </Map>

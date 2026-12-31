@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 		<Npc ID="10036" Layer="depthLevel" Name="Hoàng tử Jack" Ex="656" Ey="454" Cmd="s" Param="100" AddTaskOption="1" />
@@ -22,12 +22,12 @@
 	<Trigger ResName="door_mc" Layer="controlLevel" Ex="150" Ey="350" Cmd="alt_map" Param="1" Tips="Đến Lâu đài Moly" /></Triggers>
 	
 	<Talks>
-		<Talk ID="121" NpcID="10036" Face="正常" Msg="万圣节？怎么有种似曾相识的感觉！" Option="送你15个月饼" Cmd="act" Param="getMoonCakePrize" />
-		<Talk ID="122" NpcID="10036" Face="正常" Msg="万圣节？怎么有种似曾相识的感觉！" Option="Bạn khách sáo quá" Cmd="act" Param="getPrize" />
+		<Talk ID="121" NpcID="10036" Face="正常" Msg="Halloween? Sao có cảm giác như déjà vu vậy!" Option="Tôi sẽ tặng bạn 15 cái bánh trung thu" Cmd="act" Param="getMoonCakePrize" />
+		<Talk ID="122" NpcID="10036" Face="正常" Msg="Halloween? Sao có cảm giác như déjà vu vậy!" Option="Bạn khách sáo quá" Cmd="act" Param="getPrize" />
 		<Talk ID="123" NpcID="10036" Face="正常" Msg="Không cần khách sáo vậy đâu, bạn đã tặng bánh trung thu cho mình rồi mà" Option="Ừm, được rồi" Cmd="none" Param="" />
 	
-		<Talk ID="100" NpcID="10036" Face="正常" Msg="书房里保存了很多关于Thế Giới Chuột Chũi Moly的书籍，Cư dân Moly们想了解Thế Giới Chuột Chũi Moly就要来书房。" Option="Được rồi，Tôi đã hiểu" Cmd="none" Param="1" AddTaskOption="1" />
-		<Talk ID="3" NpcID="10036" Face="正常" Msg="谢谢你告诉我关于摩利亚的故事，希望明天也能见到你。" Option="Tôi đã hiểu" Cmd="none" Param="1" AddTaskOption="1" />
+		<Talk ID="100" NpcID="10036" Face="正常" Msg="Phòng học có nhiều sách về Thế Giới Chuột Chũi Moly. Cư dân Moly người muốn biết về Thế Giới Chuột Chũi Moly nên đến phòng học." Option="Được rồi，Tôi đã hiểu" Cmd="none" Param="1" AddTaskOption="1" />
+		<Talk ID="3" NpcID="10036" Face="正常" Msg="Cảm ơn bạn đã kể cho tôi nghe về Moriah và tôi cũng hy vọng được gặp bạn vào ngày mai." Option="Tôi đã hiểu" Cmd="none" Param="1" AddTaskOption="1" />
 
 
 	</Talks>

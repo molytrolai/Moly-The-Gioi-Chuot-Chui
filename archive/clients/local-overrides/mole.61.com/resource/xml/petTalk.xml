@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<house>
+<!--
+lanlevel 0: so cap, 1: sieu cap/nang cao
+attr  0: doi 1: khat 2: ve sinh 3: tam trang 4: suc khoe 5: tri lieu 6: hoi sinh
+lang0(0-30) lang1(31-60) lang2(61-100) (phan cach bang "_")
+-->
+<Item lanlevel="0" attr="0" lang0="Đói quá... hết sức rồi~_Bụng xẹp lép rồi nè" lang1="Bụng kêu ọt ọt rồi..._Ọt ọt..." lang2="" lang3="Ngon quá đi..._Tuyệt vời~ Lần sau cho mình ăn tiếp món này nhé!"/>
+<Item lanlevel="0" attr="1" lang0="Mình muốn uống... uống nước cơ_Mình~ khát~ quá..." lang1="Măm~ khát~ quá_Khô cổ họng rồi..." lang2="" lang3="HAHA~ Tuyệt vời quá đi~_Oa~ Ngon mát hết cả người!"/>
+<Item lanlevel="0" attr="2" lang0="Ngứa quá... ngứa khắp người luôn" lang1="Hôi quá... mình bị bẩn mất rồi" lang2="" lang3="Mình thơm tho quá đi..._Sạch sẽ tinh tươm~ ai nhìn cũng mê!"/>
+<Item lanlevel="0" attr="3" lang0="Bạn không thích mình nữa sao, huhuhu_Mình là cọng cỏ nhỏ chẳng ai thương~" lang1="Chán quá đi thôi..._Buồn tẻ quá trời ơi" lang2="Mình và bạn~~ chung một nhịp tim..._La la la, chăm ngoan học giỏi mỗi ngày^o^_Hôm nay mình dễ thương không nè~ hihi_Mong ngày nào cũng vui như thế này!" lang3="Vui quá~ thích quá đi!_Chơi vui ghê~ mình muốn chơi nữa cơ!"/>
+<Item lanlevel="0" attr="4" lang0="" lang1="" lang2="" lang3="Khó chịu quá... mình mệt quá đi"/>
+<Item lanlevel="0" attr="5" lang0="" lang1="" lang2="" lang3="Phù... dễ chịu hơn hẳn rồi!"/>
+<Item lanlevel="0" attr="6" lang0="" lang1="" lang2="" lang3="YEAH... Cuối cùng mình cũng hồi sinh rồi!"/>
+
+<Item lanlevel="1" attr="0" lang0="Trong bụng đánh trống ầm ầm rồi, đói quá đi!_Chép chép, ọt ọt, nghe tiếng bụng mình đang hát nè~ đói quá" lang1="Giá mà được ăn bánh ú chính tay bạn nấu thì tuyệt biết mấy_x ơi, bạn nghe thấy không? Bụng mình đang réo rắt nè~" lang2="" lang3="Đây là món ngon vô địch nhất mình từng ăn luôn_Không thể tin nổi~ Ngon đến mức không tả thành lời_Ợ~ No căng bụng rồi nè~o(∩-∩)o"/>
+<Item lanlevel="1" attr="1" lang0="x ơi, biết bạn bận lắm, nhưng mà mình khát thật sự đó_Mình sắp phun lửa rồi! Muốn nhảy xuống Hồ Thần Bí uống cho thỏa thích" lang1="Dưa hấu to, sữa tươi, nước cà rốt... thiếu món nào cũng tiếc_Cho xin chút nước trái cây mát họng thì tuyệt lắm" lang2="" lang3="Phù~ Cho mình một điểm tựa, mình nhấc bổng cả Vương Quốc Moly luôn~_Đã khát còn hơn ăn mơ! Chủ nhân dễ thương quá đi~"/>
+<Item lanlevel="1" attr="2" lang0="Trên người mình sắp vo được cục đất sét to đùng rồi_Đừng dắt mình ra ngoài nhé, mình bẩn đến mức không dám gặp ai luôn" lang1="Các bạn khác chẳng chịu chơi cùng nữa, bảo mình là Đậu bẩn, huhu_Oa~ Bao nhiêu ruồi bay vù vù quanh mình kìa!" lang2="" lang3="Xoay trái ba vòng, xoay phải ba vòng, tắm mỗi ngày khỏe re^O^_Tắm bọt thơm tho, mình là Bé Đậu Đậu xinh xắn nhất!"/>
+<Item lanlevel="1" attr="3" lang0="Kệ mình đi, cho mình trốn trong tủ lạnh luôn đi!_Chẳng thèm chơi với mình gì cả, ném mình ra ngoài vũ trụ luôn cho rồi!" lang1="Mình cô đơn quá đi~~_Dạo này hơi buồn phiền quá nè" lang2="Tâm trạng mình tươi sáng như ánh nắng mặt trời vậy!_Cười khoái chí nè, tung tăng vui vẻ thật đã!" lang3="Khách ẩn mình dưới màn đêm!_Phép màu của viên xúc xắc!_Thám hiểm tàu Modani!_Phép màu số sáu!"/>
+<Item lanlevel="1" attr="4" lang0="" lang1="" lang2="" lang3="Khó chịu quá... mệt rã rời rồi_Mình chẳng còn chút sức lực nào nữa, đau quá..."/>
+<Item lanlevel="1" attr="5" lang0="" lang1="" lang2="" lang3="Oa~ Mình lại tràn đầy năng lượng rồi, nhớ chăm sóc mình thật kỹ nhé~_Trời xanh thẳm, cầu vồng rực rỡ, khỏe mạnh là vui nhất!"/>
+<Item lanlevel="1" attr="6" lang0="" lang1="" lang2="" lang3="Huhuhu tưởng không bao giờ được gặp lại chủ nhân nữa chứ! Mình chẳng muốn biến thành hồn ma nữa đâu, sợ lắm"/>
+
+<Item lanlevel="14" attr="0" lang0="Mình đói quá!" lang1="Mình muốn ăn gì đó!"  lang2="" lang3="Ngon tuyệt cú mèo!"/>
+<Item lanlevel="14" attr="1" lang0="Mình khát nước quá!" lang1="Cho mình xin chút nước uống nhé!" lang2="" lang3="Cảm ơn chủ nhân!"/>
+<Item lanlevel="14" attr="2" lang0="Mình muốn được đi tắm!" lang1="Cho mình tắm rửa sạch sẽ nha!" lang2="" lang3="Cảm ơn chủ nhân!"/>
+<Item lanlevel="14" attr="3" lang0="" lang1="Ôi! Không!" lang2="" lang3="Xin chào_Chào bạn_Tốt lắm_Tuyệt vời_Chúc may mắn!_Cố lên nhé!_Bạn khỏe không?_Rất vui được gặp bạn!_Táo đỏ_Cây xanh_OK_Không sao đâu!_Có!_Cảm ơn!"/>
+<Item lanlevel="14" attr="4" lang0="" lang1="" lang2="" lang3="Mình thấy trong người hơi mệt!"/>
+<Item lanlevel="14" attr="5" lang0="" lang1="" lang2="" lang3="Mình thấy khỏe khoắn lắm rồi!"/>
+<Item lanlevel="14" attr="6" lang0="" lang1="" lang2="" lang3=""/>
+</house>

@@ -49,18 +49,12 @@
     }
   });
 
-  // Scroll Fade In / Fade Out effect on both Mobile & Desktop
-  let dockScrollTimeout = null;
+  // Light-dismiss popups when scrolling (keep dock steady without blinking)
   window.addEventListener("scroll", function() {
     const dock = document.getElementById("moly-main-dock");
-    if (!dock) return;
-    
-    dock.classList.add("moly-dock-scrolling");
-    window.closeAllDockPopups();
-
-    clearTimeout(dockScrollTimeout);
-    dockScrollTimeout = setTimeout(function() {
+    if (dock) {
       dock.classList.remove("moly-dock-scrolling");
-    }, 220);
+    }
+    window.closeAllDockPopups();
   }, { passive: true });
 })();

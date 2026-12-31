@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
-		<Npc ID="10204" Layer="controlLevel" Name="时之女神石像" Ex="443" Ey="339" Cmd="act" Param="click10204" />
+		<Npc ID="10204" Layer="controlLevel" Name="Tượng Nữ thần Thời gian" Ex="443" Ey="339" Cmd="act" Param="click10204" />
 	</NpcList>
 	
 	<Triggers>
@@ -13,14 +13,14 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10204" Face="正常" Msg="Cư dân Moly，你有什么事吗？" Option="时空之门$邀请参加时空之门$我要成为元素骑士$Không có việc gì đâu" Cmd="act$act$act$none" Param="openSpaceTimeGame$inviteGame$openTransf$2" AddTaskOption="1" />
+		<Talk ID="1" NpcID="10204" Face="正常" Msg="Cư dân Moly, tôi có thể giúp gì cho bạn?" Option="Cánh cổng thời gian và không gian$Lời mời đến cánh cổng thời gian và không gian$Tôi muốn trở thành một hiệp sĩ nguyên tố$Không có việc gì đâu" Cmd="act$act$act$none" Param="openSpaceTimeGame$inviteGame$openTransf$2" AddTaskOption="1" />
 		
-		<Talk ID="2" NpcID="10204" Face="正常" Msg="元素石碑已启动，Cư dân Moly，拿出你的勇气接受考验吧。" Option="知道了" Cmd="none" Param="2" AddTaskOption="1" />
-		<Talk ID="3" NpcID="10204" Face="正常" Msg="没有拿到骑士资格证书的Cư dân Moly是无法接受元素的考验的。元素骑士资格证书可以去元素骑士训练营参与活动后获得" Option="我现在就去$知道了" Cmd="alt_map$none" Param="335$2" AddTaskOption="1" />
+		<Talk ID="2" NpcID="10204" Face="正常" Msg="Bài vị nguyên tố đã được kích hoạt, Cư dân Moly, hãy thử thách lòng can đảm của bạn." Option="Hiểu rồi" Cmd="none" Param="2" AddTaskOption="1" />
+		<Talk ID="3" NpcID="10204" Face="正常" Msg="Cư dân Moly không thể chịu đựng được sự thử thách của các yếu tố nếu không nhận được chứng chỉ phong tước hiệp sĩ. Giấy chứng nhận đủ điều kiện Kị sĩ nguyên tố có thể nhận được bằng cách tham gia Trại huấn luyện Kị sĩ nguyên tố." Option="Tôi sẽ đi bây giờ$Hiểu rồi" Cmd="alt_map$none" Param="335$2" AddTaskOption="1" />
 		
-		<Talk ID="4" NpcID="10204" Face="正常" Msg="Cư dân Moly，你有什么事吗？" Option="时空之门$邀请参加时空之门$我要成为水灵骑士$我要成为火灵骑士$我要成为风灵骑士$我要成为地灵骑士$Không có việc gì đâu" Cmd="act$act$act$act$act$act$none" Param="openSpaceTimeGame$inviteGame$waterKnight$fireKnight$windKnight$groundKnight$2" AddTaskOption="1" />
-		<Talk ID="5" NpcID="10204" Face="正常" Msg="Cư dân Moly，你还没有拿到相应资格证，无法转职。" Option="知道了" Cmd="none" Param="2" AddTaskOption="1" />
-		<Talk ID="6" NpcID="10204" Face="正常" Msg="Cư dân Moly，你已经成为元素骑士了，好好表现。" Option="时空之门$邀请参加时空之门$知道了" Cmd="act$act$none" Param="openSpaceTimeGame$inviteGame$2" AddTaskOption="1" />
+		<Talk ID="4" NpcID="10204" Face="正常" Msg="Cư dân Moly, tôi có thể giúp gì cho bạn?" Option="Cánh cổng thời gian và không gian$Lời mời đến cánh cổng thời gian và không gian$Tôi muốn trở thành hiệp sĩ tinh linh nước$Tôi muốn trở thành Hiệp sĩ Hỏa Tinh Linh$Tôi muốn trở thành hiệp sĩ tinh linh gió$Tôi muốn trở thành một hiệp sĩ tinh linh đất$Không có việc gì đâu" Cmd="act$act$act$act$act$act$none" Param="openSpaceTimeGame$inviteGame$waterKnight$fireKnight$windKnight$groundKnight$2" AddTaskOption="1" />
+		<Talk ID="5" NpcID="10204" Face="正常" Msg="Cư dân Moly, bạn chưa có chứng chỉ chuyên môn tương ứng và không thể chuyển đổi công việc." Option="Hiểu rồi" Cmd="none" Param="2" AddTaskOption="1" />
+		<Talk ID="6" NpcID="10204" Face="正常" Msg="Cư dân Moly, bạn đã trở thành một Elemental Knight rồi, hãy ngoan nhé." Option="Cánh cổng thời gian và không gian$Lời mời đến cánh cổng thời gian và không gian$Hiểu rồi" Cmd="act$act$none" Param="openSpaceTimeGame$inviteGame$2" AddTaskOption="1" />
 		
 	</Talks>
 </Map>

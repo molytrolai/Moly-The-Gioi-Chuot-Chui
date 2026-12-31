@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 		
@@ -13,12 +13,12 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="2" NpcID="10038" Face="正常" Msg="135队的小Lamu虽败犹荣，Huấn luyện viên Kevin老师为你们骄傲！" Option="我要领奖" Cmd="act" Param="kaiwenPrize" AddTaskOption="1" />
-		<Talk ID="3" NpcID="10003" Face="正常" Msg="哈哈哈哈，我就知道我的246队是最强大的！" Option="我要领奖" Cmd="act" Param="kulaPrize" AddTaskOption="1" />
+		<Talk ID="2" NpcID="10038" Face="正常" Msg="Dù bé Lamu của Đội 135 thua nhưng đó là một vinh dự, Thầy huấn luyện viên Kevin rất tự hào về em!" Option="Tôi muốn nhận giải thưởng" Cmd="act" Param="kaiwenPrize" AddTaskOption="1" />
+		<Talk ID="3" NpcID="10003" Face="正常" Msg="Hahahaha, tôi biết đội 246 của tôi là mạnh nhất!" Option="Tôi muốn nhận giải thưởng" Cmd="act" Param="kulaPrize" AddTaskOption="1" />
 		
-		<Talk ID="4" NpcID="10038" Face="正常" Msg="135队的小Lamu都是好样的！快来领奖吧！" Option="Được rồi" Cmd="act" Param="winGame" AddTaskOption="1" />
-		<Talk ID="5" NpcID="10038" Face="正常" Msg="135队的小Lamu虽败犹荣，Huấn luyện viên Kevin老师为你们骄傲！" Option="Được rồi" Cmd="act" Param="failGame" AddTaskOption="1" />
-		<Talk ID="6" NpcID="10003" Face="正常" Msg="哈哈哈哈，我就知道我的246队是最强大的！" Option="Được rồi" Cmd="act" Param="winGame" AddTaskOption="1" />
-		<Talk ID="7" NpcID="10003" Face="正常" Msg="什么？输？NONONO！一定是Huấn luyện viên Kevin老师动了手脚！嘘！别让他知道！" Option="Được rồi" Cmd="act" Param="failGame" AddTaskOption="1" />
+		<Talk ID="4" NpcID="10038" Face="正常" Msg="Cô bé Lamu của Đội 135 đang làm rất tốt! Hãy đến và nhận giải thưởng của bạn!" Option="Được rồi" Cmd="act" Param="winGame" AddTaskOption="1" />
+		<Talk ID="5" NpcID="10038" Face="正常" Msg="Dù bé Lamu của Đội 135 thua nhưng đó là một vinh dự, Thầy huấn luyện viên Kevin rất tự hào về em!" Option="Được rồi" Cmd="act" Param="failGame" AddTaskOption="1" />
+		<Talk ID="6" NpcID="10003" Face="正常" Msg="Hahahaha, tôi biết đội 246 của tôi là mạnh nhất!" Option="Được rồi" Cmd="act" Param="winGame" AddTaskOption="1" />
+		<Talk ID="7" NpcID="10003" Face="正常" Msg="Cái gì? thua? KHÔNG KHÔNG! Chắc hẳn giáo viên huấn luyện Kevin đã giả mạo nó! Suỵt! Đừng để anh ấy biết!" Option="Được rồi" Cmd="act" Param="failGame" AddTaskOption="1" />
 	</Talks>
 </Map>

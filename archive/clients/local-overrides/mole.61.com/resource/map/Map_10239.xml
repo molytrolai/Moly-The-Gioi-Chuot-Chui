@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 		<Npc ID="10000" Layer="depthLevel" Name="Moly Lele" Ex="399" Ey="260" Cmd="s" Param="1" />
@@ -9,18 +9,18 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10000" Face="正常" Msg="你好！我是Moly Lele，刚从外面历练回来，我们能交个朋友吗？" Option="好呀！$还是算了呢！" Cmd="none$none" Param="none$none" AddTaskOption="1" />
-		<Talk ID="121" NpcID="10000" Face="正常" Msg="中秋节快乐哈" Option="送你15个月饼" Cmd="act" Param="getMoonCakePrize" />
-		<Talk ID="122" NpcID="10000" Face="正常" Msg="嗯，谢谢你~这个就送给你了~" Option="Bạn khách sáo quá" Cmd="act" Param="getPrize" />
+		<Talk ID="1" NpcID="10000" Face="正常" Msg="Xin chào! Tên tôi là Moly Lele. Tôi vừa trở về từ trải nghiệm của mình ở bên ngoài. Chúng ta có thể kết bạn được không?" Option="Được rồi!$Quên nó đi!" Cmd="none$none" Param="none$none" AddTaskOption="1" />
+		<Talk ID="121" NpcID="10000" Face="正常" Msg="Tết Trung Thu vui vẻ" Option="Tôi sẽ tặng bạn 15 cái bánh trung thu" Cmd="act" Param="getMoonCakePrize" />
+		<Talk ID="122" NpcID="10000" Face="正常" Msg="Vâng, cảm ơn bạn~ Tôi sẽ đưa cái này cho bạn~" Option="Bạn khách sáo quá" Cmd="act" Param="getPrize" />
 		<Talk ID="123" NpcID="10000" Face="正常" Msg="Không cần khách sáo vậy đâu, bạn đã tặng bánh trung thu cho mình rồi mà" Option="Ừm, được rồi" Cmd="none" Param="" />
 		
 		
-		<Talk ID="2" NpcID="10000" Face="正常" Msg="哇，是香喷喷的蛋挞！" Option="Moly Lele，看我给你带来了什么？" Cmd="s" Param="3" AddTaskOption="1" />
-		<Talk ID="3" NpcID="10000" Face="正常" Msg="嗯，太美味了，谢谢亲爱的Cư dân Moly！" Option="嗯，这是我亲手制作的喔，快点尝尝吧！" Cmd="act" Param="task585Over" AddTaskOption="1" />
-		<Talk ID="4" NpcID="10000" Face="正常" Msg="很可惜Cư dân Moly还不能请Moly Lele吃蛋挞哦！" Option="嗯!" Cmd="none" Param="none" AddTaskOption="1" />
-		<Talk ID="5" NpcID="10000" Face="正常" Msg="亲爱的Cư dân Moly，找我什么事啊！" Option="Moly Lele，今天是我的生日，你能陪我一起过么" Cmd="s" Param="6" />
-		<Talk ID="6" NpcID="10000" Face="正常" Msg="当然可以啦！" Option="太好了，现在就去" Cmd="alt_map" Param="203" />
-		<Talk ID="101" NpcID="10000" Face="正常" Msg="我这里可是爱心测试最后一项啦。请听题：你说“对不起我错了”的频率多不多？" Option="很少。$没统计过，记不清了。$很多" Cmd="s$s$s" Param="102$102$102" />
-		<Talk ID="102" NpcID="10000" Face="正常" Msg="对不起，我出的题太难了。我错了，我不该出这么难的题目。对不起我错了，都是我不对，我千不该万不该……" Option="乐乐，为什么要放弃治疗！" Cmd="act" Param="loveTestMap" />
+		<Talk ID="2" NpcID="10000" Face="正常" Msg="Wow, quả là món bánh trứng ngon tuyệt!" Option="Moly Lele, nhìn xem tôi mang gì cho cô đây?" Cmd="s" Param="3" AddTaskOption="1" />
+		<Talk ID="3" NpcID="10000" Face="正常" Msg="Mmm, ngon quá, cảm ơn Cư dân Moly thân mến!" Option="Vâng, tôi đã tự làm món này, hãy đến và thử nó!" Cmd="act" Param="task585Over" AddTaskOption="1" />
+		<Talk ID="4" NpcID="10000" Face="正常" Msg="Tiếc là cư dân Moly không thể đãi Moly Lele ăn bánh trứng!" Option="Ừm!" Cmd="none" Param="none" AddTaskOption="1" />
+		<Talk ID="5" NpcID="10000" Face="正常" Msg="Thưa Cư dân Moly, bạn muốn gì ở tôi?" Option="Moly Lele, hôm nay là sinh nhật của tôi, bạn có thể dành nó cho tôi không?" Cmd="s" Param="6" />
+		<Talk ID="6" NpcID="10000" Face="正常" Msg="Tất nhiên!" Option="Tuyệt vời, đi ngay bây giờ" Cmd="alt_map" Param="203" />
+		<Talk ID="101" NpcID="10000" Face="正常" Msg="Đây là mục cuối cùng của bài kiểm tra tình yêu ở đây. Mời các bạn nghe câu hỏi: Bạn có thường xuyên nói “Tôi xin lỗi, tôi đã sai” không?" Option="Rất ít.$Mình chưa đếm nên không nhớ rõ.$rất nhiều" Cmd="s$s$s" Param="102$102$102" />
+		<Talk ID="102" NpcID="10000" Face="正常" Msg="Xin lỗi, câu hỏi của tôi khó quá. Tôi đã sai, lẽ ra tôi không nên đưa ra một câu hỏi khó như vậy. Anh xin lỗi, anh sai rồi, tất cả là lỗi của anh, anh không nên làm gì cả..." Option="Lele, tại sao bạn nên từ bỏ điều trị!" Cmd="act" Param="loveTestMap" />
 	</Talks>
 </Map>

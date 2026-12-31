@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 		<Npc ID="10034" Layer="depthLevel" Name="Hán Thanh" Ex="485" Ey="333" Cmd="s" Param="1" />
@@ -10,6 +10,6 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10034" Face="正常" Msg="哈哈，又要过年啦，Cư dân Moly我们又见面了，看看今年我给你们打来了什么礼物！" Option="谢谢Hán Thanh大伯$我不感兴趣" Cmd="p$none" Param="SpringFestivalGiftPanel$null" />
+		<Talk ID="1" NpcID="10034" Face="正常" Msg="Haha, Tết lại đến rồi, Cư dân Moly chúng ta lại gặp nhau, xem năm nay anh tặng em quà gì nhé!" Option="Cảm ơn Bác Hàn Thành$tôi không quan tâm" Cmd="p$none" Param="SpringFestivalGiftPanel$null" />
 	</Talks>
 </Map>

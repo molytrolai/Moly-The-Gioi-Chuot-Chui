@@ -25,28 +25,31 @@
     #moly-player {
       width: 100% !important;
       height: 100% !important;
+      touch-action: none;
     }
     #loading {
       position: absolute;
       top: 0; left: 0; right: 0; bottom: 0;
-      background: #0f172a;
+      background: linear-gradient(180deg, #dff4ff 0%, #c4ebff 100%);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       gap: 12px;
-      color: #94a3b8;
-      font-family: sans-serif;
-      font-size: 14px;
+      color: #0e3a63;
+      font-family: "Patrick Hand", sans-serif;
+      font-size: 17px;
       z-index: 99;
     }
     #loading img {
       width: 80px; height: 80px;
       border-radius: 18px;
+      border: 2px solid #ffffff;
+      box-shadow: 0 8px 20px rgba(14, 100, 165, 0.2);
     }
     .spinner {
       width: 28px; height: 28px;
-      border: 3px solid rgba(255,255,255,0.2);
+      border: 3px solid rgba(56, 189, 248, 0.25);
       border-top-color: #ff7e1b;
       border-radius: 50%;
       animation: spin 0.8s linear infinite;
@@ -69,7 +72,9 @@
       letterbox: "on",
       allowScriptAccess: true,
       scale: "showAll",
-      quality: "high",
+      quality: "medium",
+      wmode: "direct",
+      maxExecutionDuration: 15,
       fontSources: [
         "./static/fonts/arial.ttf",
         "./static/fonts/arialbd.ttf",

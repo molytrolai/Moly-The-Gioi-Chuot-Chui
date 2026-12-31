@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 		<Npc ID="10016" Layer="depthLevel" Name="David" Ex="660" Ey="335" Cmd="s" Param="2" AddTaskOption="1" />
@@ -10,36 +10,36 @@
 	</Triggers>
 					
 	<Talks>
-		<Talk ID="999" NpcID="10016" Face="正常" Msg="我有很多事情要忙呢，Cư dân Moly带着小C别处玩去吧！有新发明了会找你们来试用的！" Option="一言为定！" Cmd="act" Param="fatherDayOver" AddTaskOption="1" />
+		<Talk ID="999" NpcID="10016" Face="正常" Msg="Tôi có rất nhiều việc phải bận rộn. Cư dân Moly có thể đem bé C đi chỗ khác chơi! Khi nào có phát minh mới mình sẽ đến bên bạn dùng thử!" Option="Đó là một thỏa thuận!" Cmd="act" Param="fatherDayOver" AddTaskOption="1" />
 	
-		<Talk ID="2" NpcID="10016" Face="正常" Msg="现在是下午，你今天来的挺早啊，人还不太多，你该晚上来看看。有什么事吗？" Option="我的R7机器狗$关于时光门$Không có việc gì đâu" Cmd="s$act$none" Param="4$getSGMFun$null" />
-		<Talk ID="3" NpcID="10016" Face="正常" Msg="圣诞树需要枞树，你的枞树在哪呢？种好枞树再来找我吧，枞树种子可是很稀有的，圣诞老人会那么大方送给你吗？" Option="希望圣诞老人会送我树种$Không có việc gì đâu" Cmd="none$none" Param="null" />
-		<Talk ID="4" NpcID="10016" Face="正常" Msg="hi～知道我最新最有用的发明是什么吗？那就是专门租给超级Lamu的R7机器狗，我们都喜欢叫他A Thất，不过无所谓啦，总之他是一个照顾家园和牧场的能手，连Mason都租了一个过去帮忙呢，你也去David发明屋看看吧，保证你会喜欢的。" Option="Tôi đã hiểu" Cmd="none" Param="null" />
+		<Talk ID="2" NpcID="10016" Face="正常" Msg="Bây giờ là buổi chiều. Hôm nay bạn đến rất sớm. Vẫn chưa có nhiều người ở đó. Bạn nên đến xem vào buổi tối. Có chuyện gì vậy?" Option="Chú chó robot R7 của tôi$Về Cổng Thời Gian$Không có việc gì đâu" Cmd="s$act$none" Param="4$getSGMFun$null" />
+		<Talk ID="3" NpcID="10016" Face="正常" Msg="Cây thông Noel cần có cây linh sam. Cây linh sam của bạn ở đâu? Hãy đến với tôi sau khi trồng cây linh sam. Hạt giống cây linh sam rất hiếm. Liệu ông già Noel có hào phóng trao chúng cho bạn không?" Option="Tôi hy vọng ông già Noel sẽ cho tôi hạt giống cây$Không có việc gì đâu" Cmd="none$none" Param="null" />
+		<Talk ID="4" NpcID="10016" Face="正常" Msg="Xin chào ~ Bạn có biết phát minh mới nhất và hữu ích nhất của tôi là gì không? Đó chính là chú chó robot R7 được Super Lamu đặc biệt thuê. Tất cả chúng tôi đều thích gọi anh ấy là A Thất, nhưng điều đó không thành vấn đề. Nói tóm lại, anh ấy là một chuyên gia trong việc chăm sóc nhà cửa và đồng cỏ. Ngay cả Mason cũng thuê một chiếc để giúp đỡ. Bạn cũng nên đến Nhà phát minh của David và kiểm tra nó. Tôi đảm bảo bạn sẽ thích nó." Option="Tôi đã hiểu" Cmd="none" Param="null" />
 		
-		<Talk ID="17" NpcID="10016" Face="正常" Msg="好消息，时光门修补好啦！你是来祝贺我的吗？我应该好好谢谢你呢！我的很多发明都在这里，有时光门、双层小屋还有魔法衣柜，你可以随便看看。" Option="Tôi hiểu rồi!" Cmd="s" Param="18" />
-		<Talk ID="18" NpcID="10016" Face="正常" Msg="哦，哦！难道你是来领取时光门的？！这么说，你相信我真的制造出来啦？" Option="相信$不相信" Cmd="s$s" Param="19$20" />
-		<Talk ID="19" NpcID="10016" Face="正常" Msg="哈哈，原来你这么相信我，我好感动啊！实话告诉你，时光门我研制成功啦！" Option="领取时光之链" Cmd="s" Param="20" />
-		<Talk ID="20" NpcID="10016" Face="正常" Msg="哈哈，谢谢支持哦！时光之链我放你背包里啦，只要你拿在手上，用力一挥，它就会出现在你身边啦！" Option="谢谢！" Cmd="act" Param="getSGMSuc" />
+		<Talk ID="17" NpcID="10016" Face="正常" Msg="Tin vui, cánh cổng thời gian đã được sửa chữa! Bạn đến đây để chúc mừng tôi à? Tôi nên cảm ơn bạn đúng cách! Rất nhiều phát minh của tôi đều ở đây, đôi khi là cánh cửa thời gian, nhà tầng và tủ quần áo thần kỳ, các bạn có thể xem qua nhé." Option="Tôi hiểu rồi!" Cmd="s" Param="18" />
+		<Talk ID="18" NpcID="10016" Face="正常" Msg="Ồ, ồ! Bạn đến đây để nhận cánh cổng thời gian phải không? ! Vậy bạn có tin tôi thực sự đã làm được không?" Option="tin tưởng$Đừng tin điều đó" Cmd="s$s" Param="19$20" />
+		<Talk ID="19" NpcID="10016" Face="正常" Msg="Haha, tôi rất cảm động vì bạn đã tin tưởng tôi nhiều như vậy! Nói thật với bạn, tôi đã phát triển thành công cổng thời gian!" Option="Lấy chuỗi thời gian" Cmd="s" Param="20" />
+		<Talk ID="20" NpcID="10016" Face="正常" Msg="Haha, cảm ơn bạn đã ủng hộ! Tôi để Chuỗi thời gian vào ba lô của bạn. Chỉ cần bạn cầm nó trên tay và vẫy thật mạnh, nó sẽ xuất hiện bên cạnh bạn!" Option="Cảm ơn bạn!" Cmd="act" Param="getSGMSuc" />
 		<Talk ID="21" NpcID="10016" Face="正常" Msg="" Option="" Cmd="none" Param="1" />
 		<Talk ID="22" NpcID="10016" Face="正常" Msg="" Option="" Cmd="none" Param="1" />
 		<Talk ID="23" NpcID="10016" Face="正常" Msg="" Option="" Cmd="none" Param="1" />
-		<Talk ID="24" NpcID="10016" Face="正常" Msg="David制作时光门成功啦，赶快把超级Lamu召唤过来领取吧！" Option="Tôi hiểu rồi!" Cmd="none" Param="1" />
-		<Talk ID="25" NpcID="10016" Face="正常" Msg="只要你把时光之链拿在手上，用力一挥，时光门将会出现在你身边哦！" Option="Tôi hiểu rồi!" Cmd="none" Param="1" />
+		<Talk ID="24" NpcID="10016" Face="正常" Msg="David đã tạo thành công cổng thời gian. Hãy nhanh tay triệu hồi Super Lamu để nhận nhé!" Option="Tôi hiểu rồi!" Cmd="none" Param="1" />
+		<Talk ID="25" NpcID="10016" Face="正常" Msg="Chỉ cần bạn cầm Chuỗi Thời gian trong tay và vẫy nó thật mạnh, Cổng Thời gian sẽ xuất hiện bên cạnh bạn!" Option="Tôi hiểu rồi!" Cmd="none" Param="1" />
 		
-		<Talk ID="30" NpcID="10016" Face="正常" Msg="嗯？你说的时光机，我想想……我记得那机器应该是借给了Bác Bồ Đề了。" Option="嗯，知道了" Cmd="act" Param="goMapTimeMachine" Data="2,53" />
-		<Talk ID="31" NpcID="10016" Face="正常" Msg="你们找到了时光机，那我们发动它吧，哦，对了，发动他需要密码，密码是什么来着……" Option="你的记忆力和Bác Bồ Đề有得一拼" Cmd="s" Param="32" />
-		<Talk ID="32" NpcID="10016" Face="正常" Msg="我发明的东西都设置了密码的，主要是怕被坏人夺走用在不Được rồi地方，但发明的东西实在太多了，所以一时想不起来了。" Option="那到底怎么获得密码呢？" Cmd="s" Param="33" />
-		<Talk ID="33" NpcID="10016" Face="正常" Msg="我记得在每台机器上都有解开密码的暗号，你们仔细看看这个机器上的图案，我把暗号对照表给你们，你们自己破解下吧！" Option="最后还是要靠自己。" Cmd="act" Param="clickOldMachine" />
-		<Talk ID="34" NpcID="10016" Face="正常" Msg="Cư dân Moly，还没找到时光机吗？快去其他找找看。" Option="Mình đi ngay đây!" Cmd="none" Param="1" />
-		<Talk ID="35" NpcID="10016" Face="正常" Msg="哎呀，估计年代太久了，早知道先修理一下了！" Option="马后炮！现在怎么办？" Cmd="s" Param="36" />
-		<Talk ID="36" NpcID="10016" Face="正常" Msg="别慌，我David是谁？既然能做出时光机当然也能再做出一台！" Option="那赶紧啊！" Cmd="s" Param="37" />
-		<Talk ID="37" NpcID="10016" Face="正常" Msg="不过制作材料不够啊，你们能帮我弄点材料来么？" Option="又是跑腿？好吧" Cmd="s" Param="38" />
-		<Talk ID="38" NpcID="10016" Face="正常" Msg="其实是需要一些特殊的农作物，这些农作物也是我发明的，厉害吧！" Option="别臭美了。" Cmd="s" Param="39" />
-		<Talk ID="39" NpcID="10016" Face="正常" Msg="这些农作物种子都给你，制作新时光机至少需要时光古树*5, 白色浆果*5，David铁桦树*10" Option="这么麻烦！" Cmd="act" Param="getTreeSeedTimeMachine" />
-		<Talk ID="40" NpcID="10016" Face="正常" Msg="很好，材料齐了，Cư dân Moly一起来帮忙！ " Option="好！" Cmd="act" Param="playMakeMachineMovie" />
-		<Talk ID="41" NpcID="10016" Face="正常" Msg=" 现在就差组装了，这是图纸，帮忙组装下吧！" Option="你非要留个尾巴给别人吗！" Cmd="act" Param="openMakePanelTimeMachine" />
-		<Talk ID="42" NpcID="10016" Face="正常" Msg="Cư dân Moly，还没凑齐时光古树*5, 白色浆果*5，David铁桦树*10吗？快去种树吧。" Option="Mình đi ngay đây!" Cmd="none" Param="1" />
-		<Talk ID="101" NpcID="10016" Face="正常" Msg="发明就是个不断创意的过程，Cư dân Moly，你经常有一些创意浮现在脑海里吗？" Option="很少。$对，经常有。$过去很多，现在很少。" Cmd="s$s$s" Param="102$102$102" />
-		<Talk ID="102" NpcID="10016" Face="正常" Msg="哈哈，我David可是Thế Giới Chuột Chũi Moly最伟大的发明家，Được rồi创意那是从来都不会缺的！最近我就在和Nick讨论研究，制造一个机器人服务员！啊，啊啊啊，这么Được rồi创意你可不要告诉别人！" Option="放心吧，我口风是很紧的。" Cmd="act" Param="loveTestMap" />
+		<Talk ID="30" NpcID="10016" Face="正常" Msg="Hả? Chiếc máy thời gian mà bạn nhắc đến, để tôi nghĩ xem... Tôi nhớ chiếc máy đó có lẽ là của Bác Bồ Đề." Option="Ờ, hiểu rồi" Cmd="act" Param="goMapTimeMachine" Data="2,53" />
+		<Talk ID="31" NpcID="10016" Face="正常" Msg="Bạn đã tìm thấy cỗ máy thời gian, hãy kích hoạt nó. Ồ, nhân tiện, bạn cần có mật khẩu để kích hoạt nó. Mật khẩu là gì..." Option="Trí nhớ của bạn tốt như Bác Bồ Đề" Cmd="s" Param="32" />
+		<Talk ID="32" NpcID="10016" Face="正常" Msg="Những thứ tôi phát minh ra đều được thiết lập mật khẩu, chủ yếu là vì tôi sợ kẻ xấu sẽ lấy đi và sử dụng ở nơi khác, nhưng tôi đã phát minh ra quá nhiều thứ nên tạm thời tôi không thể nhớ hết." Option="Vậy làm thế nào để bạn có được mật khẩu?" Cmd="s" Param="33" />
+		<Talk ID="33" NpcID="10016" Face="正常" Msg="Tôi nhớ rằng có một mật khẩu để mở khóa mật khẩu trên mỗi máy. Hãy nhìn kỹ hơn vào mẫu trên chiếc máy này. Tôi sẽ đưa cho bạn bảng so sánh mật khẩu. Bạn có thể tự crack nó!" Option="Cuối cùng, bạn vẫn phải dựa vào chính mình." Cmd="act" Param="clickOldMachine" />
+		<Talk ID="34" NpcID="10016" Face="正常" Msg="Cư dân Moly, chưa tìm ra cỗ máy thời gian? Đi tìm nơi khác." Option="Mình đi ngay đây!" Cmd="none" Param="1" />
+		<Talk ID="35" NpcID="10016" Face="正常" Msg="Rất tiếc, có lẽ nó đã quá cũ. Đáng lẽ tôi nên sửa nó nếu tôi biết!" Option="Nhận thức muộn màng! Bây giờ thì sao?" Cmd="s" Param="36" />
+		<Talk ID="36" NpcID="10016" Face="正常" Msg="Đừng hoảng sợ, tôi là ai, David? Nếu bạn có thể tạo ra một cỗ máy thời gian, tất nhiên bạn cũng có thể tạo ra một cỗ máy khác!" Option="Vậy thì nhanh lên!" Cmd="s" Param="37" />
+		<Talk ID="37" NpcID="10016" Face="正常" Msg="Nhưng tôi không có đủ vật liệu chế tạo. Bạn có thể giúp tôi lấy một số tài liệu được không?" Option="Lại chạy việc vặt à? được" Cmd="s" Param="38" />
+		<Talk ID="38" NpcID="10016" Face="正常" Msg="Trên thực tế, nó đòi hỏi một số loại cây trồng đặc biệt. Những loại cây trồng này cũng do tôi phát minh ra. Thật tuyệt vời!" Option="Đừng xinh đẹp nữa." Cmd="s" Param="39" />
+		<Talk ID="39" NpcID="10016" Face="正常" Msg="Những hạt giống cây trồng này được trao cho bạn. Để chế tạo một cỗ máy thời gian mới, bạn cần ít nhất 5 Cây Thời gian Cổ đại, 5 Quả Dâu Trắng và 10 Cây Bạch Dương David Iron." Option="Rắc rối như vậy!" Cmd="act" Param="getTreeSeedTimeMachine" />
+		<Talk ID="40" NpcID="10016" Face="正常" Msg="Tuyệt vời, chúng tôi có đầy đủ tài liệu, Cư dân Moly có mặt để giúp đỡ!" Option="Tốt!" Cmd="act" Param="playMakeMachineMovie" />
+		<Talk ID="41" NpcID="10016" Face="正常" Msg="Bây giờ là lúc để lắp ráp nó. Dưới đây là các bản vẽ. Xin hãy giúp lắp ráp nó!" Option="Có nhất thiết phải để lại đuôi cho người khác không?" Cmd="act" Param="openMakePanelTimeMachine" />
+		<Talk ID="42" NpcID="10016" Face="正常" Msg="Cư dân Moly, bạn chưa sưu tập Cây Thời Cổ*5, Dâu Trắng*5, Bạch Dương David*10 sao? Hãy đi trồng cây ngay bây giờ." Option="Mình đi ngay đây!" Cmd="none" Param="1" />
+		<Talk ID="101" NpcID="10016" Face="正常" Msg="Phát minh là một quá trình sáng tạo liên tục. Cư dân Moly, bạn có thường xuyên có ý tưởng nào đó trong đầu không?" Option="Rất ít.$Vâng, thường xuyên.$Ngày xưa thì nhiều, bây giờ thì ít." Cmd="s$s$s" Param="102$102$102" />
+		<Talk ID="102" NpcID="10016" Face="正常" Msg="Haha, tôi, David, là nhà phát minh vĩ đại nhất của Thế Giới Chuột Chũi Moly. Được rồi sự sáng tạo không bao giờ thiếu! Gần đây tôi đang thảo luận với Nick về việc nghiên cứu chế tạo một robot phục vụ bàn! Ah, ah, ah, Được rồi, đừng kể cho người khác về sự sáng tạo của bạn nhé!" Option="Đừng lo lắng, tôi rất kín tiếng." Cmd="act" Param="loveTestMap" />
 	</Talks>
 </Map>

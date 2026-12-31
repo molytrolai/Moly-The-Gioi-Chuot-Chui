@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
-		<Npc ID="10122" Layer="controlLevel" Name="爱丽莎" Ex="728" Ey="333" Cmd="s" Param="1" />
+		<Npc ID="10122" Layer="controlLevel" Name="Alyssa" Ex="728" Ey="333" Cmd="s" Param="1" />
 	</NpcList>
 	
 	<Triggers>
@@ -22,6 +22,6 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10122" Face="正常" Msg="亲爱的{$username}，有什么需要我帮忙的吗？" Option="兑换COS奖励" Cmd="act" Param="openCosTwo" AddTaskOption="1" />
+		<Talk ID="1" NpcID="10122" Face="正常" Msg="thân yêu{$username}, bạn có cần tôi giúp gì không?" Option="Đổi phần thưởng COS" Cmd="act" Param="openCosTwo" AddTaskOption="1" />
 	</Talks>
 </Map>

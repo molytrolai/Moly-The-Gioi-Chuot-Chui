@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 		<Npc ID="10161" Layer="depthLevel" Name="Pháp sư Nierla" Ex="694" Ey="412" Cmd="s" Param="1" />
@@ -9,19 +9,19 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="121" NpcID="10161" Face="正常" Msg="嗯，没想到中秋节还有人想到老夫。" Option="送你15个月饼" Cmd="act" Param="getMoonCakePrize" AddTaskOption="1" />
-		<Talk ID="122" NpcID="10161" Face="正常" Msg="呵呵，乖，中秋节也没什么好送你的，就送你这个吧。" Option="Bạn khách sáo quá" Cmd="act" Param="getPrize" AddTaskOption="1" />
+		<Talk ID="121" NpcID="10161" Face="正常" Msg="Chà, tôi không ngờ rằng có người sẽ nghĩ đến tôi trong dịp Trung thu." Option="Tôi sẽ tặng bạn 15 cái bánh trung thu" Cmd="act" Param="getMoonCakePrize" AddTaskOption="1" />
+		<Talk ID="122" NpcID="10161" Face="正常" Msg="Haha, ngoan nhé, Trung thu anh không có gì tặng em nên anh tặng em cái này." Option="Bạn khách sáo quá" Cmd="act" Param="getPrize" AddTaskOption="1" />
 		<Talk ID="123" NpcID="10161" Face="正常" Msg="Không cần khách sáo vậy đâu, bạn đã tặng bánh trung thu cho mình rồi mà" Option="Ừm, được rồi" Cmd="none" Param="" AddTaskOption="1" />
 	
-		<Talk ID="1" NpcID="10161" Face="正常" Msg="魔法随心变——可以让摩尔想变就变！Cư dân Moly，你今天想好要变成什么样子出现在庄园里了吗？" Option="如何进入西部游乐场？$龙巢迷宫的密码。$怀念圆嘟嘟的红鼻子,我想要变回摩尔了!$啊哦~~~我还有事,先走了哟!" Cmd="act$act$s$none" Param="howEnterMap$totem$2$6" AddTaskOption="1" />
-		<Talk ID="2" NpcID="10161" Face="正常" Msg="{$username},变身魔法一解除,你就可以变回摩尔原有的形象了!" Option="哟嚯~我就是无敌百变Cư dân Moly!$嗯~~~还是容我再想想吧!" Cmd="p$none" Param="RelieveTransfigurationPanel$6" AddTaskOption="1" />
-		<Talk ID="3" NpcID="10161" Face="正常" Msg="{$username},你确定要尝试以另外一种角色出现在庄园里吗？" Option="(*^__^*) 嘻嘻~确实是很想尝试一下哦！" Cmd="s" Param="4" AddTaskOption="1" />
-		<Talk ID="4" NpcID="10161" Face="正常" Msg="魔法咒语只会改变的你外形，但却改变不了你的内心！你依然有着一颗摩尔的善良之心！准备好了吗，Cư dân Moly？" Option="我准备好了" Cmd="p" Param="TransfigurationPanel" AddTaskOption="1" />
-		<Talk ID="5" NpcID="10161" Face="正常" Msg="这文字……好熟悉，让我想想……嗯，对了，这东西以前是一张密码图，后来没妥善保管就变成了4份。我这边有一份，既然你有需要那就送给你吧。" Option="谢谢，为什么上面什么都没有呢？" Cmd="s" Param="6" AddTaskOption="1" />
-		<Talk ID="6" NpcID="10161" Face="正常" Msg="这是用极其神秘的材料制作的密码图，只有4份集齐才能显示真正内容。" Option="那其他三份呢？" Cmd="s" Param="7" AddTaskOption="1" />
-		<Talk ID="7" NpcID="10161" Face="正常" Msg="其实这四块地图相互间是有感应的，你看它现在正指向北边。哦！对了，当时Kula拿了一份，说不定在Kula城堡可以找到。" Option="Được rồi，我这就去" Cmd="act" Param="kulachen" AddTaskOption="1" />
-		<Talk ID="8" NpcID="10161" Face="正常" Msg="唉，西部游乐场已被人施了魔法，需要开启神奇机关才可以。" Option="原来真的是这样！那要怎么开启呢？" Cmd="s" Param="9" AddTaskOption="1" />
-		<Talk ID="9" NpcID="10161" Face="正常" Msg="别急，其实也不难。只要点击中间的9宫格按钮，进入尼尔拉的神奇机关，得到4个宝石，就可以了。" Option="太好了，谢谢大师指点！" Cmd="act" Param="openJewelGame" AddTaskOption="1" />
-		<Talk ID="10" NpcID="10161" Face="正常" Msg="Cư dân Moly要先去找Buduoduo哦" Option="太好了，谢谢大师指点！" Cmd="alt_map" Param="237" AddTaskOption="1" />
+		<Talk ID="1" NpcID="10161" Face="正常" Msg="Phép thuật thay đổi theo ý muốn - bạn có thể khiến Moly thay đổi bất cứ điều gì anh ấy muốn! Cư dân Moly, hôm nay ngươi đã quyết định sẽ xuất hiện như thế nào tại trang viên chưa?" Option="Làm sao để vào Sân chơi Miền Tây?$Mật khẩu của Mê cung hang rồng.$Tôi nhớ chiếc mũi đỏ mũm mĩm của mình, tôi muốn trở thành Moly lần nữa!$Ôi ~~~ tôi còn có việc phải làm nên tôi phải về trước!" Cmd="act$act$s$none" Param="howEnterMap$totem$2$6" AddTaskOption="1" />
+		<Talk ID="2" NpcID="10161" Face="正常" Msg="{$username}, một khi ma thuật biến hình được giải trừ, bạn có thể trở lại hình ảnh ban đầu của Moly!" Option="Yoho~ Tôi là Cư dân Moly bất khả chiến bại và luôn thay đổi!$Ừm~~~ Để tôi suy nghĩ lại nhé!" Cmd="p$none" Param="RelieveTransfigurationPanel$6" AddTaskOption="1" />
+		<Talk ID="3" NpcID="10161" Face="正常" Msg="{$username},Bạn có chắc chắn muốn thử xuất hiện trong trang viên với tư cách là một nhân vật khác không?" Option="(*^__^*) Hehe~ Tôi thực sự muốn thử nó!" Cmd="s" Param="4" AddTaskOption="1" />
+		<Talk ID="4" NpcID="10161" Face="正常" Msg="Phép thuật chỉ có thể thay đổi ngoại hình của bạn, nhưng chúng không thể thay đổi trái tim bạn! Bạn vẫn có trái tim nhân hậu của Moly! Bạn đã sẵn sàng chưa, Cư dân Moly?" Option="tôi đã sẵn sàng" Cmd="p" Param="TransfigurationPanel" AddTaskOption="1" />
+		<Talk ID="5" NpcID="10161" Face="正常" Msg="Đoạn văn này... quen quá, để tôi ngẫm lại xem... À, nhân tiện, thứ này trước đây là bản đồ mật mã, nhưng sau này bị biến thành 4 bản mà không được lưu giữ cẩn thận. Tôi có một bản sao ở đây. Vì bạn cần nên tôi sẽ cho bạn." Option="Cảm ơn bạn, tại sao không có gì ở trên?" Cmd="s" Param="6" AddTaskOption="1" />
+		<Talk ID="6" NpcID="10161" Face="正常" Msg="Đây là bản đồ mật mã được làm bằng vật liệu vô cùng bí ẩn. Chỉ có 4 bản mới có thể tiết lộ nội dung thực sự." Option="Còn ba bản còn lại thì sao?" Cmd="s" Param="7" AddTaskOption="1" />
+		<Talk ID="7" NpcID="10161" Face="正常" Msg="Trên thực tế, bốn bản đồ này có tính quy nạp lẫn nhau. Bạn có thể thấy rằng bây giờ nó đang hướng về phía bắc. Ồ! Nhân tiện, lúc đó Kula đã lấy một bản sao, có thể bạn sẽ tìm thấy nó ở Lâu đài Kula." Option="Được rồi, tôi đi đây" Cmd="act" Param="kulachen" AddTaskOption="1" />
+		<Talk ID="8" NpcID="10161" Face="正常" Msg="Than ôi, Sân chơi phương Tây đã bị mê hoặc và cần kích hoạt cơ chế phép thuật." Option="Hóa ra thực sự là như vậy! Làm thế nào để bật nó lên?" Cmd="s" Param="9" AddTaskOption="1" />
+		<Talk ID="9" NpcID="10161" Face="正常" Msg="Đừng lo lắng, nó thực sự không khó. Chỉ cần nhấp vào nút lưới 9 ô vuông ở giữa để vào cơ chế phép thuật của Niela và nhận 4 viên ngọc." Option="Tuyệt vời, cảm ơn lời khuyên của thầy!" Cmd="act" Param="openJewelGame" AddTaskOption="1" />
+		<Talk ID="10" NpcID="10161" Face="正常" Msg="Cư dân Moly cần tìm Buduoduo trước" Option="Tuyệt vời, cảm ơn lời khuyên của thầy!" Cmd="alt_map" Param="237" AddTaskOption="1" />
 	</Talks>
 </Map>

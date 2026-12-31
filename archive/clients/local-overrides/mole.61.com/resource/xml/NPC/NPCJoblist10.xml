@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListAll>   
+ 
+	  <item NPCID="10" NPCname="sinh nhật" NPCnamess="birthday">
+	     <npcTips msg="no" tips="no" changID="no" Job="ok" />
+	     <JobList JobID="61" msg0="Đó là Lễ hội Vui nhộn tại Vương Quốc Moly! Vào ngày đặc biệt này, Công chúa Momo và Quản trị viên Locke đã làm một tấm thiệp chúc mừng Lễ hội Hạnh phúc đặc biệt và phân phát cho mọi người dân Moorish! rr Chỉ cần bạn thắp sáng hết các điểm trên thẻ trước khi lễ kỷ niệm kết thúc, bạn sẽ nhận được phần thưởng đặc biệt vô cùng đáng nhớ! Bạn có chấp nhận tấm thiệp đặc biệt này không?" msg1="Ồ! Bạn vẫn chưa tìm đủ tất cả dấu ấn trên Thiệp Lễ Hội Vui Vẻ đâu nhé! Hãy tiếp tục cố gắng, tìm đủ trước ngày 27/5 thì Văn Phòng Công Dân sẽ tặng bạn một món quà kỷ niệm cực kỳ ý nghĩa!" msg2="Bạn thật là một cậu bé Moly thông minh và chu đáo! Công chúa Momo tặng bạn một món quà tuyệt vời đó là Đài phun nước tưởng niệm Lễ hội vui vẻ. Tôi hy vọng bạn có thể tổ chức Lễ hội vui vẻ với Moly Manor vào năm tới!" msg3="Bạn đã nhận được quà Lễ hội vui vẻ, nó đang ở trong kho nhà bạn!" needGood="190168;190169;190170;190171" getGood="1220021" needGoodname="thẻ bánh lễ kỷ niệm;Dấu ấn học sinh ngốc nghếch;Dấu đầu Maomao;Dấu ghi chú Jiligulu" getGoodname="Đài phun nước tưởng niệm lễ hội vui vẻ" changID="no" />
+		 
+      </item>
+
+</ListAll>

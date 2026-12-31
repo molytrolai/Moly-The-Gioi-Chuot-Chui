@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 		<Npc ID="10020" Layer="controlLevel" Name="Andy" Ex="331" Ey="329" Cmd="s" Param="1" /> 
@@ -10,13 +10,13 @@
 	<Talks>
 		<Talk ID="999" NpcID="10020" Face="正常" Msg="ZZZ~~~" Option="……" Cmd="act" Param="fatherDayOver" AddTaskOption="1" />
 	
-		<Talk ID="1" NpcID="10020" Face="正常" Msg="你好呀，Cư dân Moly，要照看好你的Lamu哦，只要用心去照看它们，你就会发现Lamu是你离不开的好帮手呢。" Option="Không có việc gì đâu!" Cmd="none" Param="6" AddTaskOption="1" />
+		<Talk ID="1" NpcID="10020" Face="正常" Msg="Xin chào Cư dân Moly, hãy chăm sóc Lamu của bạn thật tốt nhé. Chỉ cần bạn chăm sóc chúng cẩn thận, bạn sẽ thấy Lamu là một trợ thủ đắc lực mà bạn không thể sống thiếu." Option="Không có việc gì đâu!" Cmd="none" Param="6" AddTaskOption="1" />
 		
-		<Talk ID="10" NpcID="10020" Face="正常" Msg="你是来要Bác Bồ Đề恢复记忆力的药是吧，嗯，差不多快做好了，但还差一些材料，只是这些材料都比较难获得……" Option="需要什么材料？我去弄吧！" Cmd="s" Param="11" />
-		<Talk ID="11" NpcID="10020" Face="正常" Msg="那太好了！还差1个黑色浆果，1个四色百合花种子。" Option="怎么找到呢？" Cmd="s" Param="12" />
-		<Talk ID="12" NpcID="10020" Face="正常" Msg="1个黑色浆果需要在彩虹瀑布里的力量之泉找到绿色藤蔓，1个四色百合花种子需要到虫虫谷的神秘花蕊中找到并且帮助小虫洗澡才能获得。" Option="Được rồi，我去去就来。" Cmd="act" Param="beginFindSeedTimeMachine" />
-		<Talk ID="13" NpcID="10020" Face="正常" Msg="就是这些材料，Cư dân Moly你太棒了！我们快来制作药吧！" Option="好！" Cmd="act" Param="playMakeMedicineMovie" />
-		<Talk ID="14" NpcID="10020" Face="正常" Msg="药水做好了，快把给Bác Bồ Đề。" Option="好，我这就去。" Cmd="act" Param="goMapTimeMachine" Data="5,53" />
-		<Talk ID="15" NpcID="10020" Face="正常" Msg="Cư dân Moly，材料不够，快去找找看！1个黑色浆果需要在彩虹瀑布里的力量之泉找到绿色藤蔓，1个四色百合花种子需要到虫虫谷的神秘花蕊中找到并且帮助小虫洗澡才能获得。" Option="我这就去。" Cmd="none" Param="12" />
+		<Talk ID="10" NpcID="10020" Face="正常" Msg="Bạn đến đây để xin thuốc phục hồi trí nhớ của Bác Bồ Đề phải không? Chà, nó gần như đã sẵn sàng rồi, nhưng vẫn còn một số nguyên liệu cần thiết, nhưng những nguyên liệu này tương đối khó kiếm được..." Option="Những vật liệu nào là cần thiết? Tôi sẽ lấy nó!" Cmd="s" Param="11" />
+		<Talk ID="11" NpcID="10020" Face="正常" Msg="Thật tuyệt vời! Còn thiếu 1 hạt dâu đen và 1 hạt huệ bốn màu." Option="Làm thế nào để tìm thấy nó?" Cmd="s" Param="12" />
+		<Talk ID="12" NpcID="10020" Face="正常" Msg="1 quả mọng đen cần được tìm thấy trong dây leo xanh ở đài phun nước sức mạnh ở Thác Cầu Vồng, và 1 hạt hoa huệ bốn màu cần được tìm thấy trong nhị hoa bí ẩn của Thung lũng Bọ và giúp lũ bọ tắm." Option="Được rồi, tôi sẽ đến ngay khi tôi đi." Cmd="act" Param="beginFindSeedTimeMachine" />
+		<Talk ID="13" NpcID="10020" Face="正常" Msg="Thế đấy, Cư dân Moly bạn thật tuyệt vời! Hãy nhanh chóng làm thuốc!" Option="Tốt!" Cmd="act" Param="playMakeMedicineMovie" />
+		<Talk ID="14" NpcID="10020" Face="正常" Msg="Thuốc đã sẵn sàng, xin hãy đưa cho Bác Bồ Đề." Option="Được rồi tôi sẽ đi ngay." Cmd="act" Param="goMapTimeMachine" Data="5,53" />
+		<Talk ID="15" NpcID="10020" Face="正常" Msg="Cư dân Moly, tài liệu không đủ, đi tìm đi! 1 quả mọng đen cần được tìm thấy trong dây leo xanh ở đài phun nước sức mạnh ở Thác Cầu Vồng, và 1 hạt hoa huệ bốn màu cần được tìm thấy trong nhị hoa bí ẩn của Thung lũng Bọ và giúp lũ bọ tắm." Option="Tôi sẽ đi ngay." Cmd="none" Param="12" />
 	</Talks>
 </Map>

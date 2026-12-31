@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<house>
+		<Item ID="180001" Name="Đậu Socola" Grade="0" Price="10" Hungry="20" Thirsty="0" Sanitary="0" Spirit="0" Type="1" Attr="0" Eat="2,3,4,101" Tradability="2" />
+		<Item ID="180002" Name="Sữa Lúa Mạch" Grade="0" Price="10" Hungry="0" Thirsty="20" Sanitary="0" Spirit="0" Type="1" Attr="1" Eat="2,3,4,101" Tradability="2" />
+		<Item ID="180003" Name="Sữa Tắm Bọt" Grade="0" Price="10" Hungry="0" Thirsty="0" Sanitary="20" Spirit="0" Type="1" Attr="2" Eat="2,3,4,101" Tradability="2" />
+		<Item ID="180004" Name="Bóng Đá Thể Thao" Grade="0" Price="800" Hungry="0" Thirsty="0" Sanitary="0" Spirit="15" Type="2" Max="1" Attr="3" Eat="2,3,4,101" Tradability="2" />
+		<Item ID="180005" Name="Thuốc Vạn Năng" Grade="0" Price="400" Hungry="20" Thirsty="20" Sanitary="20" Spirit="20" Type="1" Curability="1" Attr="5" Eat="2,3,4,101" Tradability="2" />
+		<Item ID="180006" Name="Thánh Giá Hồi Sinh" Grade="0" Price="0" Hungry="60" Thirsty="60" Sanitary="60" Spirit="60" Type="1" Rebirth="1" Attr="6" Eat="2,3,4,101" Tradability="2" />
+		<Item ID="180007" Name="Bánh Ú Lá Xanh" Grade="0" Price="25" Hungry="20" Thirsty="0" Sanitary="0" Spirit="10" Type="1" Attr="0" Eat="2,3,4,101" Tradability="2" /> 
+		<Item ID="180008" Name="Nước Ép Quả Mọng" Grade="0" Price="20" Hungry="0" Thirsty="50" Sanitary="0" Spirit="0" Type="1" Attr="1" Eat="2,3,4,101" Tradability="2" /> 
+		<Item ID="180009" Name="Sữa Rửa Mặt Táo Xanh" Grade="0" Price="20" Hungry="0" Thirsty="0" Sanitary="50" Spirit="0" Type="1" Attr="2" Eat="2,3,4,101" Tradability="2" /> 
+		<Item ID="180010" Name="Dưa Hấu Ướp Lạnh" Grade="0" Price="20" Hungry="20" Thirsty="20" Sanitary="0" Spirit="0" Type="1" Attr="0" Eat="2,3,4,101" Tradability="2" /> 
+		<Item ID="180011" Name="Đùa Thú Cưng 1" Grade="0" Price="0" Hungry="0" Thirsty="0" Sanitary="0" Spirit="10" Type="1" Tradability="2" /> 
+		<Item ID="180012" Name="Đùa Thú Cưng 2" Grade="0" Price="0" Hungry="0" Thirsty="0" Sanitary="0" Spirit="10" Type="1" Tradability="2" /> 
+		<Item ID="180013" Name="Đùa Thú Cưng 3" Grade="0" Price="0" Hungry="0" Thirsty="0" Sanitary="0" Spirit="10" Type="1" Tradability="2" /> 
+		<Item ID="180014" Name="Coca Thể Thao" Grade="0" Price="15" Hungry="0" Thirsty="30" Sanitary="0" Spirit="0" Type="1" Attr="1" Eat="2,3,4,101" Tradability="2" /> 
+		<Item ID="180015" Name="Súp Rau Củ Đặc Biệt" Grade="0" Price="0" Hungry="50" Thirsty="50" Sanitary="0" Spirit="50" Type="1" Attr="0" Eat="2,3,4,101" Tradability="2" /> 
+		<Item ID="180016" Name="Bánh Trung Thu" Grade="0" Price="0" Hungry="30" Thirsty="30" Sanitary="0" Spirit="30" Type="1" Attr="0" Eat="2,3,4,101" Tradability="2" /> 
+		<Item ID="180017" Name="Bánh Quy Gấu Con" Grade="0" Price="15" Hungry="30" Thirsty="0" Sanitary="0" Spirit="0" Type="1" Attr="0" Eat="2,3,4,101" Tradability="2" /> 
+		<Item ID="180018" Name="Hamburger Hương Moly" Grade="0" Price="20" Hungry="40" Thirsty="0" Sanitary="0" Spirit="0" Type="1" Attr="0" Eat="3,4,101" Tradability="2" /> 
+	    <Item ID="180019" Name="Bánh Kem Pha Lê" Grade="0" Price="40" Hungry="80" Thirsty="0" Sanitary="0" Spirit="0" Type="1" Attr="0" Eat="4,101" Tradability="2" /> 
+	    <Item ID="180020" Name="Sandwich Giăm Bông" Grade="0" Price="30" Hungry="60" Thirsty="0" Sanitary="0" Spirit="0" Type="1" Attr="0" Eat="2,3,4,101" Tradability="2" /> 
+	    <Item ID="180021" Name="Nước Cà Rốt Thỏ TuTu" Grade="0" Price="30" Hungry="0" Thirsty="60" Sanitary="0" Spirit="0" Type="1" Attr="1" Eat="2,3,4,101" Tradability="2" /> 
+	    <Item ID="180022" Name="Sữa Tắm Mát Lạnh" Grade="0" Price="30" Hungry="0" Thirsty="0" Sanitary="60" Spirit="0" Type="1" Attr="2" Eat="2,3,4,101" Tradability="2" /> 
+	    <Item ID="180023" Name="Lò Xo Phép Thuật" Grade="0" Price="1200" Hungry="0" Thirsty="0" Sanitary="0" Spirit="30" Type="2" Max="1" Attr="3" Eat="2,3,4,101" Tradability="2" /> 
+	    <Item ID="180024" Name="Kem Đánh Răng Vui Vẻ" Grade="0" Price="15" Hungry="0" Thirsty="0" Sanitary="30" Spirit="0" Type="1" Attr="2" Eat="2,3,4,101" Tradability="2" /> 
+		<Item ID="180025" Name="Bánh Pudding Nhảy Nhót" Grade="0" Price="0" Hungry="20" Thirsty="20" Sanitary="0" Spirit="20" Type="1" Attr="0" Eat="2,3,4,101" Tradability="2" />
+		<Item ID="180026" Name="Bàn Chải Vui Vẻ" Grade="0" Price="0" Hungry="-30" Thirsty="-30" Sanitary="-40" Spirit="0" Type="2" Max="1" Attr="3" Eat="2,3,4,101" Tool="1" Tradability="2" />
+        <Item ID="180027" Name="Quả Ca Cao" Grade="0" Price="0" Hungry="50" Thirsty="0" Sanitary="0" Spirit="0" Type="1" Attr="0" Eat="2,3,4,101" Tradability="2" /> 
+        <Item ID="180028" Name="Quả GuGu" Grade="0" Price="0" Hungry="0" Thirsty="50" Sanitary="0" Spirit="0" Type="1" Attr="1" Eat="2,3,4,101" Tradability="2" /> 
+        <Item ID="180029" Name="Quả Sảng Khoái" Grade="0" Price="0" Hungry="0" Thirsty="0" Sanitary="50" Spirit="0" Type="1" Attr="2" Eat="2,3,4,101" Tradability="2" /> 
+        <Item ID="180030" Name="Hạt Dẻ Cười" Grade="0" Price="0" Hungry="0" Thirsty="0" Sanitary="0" Spirit="50" Type="1" Attr="3" Eat="2,3,4,101" Tradability="2" /> 
+        <Item ID="180031" Name="Viên Đổi Màu Xanh Lá" Grade="0" Price="0" Hungry="0" Thirsty="0" Sanitary="0" Spirit="0" Type="1" Attr="3" Eat="101" Tool="2" ColorType="10" Tradability="2" /> 
+        <Item ID="180032" Name="Viên Đổi Màu Cam" Grade="0" Price="0" Hungry="0" Thirsty="0" Sanitary="0" Spirit="0" Type="1" Attr="3" Eat="101" Tool="2" ColorType="5" Tradability="2" /> 
+        <Item ID="180033" Name="Viên Đổi Màu Xanh Dương" Grade="0" Price="0" Hungry="0" Thirsty="0" Sanitary="0" Spirit="0" Type="1" Attr="3" Eat="101" Tool="2" ColorType="3" Tradability="2" /> 
+        <Item ID="180034" Name="Viên Đổi Màu Tím" Grade="0" Price="0" Hungry="0" Thirsty="0" Sanitary="0" Spirit="0" Type="1" Attr="3" Eat="101" Tool="2" ColorType="8" Tradability="2" /> 
+        <Item ID="180035" Name="Viên Đổi Màu Đỏ" Grade="0" Price="0" Hungry="0" Thirsty="0" Sanitary="0" Spirit="0" Type="1" Attr="3" Eat="101" Tool="2" ColorType="1" Tradability="2" /> 
+        <Item ID="180036" Name="Viên Đổi Màu Nâu Đất" Grade="0" Price="0" Hungry="0" Thirsty="0" Sanitary="0" Spirit="0" Type="1" Attr="3" Eat="101" Tool="2" ColorType="9" Tradability="2" /> 
+        <Item ID="180037" Name="Viên Đổi Màu Hồng" Grade="0" Price="0" Hungry="0" Thirsty="0" Sanitary="0" Spirit="0" Type="1" Attr="3" Eat="101" Tool="2" ColorType="4" Tradability="2" /> 
+        <Item ID="180038" Name="Viên Đổi Màu Xám" Grade="0" Price="0" Hungry="0" Thirsty="0" Sanitary="0" Spirit="0" Type="1" Attr="3" Eat="101" Tool="2" ColorType="6" Tradability="2" /> 
+        <Item ID="180039" Name="Viên Đổi Màu Vàng" Grade="0" Price="0" Hungry="0" Thirsty="0" Sanitary="0" Spirit="0" Type="1" Attr="3" Eat="101" Tool="2" ColorType="2" Tradability="2" /> 
+        <Item ID="180040" Name="Viên Đổi Màu Đen" Grade="0" Price="0" Hungry="0" Thirsty="0" Sanitary="0" Spirit="0" Type="1" Attr="3" Eat="101" Tool="2" ColorType="7" Tradability="2" /> 
+	<Item ID="180041" Name="Cơm Bát Bảo Thượng Hạng" Grade="0" Price="0" Hungry="40" Thirsty="40" Sanitary="0" Spirit="40" Type="1" Attr="0" Eat="2,3,4,101" Tradability="2" /> 
+	<Item ID="180042" Name="Sủi Cảo" Grade="0" Price="0" Hungry="25" Thirsty="0" Sanitary="0" Spirit="0" Type="1" Attr="0" Eat="2,3,4,101" Tradability="2" />
+	<Item ID="180043" Name="Bánh Táo Nướng" Grade="0" Price="0" Hungry="35" Thirsty="35" Sanitary="0" Spirit="35" Type="1" Attr="0" Eat="2,3,4,101" Tradability="2" />
+	<Item ID="180044" Name="Bánh Dâu Tây" Grade="0" Price="0" Hungry="45" Thirsty="45" Sanitary="0" Spirit="45" Type="1" Attr="0" Eat="2,3,4,101" Tradability="2" />
+    <Item ID="180045" Name="Bánh Bao Nhỏ Lamu" Grade="0" Price="0" Hungry="25" Thirsty="25" Sanitary="0" Spirit="25" Type="1" Attr="0" Eat="2,3,4,101" Tradability="2" />
+	<Item ID="180046" Name="Bánh Vòng Rừng Hắc Ám" Grade="0" Price="0" Hungry="30" Thirsty="30" Sanitary="0" Spirit="30" Type="1" Attr="0" Eat="2,3,4,101" Tradability="2" />
+	<Item ID="180047" Name="Hotdog Nóng Hổi" Grade="0" Price="40" Hungry="50" Thirsty="0" Sanitary="0" Spirit="0" Type="1" Attr="0" Eat="2,3,4,101" Tradability="2" />
+	<Item ID="180048" Name="Nước Dưa Hấu Giải Nhiệt" Grade="0" Price="0" Hungry="45" Thirsty="45" Sanitary="0" Spirit="45" Type="1" Attr="1" Eat="2,3,4,101" Tradability="2" />
+	<Item ID="180049" Name="Sữa Tắm Dâu Mát Lạnh" Grade="0" Price="50" Hungry="0" Thirsty="0" Sanitary="50" Spirit="0" Type="1" Attr="2" Eat="2,3,4,101" Tradability="2" />
+	<Item ID="180050" Name="Thuốc Trị Liệu Thủy Huỳnh" Grade="0" Price="50" Hungry="0" Thirsty="0" Sanitary="50" Spirit="0" Type="1" Attr="2" Eat="2,3,4,101" Tradability="2" />
+	<Item ID="180051" Name="Thuốc Trị Liệu Viêm Hỏa" Grade="0" Price="50" Hungry="0" Thirsty="0" Sanitary="50" Spirit="0" Type="1" Attr="2" Eat="2,3,4,101" Tradability="2" />
+	<Item ID="180052" Name="Thuốc Trị Liệu Kim Sa" Grade="0" Price="50" Hungry="0" Thirsty="0" Sanitary="50" Spirit="0" Type="1" Attr="2" Eat="2,3,4,101" Tradability="2" />
+	<Item ID="180053" Name="Nước Táo Chua Ngọt" Grade="0" Price="20" Hungry="0" Thirsty="20" Sanitary="0" Spirit="0" Type="1" Attr="1" Eat="2,3,4,101" Tradability="2" />
+	<Item ID="180054" Name="Đậu Hương Hoa Thơm Ngon" Grade="0" Price="0" Hungry="30" Thirsty="30" Sanitary="0" Spirit="30" Type="1" Attr="1" Eat="2,3,4,101" Tradability="2" />
+	<Item ID="180055" Name="Gel Rửa Mặt Hoa Bìm Bìm" Grade="0" Price="30" Hungry="0" Thirsty="0" Sanitary="30" Spirit="0" Type="1" Attr="2" Eat="2,3,4,101" Tradability="2" />
+	<Item ID="180056" Name="Coca Băng Mát Lạnh" Grade="0" Price="0" Hungry="40" Thirsty="40" Sanitary="40" Spirit="40" Type="1" Attr="1" Eat="2,3,4,101" Tradability="2" /> 
+	<Item ID="180057" Name="Nước Dừa Tuyết Đỉnh" Grade="0" Price="20" Hungry="0" Thirsty="20" Sanitary="0" Spirit="0" Type="1" Attr="1" Eat="2,3,4,101" Tradability="3" /> 
+	<Item ID="180058" Name="Cầu Ma Pháp Ái Tâm" Grade="0" Price="0" Hungry="40" Thirsty="40" Sanitary="0" Spirit="40" Type="1" Attr="0" Eat="2,3,4,101" Tradability="2" /> 
+	<Item ID="180059" Name="Bánh Nướng Hương Dừa" Grade="0" Price="0" Hungry="20" Thirsty="20" Sanitary="0" Spirit="20" Type="1" Attr="0" Eat="2,3,4,101" Tradability="3" /> 
+	<Item ID="180060" Name="Sữa Rửa Mặt Phép Thuật Lamu" Grade="0" Price="40" Hungry="0" Thirsty="0" Sanitary="40" Spirit="0" Type="1" Attr="2" Eat="2,3,4,101" Tradability="3" /> 
+	<Item ID="180061" Name="Nước Lựu Ngọt Ngào" Grade="0" Price="20" Tradability="2" Max="99" Type="1" Hungry="0" Thirsty="30" Sanitary="0" Spirit="0" Attr="1" Eat="2,3,4,101" />
+    <Item ID="180062" Name="Bánh Bắp Đào Tiên" Grade="0" Price="0" Tradability="2" Max="99" Type="1" Hungry="30" Thirsty="30" Sanitary="0" Spirit="30" Attr="0" Eat="2,3,4,101" />
+    <Item ID="180063" Name="Lốc Xoáy Lựu Ngọt" Grade="0" Price="0" Tradability="2" Max="99" Type="1" Hungry="40" Thirsty="40" Sanitary="0" Spirit="40" Attr="0" Eat="2,3,4,101" />
+    <Item ID="180064" Name="Sữa Tắm Bọt Nước Đào" Grade="0" Price="30" Tradability="2" Type="1" Hungry="0" Thirsty="0" Sanitary="30" Spirit="0" Attr="2" Eat="2,3,4,101" />
+	<Item ID="180065" Name="Bánh Bí Ngô Jack" Grade="0" Price="0" Tradability="2" Max="99" Type="1" Hungry="40" Thirsty="40" Sanitary="0" Spirit="40" Attr="0" Eat="2,3,4,101" />
+	<Item ID="180066" Name="Sữa Tắm Phù Thủy Bí Ngô" Grade="0" Price="0" Tradability="2" Max="99" Type="1" Hungry="0" Thirsty="0" Sanitary="40" Spirit="0" Attr="0" Eat="2,3,4,101" />
+	<Item ID="180067" Name="Pizza Kem Mặt Quỷ" Grade="0" Price="0" Tradability="2" Max="99" Type="1" Hungry="30" Thirsty="30" Sanitary="0" Spirit="30" Attr="0" Eat="2,3,4,101" />
+	<Item ID="180068" Name="Nước Bí Ngô Vị Lạ" Grade="0" Price="0" Tradability="2" Max="99" Type="1" Hungry="20" Thirsty="20" Sanitary="0" Spirit="20" Attr="0" Eat="2,3,4,101" />
+	<Item ID="180069" Name="Sữa Tắm Hoa Bách Hợp" Grade="0" Price="0" Tradability="1" Max="99" Type="1" Hungry="0" Thirsty="0" Sanitary="30" Spirit="0" Attr="0" Eat="2,3,4,101" />
+	<Item ID="180070" Name="Bánh Mì Đám Mây" Grade="0" Price="0" Tradability="1" Max="99" Type="1" Hungry="30" Thirsty="30" Sanitary="0" Spirit="30" Attr="0" Eat="2,3,4,101" />
+	<Item ID="180071" Name="Ngôi Sao Năng Lượng Lamu" Grade="0" Price="0" Tradability="3" Type="1" Hungry="30" Thirsty="30" Sanitary="30" Spirit="30" Attr="0" Eat="2,3,4,5,101,102" Max="99" EatType="food" />
+    <Item ID="180072" Name="Pudding Đặc Sản Thung Lũng Côn Trùng" Grade="0" Price="0" Tradability="3" Type="1" Hungry="1" Thirsty="1" Sanitary="1" Spirit="1" Attr="1" Max="99" EatType="food" />
+    <Item ID="180073" Name="Sữa Tươi Thượng Hạng" Grade="0" Price="0" Tradability="3" Type="1" Hungry="50" Thirsty="50" Sanitary="0" Spirit="50" Attr="1" Eat="2,3,4,5,101,102" Max="99" EatType="drenk" />
+    <Item ID="180097" Name="Kẹo Cao Su Thổi Bóng" Grade="0" Price="50" Tradability="3" Type="1" Hungry="0" Thirsty="0" Sanitary="0" Spirit="80" Attr="0" Eat="2,3,4,5,101,102" Max="99999" EatType="gum" />
+    <Item ID="180098" Name="Kẹo Nhai Gấu Con" Grade="0" Price="50" Tradability="3" Type="1" Hungry="0" Thirsty="0" Sanitary="0" Spirit="80" Attr="0" Eat="2,3,4,5,101,102" Max="99999" EatType="food" />
+    <Item ID="180115" Name="Trứng Socola Bất Ngờ" Grade="0" Price="100" Tradability="2" Type="1" Hungry="40" Thirsty="0" Sanitary="0" Spirit="60" Attr="0" Eat="2,3,4,5,101,102" Max="99999" EatType="food" />
+	</house>

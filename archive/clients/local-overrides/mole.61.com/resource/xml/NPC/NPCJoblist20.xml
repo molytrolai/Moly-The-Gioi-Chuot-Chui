@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListAll>   
+ 
+      <item NPCID="20" NPCname="Silk" NPCnamess="silky">
+		 <npcTips msg="no" tips="Xin chào! Moly bé nhỏ thân mến, chào mừng đến với cửa hàng quần áo. Tại đây bạn có thể mua những bộ quần áo thời trang nhất và xem những cách kết hợp thú vị nhất. Moly Fashion sẽ được cập nhật vào tuần cuối cùng hàng tháng! Các bạn nhớ ghé thăm thường xuyên nhé!" changID="no" Job="no" />
+		 
+      </item>
+</ListAll>

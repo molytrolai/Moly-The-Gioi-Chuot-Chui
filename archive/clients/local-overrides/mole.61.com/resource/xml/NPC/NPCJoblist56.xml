@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListAll>  
+	  <item NPCID="56" NPCname="Mason" NPCnamess="mason">
+		 <npcTips msg="no" tips="Xin chào! Tôi là Nông dân Mason. Năm mới đến rồi, thật sôi động. Nốt ruồi nhỏ ơi, khi nào có thời gian hãy giúp tôi chăm sóc cây trồng nhé! Chúng ta phải đảm bảo rằng trang viên có đủ nguồn cung cấp rau và trái cây! Bạn có thể sử dụng robot R4 để chăm sóc nó." changID="no" Job="no" />
+      </item>
+
+</ListAll>

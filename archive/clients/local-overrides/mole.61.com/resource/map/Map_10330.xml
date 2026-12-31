@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 	</NpcList>
@@ -10,14 +10,14 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="100" NpcID="10278" Face="正常" Msg="徘徊在遗忘田园，我没有勇气推开誓言小屋的大门。" Option="为什么呢？" Cmd="s" Param="101" />
-		<Talk ID="101" NpcID="10278" Face="正常" Msg="遗忘田园还是曾经的样子，但我已不属于这里，很高兴能与你相遇，请接收我的礼物把！" Option="我也很高兴遇到你！" Cmd="act" Param="WorshipNPC_over" />
-		<Talk ID="500" NpcID="10311" Face="正常" Msg="神秘的黑衣人把我变成了满头白发的老摩尔，谁来帮我恢复青春。" Option="喂他喝药$Không có việc gì đâu" Cmd="act$none" Param="takeTheMedicine$null" />
-		<Talk ID="501" NpcID="10310" Face="正常" Msg="谢谢你好心的Cư dân Moly。" Option="是谁把你变成这样的？" Cmd="act" Param="backToYouthOver" />
-		<Talk ID="502" NpcID="10310" Face="正常" Msg="我隐约看到她好像有一头长发" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
-		<Talk ID="503" NpcID="10310" Face="正常" Msg="她身上有阵迷人的香气" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
-		<Talk ID="504" NpcID="10310" Face="正常" Msg="听说吸取摩尔的青春可以让他们永葆青春" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
-		<Talk ID="505" NpcID="10310" Face="正常" Msg="神秘黑衣人，好可怕，我不知道，不要问我了,55555" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
-		<Talk ID="506" NpcID="10310" Face="正常" Msg="如果她再出现，我一定会认出她。" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
+		<Talk ID="100" NpcID="10278" Face="正常" Msg="Lang thang ở Vùng đất bị lãng quên, tôi không đủ can đảm để mở cánh cửa Ngôi nhà lời thề." Option="Tại sao?" Cmd="s" Param="101" />
+		<Talk ID="101" NpcID="10278" Face="正常" Msg="Miền quê bị lãng quên vẫn như xưa nhưng tôi không còn thuộc về nơi đây nữa. Tôi rất vui được gặp bạn. Hãy nhận món quà của tôi nhé!" Option="Rất vui được gặp bạn!" Cmd="act" Param="WorshipNPC_over" />
+		<Talk ID="500" NpcID="10311" Face="正常" Msg="Người đàn ông bí ẩn mặc đồ đen đã biến tôi thành một ông già Moly với mái tóc trắng. Ai có thể giúp tôi lấy lại tuổi thanh xuân?" Option="Cho nó uống thuốc$Không có việc gì đâu" Cmd="act$none" Param="takeTheMedicine$null" />
+		<Talk ID="501" NpcID="10310" Face="正常" Msg="Cảm ơn lòng tốt của bạn Cư dân Moly." Option="Ai đã biến bạn thành thế này?" Cmd="act" Param="backToYouthOver" />
+		<Talk ID="502" NpcID="10310" Face="正常" Msg="Tôi mơ hồ thấy cô ấy có vẻ để tóc dài" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
+		<Talk ID="503" NpcID="10310" Face="正常" Msg="Cô ấy có mùi thơm quyến rũ" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
+		<Talk ID="504" NpcID="10310" Face="正常" Msg="Tôi nghe nói rằng việc hấp thụ tuổi trẻ của Moly có thể khiến họ trẻ mãi." Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
+		<Talk ID="505" NpcID="10310" Face="正常" Msg="Người đàn ông áo đen bí ẩn đáng sợ quá tôi không biết đừng hỏi tôi 55555" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
+		<Talk ID="506" NpcID="10310" Face="正常" Msg="Nếu cô ấy xuất hiện lần nữa, tôi chắc chắn sẽ nhận ra cô ấy." Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
 	</Talks>
 </Map>

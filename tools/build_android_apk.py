@@ -43,14 +43,18 @@ def setup_project_structure() -> None:
     values_dir = res_dir / "values"
     values_dir.mkdir(parents=True, exist_ok=True)
 
-    # 1. AndroidManifest.xml (Minimal permissions: INTERNET & ACCESS_NETWORK_STATE only - no popup prompts)
+    # 1. AndroidManifest.xml (API 24..34 explicit SDK bounds, strict network security, minimal permissions)
     manifest_path = ANDROID_DIR / "src" / "main" / "AndroidManifest.xml"
     manifest_path.parent.mkdir(parents=True, exist_ok=True)
     manifest_content = """<?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.molyviet.thegioichuotchui"
-    android:versionCode="2"
-    android:versionName="1.1.0">
+    android:versionCode="3"
+    android:versionName="1.2.0">
+
+    <uses-sdk
+        android:minSdkVersion="24"
+        android:targetSdkVersion="34" />
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
@@ -60,7 +64,8 @@ def setup_project_structure() -> None:
         android:icon="@mipmap/ic_launcher"
         android:theme="@style/AppTheme"
         android:hardwareAccelerated="true"
-        android:usesCleartextTraffic="true"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:allowBackup="false"
         android:largeHeap="true">
 
         <activity
@@ -78,6 +83,19 @@ def setup_project_structure() -> None:
 </manifest>
 """
     manifest_path.write_text(manifest_content, encoding="utf-8")
+
+    # 1b. Strictly enforce HTTPS via network_security_config.xml
+    xml_dir = res_dir / "xml"
+    xml_dir.mkdir(parents=True, exist_ok=True)
+    (xml_dir / "network_security_config.xml").write_text("""<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
+""", encoding="utf-8")
 
     # 2. strings.xml & styles.xml
     (values_dir / "strings.xml").write_text("""<?xml version="1.0" encoding="utf-8"?>
@@ -170,7 +188,7 @@ public class MainActivity extends Activity {
         settings.setDisplayZoomControls(false);
 
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
-            settings.setMixedContentMode(WebSettings.MIXED_CONTENT_ALWAYS_ALLOW);
+            settings.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
         }
 
         webView.setWebViewClient(new WebViewClient() {
@@ -200,7 +218,8 @@ public class MainActivity extends Activity {
 
             @Override
             public void onReceivedSslError(WebView view, SslErrorHandler handler, SslError error) {
-                handler.proceed();
+                handler.cancel();
+                super.onReceivedSslError(view, handler, error);
             }
         });
         webView.setWebChromeClient(new WebChromeClient());
@@ -276,25 +295,29 @@ def setup_mobile_assets() -> None:
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <title>Moly VN - Kết Nối Máy Chủ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
       width: 100vw; height: 100vh;
-      background: #0f172a;
+      background: linear-gradient(180deg, #dff4ff 0%, #c4ebff 55%, #e8f8ff 100%);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      color: #f8fafc;
+      font-family: "Patrick Hand", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #0e3a63;
       text-align: center;
       padding: 20px;
       overflow: hidden;
     }
     .logo {
       width: 72px; height: 72px;
-      border-radius: 16px;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+      border-radius: 18px;
+      box-shadow: 0 10px 24px rgba(14, 100, 165, 0.22);
+      border: 2px solid #ffffff;
       margin-bottom: 12px;
       animation: pulse 2s infinite ease-in-out;
     }
@@ -302,23 +325,24 @@ def setup_mobile_assets() -> None:
       0%, 100% { transform: scale(1); }
       50% { transform: scale(1.05); }
     }
-    h2 { font-size: 18px; font-weight: 800; color: #ff7e1b; margin-bottom: 6px; }
-    p { font-size: 13px; color: #94a3b8; max-width: 460px; line-height: 1.4; margin-bottom: 16px; }
+    h2 { font-size: 22px; font-weight: 800; color: #c2410c; margin-bottom: 6px; }
+    p { font-size: 16px; color: #36597a; max-width: 460px; line-height: 1.45; margin-bottom: 16px; }
     .status-box {
-      background: rgba(30, 41, 59, 0.7);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1.5px solid rgba(56, 189, 248, 0.45);
+      border-radius: 16px;
       padding: 10px 18px;
       margin-bottom: 18px;
       display: flex;
       align-items: center;
       gap: 10px;
-      font-size: 12.5px;
-      color: #cbd5e1;
+      font-size: 15px;
+      color: #0e3a63;
+      box-shadow: 0 6px 18px rgba(14, 116, 184, 0.12);
     }
     .spinner {
       width: 18px; height: 18px;
-      border: 2px solid rgba(255,255,255,0.2);
+      border: 2.5px solid rgba(56, 189, 248, 0.25);
       border-top-color: #ff7e1b;
       border-radius: 50%;
       animation: spin 0.8s linear infinite;
@@ -332,7 +356,8 @@ def setup_mobile_assets() -> None:
     }
     .btn {
       padding: 10px 24px;
-      font-size: 14px;
+      font-size: 16px;
+      font-family: inherit;
       font-weight: 700;
       border-radius: 9999px;
       cursor: pointer;
@@ -343,12 +368,12 @@ def setup_mobile_assets() -> None:
     .btn-primary {
       background: linear-gradient(135deg, #ff7e1b, #ea580c);
       color: #ffffff;
-      box-shadow: 0 4px 14px rgba(234, 88, 12, 0.4);
+      box-shadow: 0 4px 14px rgba(234, 88, 12, 0.35);
     }
     .btn-secondary {
-      background: rgba(255, 255, 255, 0.1);
-      color: #e2e8f0;
-      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: #ffffff;
+      color: #0e3a63;
+      border: 1.5px solid rgba(56, 189, 248, 0.55);
     }
   </style>
 </head>
@@ -425,28 +450,31 @@ def setup_mobile_assets() -> None:
     #moly-player {
       width: 100% !important;
       height: 100% !important;
+      touch-action: none;
     }
     #loading {
       position: absolute;
       top: 0; left: 0; right: 0; bottom: 0;
-      background: #0f172a;
+      background: linear-gradient(180deg, #dff4ff 0%, #c4ebff 100%);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       gap: 12px;
-      color: #94a3b8;
-      font-family: sans-serif;
-      font-size: 14px;
+      color: #0e3a63;
+      font-family: "Patrick Hand", sans-serif;
+      font-size: 17px;
       z-index: 99;
     }
     #loading img {
       width: 80px; height: 80px;
       border-radius: 18px;
+      border: 2px solid #ffffff;
+      box-shadow: 0 8px 20px rgba(14, 100, 165, 0.2);
     }
     .spinner {
       width: 28px; height: 28px;
-      border: 3px solid rgba(255,255,255,0.2);
+      border: 3px solid rgba(56, 189, 248, 0.25);
       border-top-color: #ff7e1b;
       border-radius: 50%;
       animation: spin 0.8s linear infinite;
@@ -469,7 +497,9 @@ def setup_mobile_assets() -> None:
       letterbox: "on",
       allowScriptAccess: true,
       scale: "showAll",
-      quality: "high",
+      quality: "medium",
+      wmode: "direct",
+      maxExecutionDuration: 15,
       fontSources: [
         "./static/fonts/arial.ttf",
         "./static/fonts/arialbd.ttf",
@@ -555,6 +585,8 @@ def compile_and_build_apk() -> None:
         "-I", str(PLATFORM_JAR),
         "-A", str(assets_dir),
         "--manifest", str(manifest_path),
+        "--min-sdk-version", "24",
+        "--target-sdk-version", "34",
         "--java", str(gen_dir),
         "-o", str(unaligned_apk),
         "--auto-add-overlay",

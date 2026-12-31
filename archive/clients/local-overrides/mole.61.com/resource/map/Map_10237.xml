@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 		<Npc ID="10010" Layer="buttonLevel" Name="Buduoduo" Ex="509" Ey="317" Cmd="s" Param="1" />
@@ -9,19 +9,19 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="121" NpcID="10010" Face="正常" Msg="嗯，中秋节快乐，不过我月饼一直不够吃，哎" Option="送你25个月饼" Cmd="act" Param="getMoonCakePrize0" AddTaskOption="1" />
-		<Talk ID="122" NpcID="10010" Face="正常" Msg="哇！有吃的！放心，我Buduoduo不会白拿的，送你个礼物！" Option="Bạn khách sáo quá" Cmd="act" Param="getPrize0" AddTaskOption="1" />
+		<Talk ID="121" NpcID="10010" Face="正常" Msg="Thôi, Trung thu vui vẻ nhé, nhưng chưa bao giờ đủ bánh trung thu, này" Option="Tôi sẽ tặng bạn 25 cái bánh trung thu" Cmd="act" Param="getMoonCakePrize0" AddTaskOption="1" />
+		<Talk ID="122" NpcID="10010" Face="正常" Msg="Ôi! Có cái gì đó để ăn! Đừng lo lắng, tôi, Buduoduo, sẽ không nhận được nó mà không có gì, tôi sẽ tặng bạn một món quà!" Option="Bạn khách sáo quá" Cmd="act" Param="getPrize0" AddTaskOption="1" />
 		<Talk ID="123" NpcID="10010" Face="正常" Msg="Không cần khách sáo vậy đâu, bạn đã tặng bánh trung thu cho mình rồi mà" Option="Ừm, được rồi" Cmd="none" Param="" AddTaskOption="1" />
 		
-		<Talk ID="221" NpcID="10011" Face="正常" Msg="中秋节快乐！节日睡觉什么的最幸福了。" Option="送你15个月饼" Cmd="act" Param="getMoonCakePrize1" AddTaskOption="1" />
-		<Talk ID="222" NpcID="10011" Face="正常" Msg="哦，谢谢你，其实我还是比较想睡觉，但老师说要懂礼貌，那作为回礼，这个就给你了。" Option="Bạn khách sáo quá" Cmd="act" Param="getPrize1" AddTaskOption="1" />
+		<Talk ID="221" NpcID="10011" Face="正常" Msg="Chúc mừng Trung thu! Ngủ vào ngày lễ là điều hạnh phúc nhất." Option="Tôi sẽ tặng bạn 15 cái bánh trung thu" Cmd="act" Param="getMoonCakePrize1" AddTaskOption="1" />
+		<Talk ID="222" NpcID="10011" Face="正常" Msg="Ồ, cảm ơn bạn. Thực ra tôi vẫn muốn ngủ, nhưng cô giáo bảo phải lịch sự nên đổi lại tôi sẽ đưa cho bạn cái này." Option="Bạn khách sáo quá" Cmd="act" Param="getPrize1" AddTaskOption="1" />
 		<Talk ID="223" NpcID="10011" Face="正常" Msg="Không cần khách sáo vậy đâu, bạn đã tặng bánh trung thu cho mình rồi mà" Option="Ừm, được rồi" Cmd="none" Param="" AddTaskOption="1" />
 	
-		<Talk ID="1" NpcID="10010" Face="正常" Msg="有好吃的记得一定要告诉Buduoduo我啊！虽然我的美美猪最近吃多了，但是我相信一定可以战胜你哦！" Option="Không có việc gì đâu" Cmd="none" Param="none" AddTaskOption="1" />
-		<Talk ID="2" NpcID="10011" Face="正常" Msg="不要叫醒我，我就是天天睡不够的Bushaoshao！我的美美猪并不厉害，但是也没这么容易可以战胜我哟！" Option="Không có việc gì đâu" Cmd="none" Param="7" AddTaskOption="1" />
-		<Talk ID="3" NpcID="10011" Face="正常" Msg="哇，真是太好吃了，谢谢亲爱的Cư dân Moly！" Option="这是我亲手制作的蛋挞，请吃品尝哦" Cmd="act" Param="task585Over" AddTaskOption="1" />
-		<Talk ID="4" NpcID="10011" Face="正常" Msg="Cư dân Moly没有完成哦" Option="Được rồi" Cmd="none" Param="none" AddTaskOption="1" />
-		<Talk ID="5" NpcID="10011" Face="正常" Msg="我的宝盒不见了，急死我了。机灵的Cư dân Moly，快帮我找找吧" Option="Được rồi，先让我四处看看吧" Cmd="act" Param="findBoxSwap" AddTaskOption="1" />
-		<Talk ID="6" NpcID="10011" Face="正常" Msg="这个标记好熟悉啊！难道是小偷故意留下的线索？" Option="不是西部游乐场吗？现在就去！" Cmd="act" Param="gotoYouXi" AddTaskOption="1" />
+		<Talk ID="1" NpcID="10010" Face="正常" Msg="Nếu bạn tìm thấy món gì ngon, hãy nhớ nói với tôi trên Buduoduo! Mặc dù con lợn Meimei của tôi gần đây đã ăn quá nhiều nhưng tôi tin rằng nó có thể đánh bại bạn!" Option="Không có việc gì đâu" Cmd="none" Param="none" AddTaskOption="1" />
+		<Talk ID="2" NpcID="10011" Face="正常" Msg="Đừng đánh thức tôi dậy, tôi chỉ ngủ không đủ giấc mỗi ngày thôi Bushaoshao! Lợn Meimei của tôi không mạnh lắm, nhưng để đánh bại tôi không dễ dàng như vậy!" Option="Không có việc gì đâu" Cmd="none" Param="7" AddTaskOption="1" />
+		<Talk ID="3" NpcID="10011" Face="正常" Msg="Wow ngon quá, cảm ơn Cư dân Moly thân mến!" Option="Đây là món bánh trứng do tôi làm. Hãy thử nó." Cmd="act" Param="task585Over" AddTaskOption="1" />
+		<Talk ID="4" NpcID="10011" Face="正常" Msg="Cư dân Moly vẫn chưa xong" Option="Được rồi" Cmd="none" Param="none" AddTaskOption="1" />
+		<Talk ID="5" NpcID="10011" Face="正常" Msg="Hộp kho báu của tôi đã biến mất, tôi rất lo lắng. Bạn Cư dân Moly thông minh quá, giúp mình tìm nhé" Option="Được rồi, để tôi nhìn xung quanh trước đã" Cmd="act" Param="findBoxSwap" AddTaskOption="1" />
+		<Talk ID="6" NpcID="10011" Face="正常" Msg="Dấu hiệu này quen quá! Chẳng lẽ tên trộm cố ý để lại manh mối?" Option="Đó không phải là sân chơi của phương Tây sao? Đi ngay bây giờ!" Cmd="act" Param="gotoYouXi" AddTaskOption="1" />
 	</Talks>
 </Map>

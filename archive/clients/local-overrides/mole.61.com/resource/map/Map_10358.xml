@@ -1,21 +1,21 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	 <NpcList>
-		<Npc ID="10246" Layer="depthLevel" Name="健达宝宝" Ex="235" Ey="435" Cmd="s" Param="1" />
+		<Npc ID="10246" Layer="depthLevel" Name="em bé tử tế hơn" Ex="235" Ey="435" Cmd="s" Param="1" />
 	</NpcList>
 	<Triggers>
 		<Trigger ResName="go_142" Layer="controlLevel" Ex="136" Ey="518" Cmd="alt_map" Param="142" Tips="Đại lộ Miller" />
 		<Trigger ResName="board_mc" Layer="controlLevel" Ex="186" Ey="418" Cmd="act" Param="eden" Tips="Bảng Thông báo" />
-		<Trigger ResName="happy_mc" Layer="controlLevel" Ex="329" Ey="247" Cmd="act" Param="happyBirthday" Tips="生日" />
-		<Trigger ResName="wanju_mc" Layer="controlLevel" Ex="329" Ey="247" Cmd="act" Param="happyBirthday" Tips="生日" />
-		<Trigger ResName="dan_mc" Layer="controlLevel" Ex="472" Ey="326" Cmd="p" Param="KinderMakeEggPanel" Tips="健达奇趣蛋" />
-		<Trigger ResName="machine_mc" Layer="controlLevel" Ex="855" Ey="449" Cmd="p" Param="KinderMakeEggPanel" Tips="健达奇趣蛋" />
+		<Trigger ResName="happy_mc" Layer="controlLevel" Ex="329" Ey="247" Cmd="act" Param="happyBirthday" Tips="sinh nhật" />
+		<Trigger ResName="wanju_mc" Layer="controlLevel" Ex="329" Ey="247" Cmd="act" Param="happyBirthday" Tips="sinh nhật" />
+		<Trigger ResName="dan_mc" Layer="controlLevel" Ex="472" Ey="326" Cmd="p" Param="KinderMakeEggPanel" Tips="Trứng vui vẻ Kinder" />
+		<Trigger ResName="machine_mc" Layer="controlLevel" Ex="855" Ey="449" Cmd="p" Param="KinderMakeEggPanel" Tips="Trứng vui vẻ Kinder" />
 	</Triggers>
 	
 	<Talks>
 		<Talk ID="1" NpcID="10246" Face="正常" Msg="Chào mừng đến với Ngôi Nhà Trứng tràn đầy niềm vui và bất ngờ!" Option="Tiệc Năm Mới Nhà Kỳ Thú$Lật Trứng Kỳ Thú$Làm Trứng Kỳ Thú$Quà Sinh Nhật$Công Viên Kỳ Thú$Không có việc gì đâu" Cmd="p$p$p$s$act$none" Param="KindaNewyearPartyPanel$FabulousEggPanel$KinderMakeEggPanel$2$eden$0" />
-		<Talk ID="2" NpcID="10246" Face="正常" Msg="点击生日墙登记生日吧！到了你生日那天可以来蛋屋礼物领取区收礼啦！" Option="Được rồi" Cmd="act" Param="checkBirthday" />
-		<Talk ID="3" NpcID="10246" Face="正常" Msg="健达奇趣屋还给庄园的每一位Cư dân Moly准备了生日礼物哦！快来登记吧！" Option="现在登记$以后再说" Cmd="act$none" Param="happyBirthday$2" />
-		<Talk ID="4" NpcID="10246" Face="正常" Msg="欢迎来到我的健达奇趣屋！" Option="哇！！(O(∩_∩)O)这里好漂亮" Cmd="none" Param="sda" />
+		<Talk ID="2" NpcID="10246" Face="正常" Msg="Bấm vào tường sinh nhật để đăng ký ngày sinh của bạn! Vào ngày sinh nhật của bạn, bạn có thể đến khu vực sưu tập quà của Egg House để nhận quà nhé!" Option="Được rồi" Cmd="act" Param="checkBirthday" />
+		<Talk ID="3" NpcID="10246" Face="正常" Msg="Kinder Fun House cũng chuẩn bị quà sinh nhật cho từng cư dân Moly trong trang viên! Hãy đến và đăng ký ngay bây giờ!" Option="Đăng ký ngay bây giờ$Nói về nó sau" Cmd="act$none" Param="happyBirthday$2" />
+		<Talk ID="4" NpcID="10246" Face="正常" Msg="Chào mừng đến với Ngôi nhà vui vẻ Kinder của tôi!" Option="Ôi! ! (O(∩_∩)O) Ở đây đẹp quá" Cmd="none" Param="sda" />
 	</Talks>
 </Map>

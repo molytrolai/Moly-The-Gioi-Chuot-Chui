@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
-        <Npc ID="10294" Layer="depthLevel" Name="大长老泰尼" Ex="415" Ey="435" Cmd="act" Param="selectSay" /> 
+        <Npc ID="10294" Layer="depthLevel" Name="Đại Trưởng Lão Tí Hon" Ex="415" Ey="435" Cmd="act" Param="selectSay" /> 
 	</NpcList>
 	<Triggers> 
 		<Trigger ResName="go_391" Layer="controlLevel" Ex="740" Ey="255" Cmd="alt_map" Param="391" Tips="Bình nguyên San Hô" />  
@@ -9,20 +9,20 @@
 
 	</Triggers>
 	<Talks>
-		<Talk ID="1" NpcID="10294" Face="正常" Msg="Cư dân Moly，你好。我是泰尼，摩灵世界的大长老。" Option="" Cmd="none" Param="0" AddTaskOption="1" />
-		<Talk ID="2" NpcID="10294" Face="正常" Msg="Cư dân Moly，别着急。摩灵世界与Thế Giới Chuột Chũi Moly的通道刚打开不久，还不够稳定。我需要多了解一些关于庄园的人、事、物，以便我日后开展行动。你可以帮助我么？只要你帮我，我就会告诉你一些关于摩灵世界的线索。" Option="没问题。乐于助人是Cư dân Moly最基本的品质。" Cmd="act" Param="startTask" AddTaskOption="1" />
+		<Talk ID="1" NpcID="10294" Face="正常" Msg="Xin chào Cư dân Moly. Tôi là Taini, trưởng lão vĩ đại của Moring World." Option="" Cmd="none" Param="0" AddTaskOption="1" />
+		<Talk ID="2" NpcID="10294" Face="正常" Msg="Cư dân Moly đừng lo lắng. Kênh giữa Thế Giới Moly và Thế Giới Chuột Chũi Moly mới được mở nên chưa ổn định. Tôi cần biết nhiều hơn về những người, sự việc và sự vật trong trang viên để có thể hành động sau này. bạn có thể giúp tôi được không? Chỉ cần bạn giúp tôi, tôi sẽ kể cho bạn nghe một số manh mối về thế giới Moring." Option="Không vấn đề. Sự giúp đỡ là phẩm chất cơ bản nhất của Cư dân Moly." Cmd="act" Param="startTask" AddTaskOption="1" />
 		
-		<Talk ID="3" NpcID="10294" Face="正常" Msg="谢谢你，Cư dân Moly。今天已经听你讲了许多关于Thế Giới Chuột Chũi Moly的事情了。该休息休息了。明天再来吧~还有下次记得不要叫我大长老，叫我帅哥泰尼就行。" Option="……Được rồi帅哥泰尼。帅哥泰尼再见。" Cmd="act" Param="taskOver" AddTaskOption="1" />
-		<Talk ID="4" NpcID="10294" Face="正常" Msg="是不是被花园深处关卡1难住了？承认失败并不丢脸。只有认识到自身的不足，，才能进步的更快。" Option="不，我不会放弃的。$感谢大长老的指点，我会去努力锻炼一下，再来重新挑战的。" Cmd="none$act" Param="1$taskOver" AddTaskOption="1" />
-		<Talk ID="5" NpcID="10294" Face="正常" Msg="是不是被花园禁地关卡3难住了？承认失败并不丢脸。只有认识到自身的不足，，才能进步的更快。" Option="不，我不会放弃的。$感谢大长老的指点，我会去努力锻炼一下，再来重新挑战的。" Cmd="none$act" Param="1$taskOver" AddTaskOption="1" />
-		<Talk ID="10" NpcID="10294" Face="正常" Msg=" Thế Giới Chuột Chũi Moly里资历最老的人是谁？我需要和他沟通一下关于庄园和摩灵世界现在的情况。" Option=" 这个简单，我现在就带你去。" Cmd="act" Param="task1" AddTaskOption="1" />
+		<Talk ID="3" NpcID="10294" Face="正常" Msg="Cám ơn Cư dân Moly. Hôm nay tôi nghe bạn nói nhiều về Thế Giới Chuột Chũi Moly. Đã đến lúc phải nghỉ ngơi. Ngày mai hãy quay lại ~ Và lần sau nhớ đừng gọi tôi là Đại trưởng lão, cứ gọi tôi là anh chàng đẹp trai Taini." Option="...Được rồi anh chàng đẹp trai Taini. Tạm biệt Tiny đẹp trai." Cmd="act" Param="taskOver" AddTaskOption="1" />
+		<Talk ID="4" NpcID="10294" Face="正常" Msg="Bạn có bị bối rối bởi Cấp độ 1 của Deep in the Garden không? Không có gì xấu hổ khi thừa nhận thất bại. Chỉ khi nhận ra những khuyết điểm của bản thân, bạn mới có thể tiến bộ nhanh hơn." Option="Không, tôi sẽ không bỏ cuộc.$Cảm ơn Đại Trưởng Lão đã hướng dẫn, tôi sẽ làm việc chăm chỉ và thử lại." Cmd="none$act" Param="1$taskOver" AddTaskOption="1" />
+		<Talk ID="5" NpcID="10294" Face="正常" Msg="Bạn có bối rối trước Vườn Cấm Đất Cấp 3 không? Không có gì xấu hổ khi thừa nhận thất bại. Chỉ khi nhận ra những khuyết điểm của bản thân, bạn mới có thể tiến bộ nhanh hơn." Option="Không, tôi sẽ không bỏ cuộc.$Cảm ơn Đại Trưởng Lão đã hướng dẫn, tôi sẽ làm việc chăm chỉ và thử lại." Cmd="none$act" Param="1$taskOver" AddTaskOption="1" />
+		<Talk ID="10" NpcID="10294" Face="正常" Msg="Ai là người lớn tuổi nhất Thế Giới Chuột Chũi Moly? Tôi cần liên lạc với anh ấy về tình hình hiện tại của trang viên và Thế giới Moring." Option="Điều này thật đơn giản, tôi sẽ đưa bạn đến đó ngay bây giờ." Cmd="act" Param="task1" AddTaskOption="1" />
 		
-		<Talk ID="20" NpcID="10294" Face="正常" Msg="听说Thế Giới Chuột Chũi Moly也有一位长老。不仅能力超群，而且慈祥有责任心，长期驻扎在黑森林，关注着龙族的行动，是Thế Giới Chuột Chũi Moly的守护者。" Option="你说的一定是森林训练场的土林长老。" Cmd="act" Param="task2" AddTaskOption="1" />
+		<Talk ID="20" NpcID="10294" Face="正常" Msg="Nghe nói Thế Giới Chuột Chũi Moly cũng có một trưởng lão. Anh ấy không chỉ siêu tài năng mà còn tốt bụng và có trách nhiệm. Anh ta đã đóng quân trong Rừng Đen từ lâu, chú ý đến hành động của tộc rồng. Anh là người giám hộ của Thế Giới Chuột Chũi Moly." Option="Chắc hẳn bạn đang nói về các trưởng lão Tu Lin ở sân tập trong rừng." Cmd="act" Param="task2" AddTaskOption="1" />
 		
-		<Talk ID="30" NpcID="10294" Face="正常" Msg="对抗那些被黑化的摩灵，需要摩灵和摩尔共同的努力。所以我很想知道，Thế Giới Chuột Chũi Moly最强的力量：皇家骑士团，到底有没有传说中的那么厉害。" Option="可惜瑞琪团长不知道在哪……不过骑士团代理团长Hiệp sĩ Frank也是很厉害的！" Cmd="act" Param="task3" AddTaskOption="1" />
+		<Talk ID="30" NpcID="10294" Face="正常" Msg="Chiến đấu chống lại bọn Moling đen đủi đó đòi hỏi sự nỗ lực chung của Moling và Moly. Vì vậy tôi thực sự muốn biết liệu lực lượng mạnh nhất của Thế Giới Chuột Chũi Moly: Hiệp Sĩ Hoàng Gia có mạnh mẽ như truyền thuyết kể lại hay không." Option="Thật đáng tiếc khi Đại úy Richie không biết mình đang ở đâu...nhưng Hiệp sĩ Frank, quyền thủ lĩnh của các Hiệp sĩ, cũng rất mạnh mẽ!" Cmd="act" Param="task3" AddTaskOption="1" />
 		
-		<Talk ID="40" NpcID="10294" Face="正常" Msg="Cư dân Moly，虽然你是好心，但是你并不了解那些邪恶摩灵的可怕之处。去花园深处关卡1检验一下你的实力吧，只有打败它们，才能证明你有能力帮助我。" Option="这点小怪物还难不倒我。$我决定准备一下再来。" Cmd="act$none" Param="combatMission1$1" AddTaskOption="1" />
+		<Talk ID="40" NpcID="10294" Face="正常" Msg="Cư dân Moly, dù bạn có ý tốt nhưng bạn không hiểu được sự khủng khiếp của lũ Molyn độc ác đó. Đi tới tầng 1 sâu trong vườn để kiểm tra sức mạnh của bạn. Chỉ bằng cách đánh bại họ, bạn mới có thể chứng minh được khả năng giúp đỡ tôi của mình." Option="Con quái vật nhỏ này không thể làm phiền tôi được.$Tôi quyết định quay lại chuẩn bị." Cmd="act$none" Param="combatMission1$1" AddTaskOption="1" />
 
-		<Talk ID="50" NpcID="10294" Face="正常" Msg=" 摩灵世界与庄园之前的通道打开时间还不长，想必你也没有遇到真正可怕的怪物。Cư dân Moly，考虑清楚了。这个怪物可不是你想象中那么简单的。如果你能挑战花园禁地关卡3成功的话，我会给予你我所能给予的最大的程度的奖励。" Option="我考虑清楚了，来，战个痛快。$我决定准备一下再来。" Cmd="act$none" Param="combatMission2$1" AddTaskOption="1" />
+		<Talk ID="50" NpcID="10294" Face="正常" Msg="Con đường giữa Thế giới Moring và Trang viên đã lâu không được mở nên chắc chắn bạn chưa gặp phải một con quái vật thực sự đáng sợ. Cư dân Moly, hãy suy nghĩ đi. Con quái vật này không đơn giản như bạn nghĩ. Nếu ngươi có thể khiêu chiến thành công Vườn Cấm Địa cấp 3, ta sẽ ban cho ngươi phần thưởng lớn nhất có thể." Option="Ta đã suy nghĩ kỹ rồi, hãy đến và chiến đấu thật tốt nhé.$Tôi quyết định quay lại chuẩn bị." Cmd="act$none" Param="combatMission2$1" AddTaskOption="1" />
 	</Talks>
 </Map>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 	 
@@ -12,17 +12,17 @@
 	
 	<Talks>
 	
-		<Talk ID="1" NpcID="10050" Face="正常" Msg="{$username}，见到你真是太高兴了，我有点不好意思直接说出口，可是我真的非常非常高兴见到你！" Option="嘻嘻，不给糖就捣乱！" Cmd="s" Param="3" />
+		<Talk ID="1" NpcID="10050" Face="正常" Msg="{$username}, Tôi rất vui được gặp bạn. Tôi hơi xấu hổ khi nói thẳng điều này, nhưng tôi thực sự rất vui khi được gặp bạn!" Option="Hee hee, lừa hay đãi!" Cmd="s" Param="3" />
        
-        <Talk ID="3" NpcID="10050" Face="正常" Msg="啊，给，给~~我这小小的牧场，可经不起折腾呢，一会儿小动物们要被吓跑啦" Option="我有那么恐怖么o(╯□╰)o" Cmd="s" Param="4" />
-	    <Talk ID="4" NpcID="10050" Face="正常" Msg="哈哈，跟你开玩笑的呢！来，送你一些糖果，愿你永远像我的小动物那样快乐！" Option="谢谢Yoyo^_^" Cmd="act$none" Param="onGetCandy" />
+        <Talk ID="3" NpcID="10050" Face="正常" Msg="A, đây, đây~~ Đồng cỏ nhỏ bé này của tôi không chịu nổi sự lay động. Những con vật nhỏ sẽ sợ hãi bỏ đi trong một thời gian." Option="Tôi có đáng sợ đến thế không o(╯□╰)o" Cmd="s" Param="4" />
+	    <Talk ID="4" NpcID="10050" Face="正常" Msg="Haha, tôi đang đùa bạn đấy! Nào, cho bạn kẹo nhé, chúc bạn luôn vui vẻ như con vật nhỏ của tôi!" Option="Cảm ơn Yoyo^_^" Cmd="act$none" Param="onGetCandy" />
 	    
-	    <Talk ID="10" NpcID="10050" Face="正常" Msg="哈哈，跟你开玩笑的呢！来，送你一些糖果，愿你永远像我的小动物那样快乐！" Option="谢谢Yoyo^_^" Cmd="act$none" Param="onGetCandy" />
+	    <Talk ID="10" NpcID="10050" Face="正常" Msg="Haha, tôi đang đùa bạn đấy! Nào, cho bạn kẹo nhé, chúc bạn luôn vui vẻ như con vật nhỏ của tôi!" Option="Cảm ơn Yoyo^_^" Cmd="act$none" Param="onGetCandy" />
 	    
-	    <Talk ID="30" NpcID="10050" Face="正常" Msg="耶，周年庆邀请函，我好长时间没参加舞会了，这次一定要好好跳舞。" Option="真期待你的舞蹈。" Cmd="s" Param="31" />
-		<Talk ID="31" NpcID="10050" Face="正常" Msg="嘿嘿，不过牧场有好多事情呀，我都没时间练舞啦！你能帮帮我吗？(通关阳光搬运工第一关)" Option="当然愿意。" Cmd="act" Param="beginGame" />
+	    <Talk ID="30" NpcID="10050" Face="正常" Msg="Yay, thiệp mời kỷ niệm, lâu rồi tôi không đi khiêu vũ, lần này nhất định phải nhảy thật đẹp." Option="Tôi thực sự mong đợi điệu nhảy của bạn." Cmd="s" Param="31" />
+		<Talk ID="31" NpcID="10050" Face="正常" Msg="Hehe, nhưng trong trang trại có quá nhiều chuyện xảy ra, tôi thậm chí còn không có thời gian để tập nhảy! bạn có thể giúp tôi được không? (Hoàn thành cấp độ đầu tiên của Sunshine Porter)" Option="Tất nhiên là tôi biết." Cmd="act" Param="beginGame" />
 		<Talk ID="32" NpcID="10050" Face="正常" Msg="Ủa! Thư mời này hình như không phải gửi cho mình, hu hu hu~ Buồn quá đi!" Option="Ngại quá, mình nhầm rồi o(╯□╰)o" Cmd="null" Param="none" />
-		<Talk ID="101" NpcID="10050" Face="正常" Msg="你是一个尊重各种游戏规则，并遵守它们的人吗？" Option="看情况吧。$对。$不是这样的。" Cmd="s$s$s" Param="102$102$102" />
-		<Talk ID="102" NpcID="10050" Face="正常" Msg="其实养动物和做游戏一样。每个小动物都有自己的喜好，如果一定要反着来，小动物就很有可能生病甚至死亡。Moly Lele就是个对小动物很有爱心的孩子呢。" Option="我想我明白了，谢谢指点。" Cmd="act" Param="loveTestMap" />
+		<Talk ID="101" NpcID="10050" Face="正常" Msg="Bạn có phải là người tôn trọng luật chơi và tuân thủ chúng không?" Option="Nó phụ thuộc.$Vâng.$Không phải vậy." Cmd="s$s$s" Param="102$102$102" />
+		<Talk ID="102" NpcID="10050" Face="正常" Msg="Thực tế việc nuôi động vật cũng giống như chơi game. Mỗi con vật nhỏ đều có sở thích riêng. Nếu phải làm ngược lại, con vật nhỏ rất có thể sẽ bị bệnh, thậm chí chết. Moly Lele là một đứa trẻ rất yêu quý động vật nhỏ." Option="Tôi nghĩ là tôi hiểu, cảm ơn vì lời khuyên." Cmd="act" Param="loveTestMap" />
 	</Talks>
 </Map>

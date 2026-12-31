@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 		<Npc ID="10244" Layer="controlLevel" Name="Bác Siêu" Ex="317" Ey="379" Cmd="s" Param="4" />
@@ -12,11 +12,11 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10245" Face="正常" Msg="啊哈哈，我圣诞老人又回来了！" Option="你继续站着估计不久又会被冻住吧！" Cmd="s" Param="2" />
-		<Talk ID="2" NpcID="10245" Face="正常" Msg="哈哈哈，我才不信，为了感谢你救了我，送你个礼物！" Option="这是我应该做的！" Cmd="act" Param="getNPCItem" />
-		<Talk ID="3" NpcID="10245" Face="正常" Msg="哎呀呀呀，好冷……" Option="圣诞老人别着凉了！" Cmd="none" Param="1" />
+		<Talk ID="1" NpcID="10245" Face="正常" Msg="Ahaha, ông già Noel của tôi đã trở lại!" Option="Nếu tiếp tục đứng, có thể bạn sẽ sớm bị đông cứng trở lại!" Cmd="s" Param="2" />
+		<Talk ID="2" NpcID="10245" Face="正常" Msg="Hahaha, tôi không tin điều đó. Để cảm ơn ngươi đã cứu ta, ta tặng ngươi một món quà!" Option="Đây là điều tôi nên làm!" Cmd="act" Param="getNPCItem" />
+		<Talk ID="3" NpcID="10245" Face="正常" Msg="Ôi, trời lạnh quá..." Option="Đừng để bị cảm lạnh nhé ông già Noel!" Cmd="none" Param="1" />
 		
-		<Talk ID="4" NpcID="10244" Face="正常" Msg="Cư dân Moly，来来来，爷爷给你讲故事啊~" Option="Bác Siêu爷爷，谢谢你(*^__^*) 嘻嘻……" Cmd="none" Param="null" />
+		<Talk ID="4" NpcID="10244" Face="正常" Msg="Cư dân Moly, đi ông nội sẽ kể cho cháu nghe một câu chuyện~" Option="Ông Bác Siêu, cảm ơn ông (*^__^*) Hehe..." Cmd="none" Param="null" />
 		
 	</Talks>
 </Map>

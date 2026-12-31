@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 		
@@ -9,6 +9,6 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10092" Face="正常" Msg="嘻嘻！你身上没有丝丝刮刮乐哦！丝姐姐在淘淘乐街的服装大促销已经结束喽！刮刮乐已经拿不到了啊！期待下一次大促销吧！" Option="Tôi đã hiểu" Cmd="none" Param="6" AddTaskOption="1" />
+		<Talk ID="1" NpcID="10092" Face="正常" Msg="Hehe! Không có dấu vết của niềm vui gãi trên bạn! Việc bán quần áo của Chị Si trên phố Taotao Le đã kết thúc! Vé cào không còn nữa! Mong chờ chương trình khuyến mãi lớn tiếp theo!" Option="Tôi đã hiểu" Cmd="none" Param="6" AddTaskOption="1" />
 	</Talks>
 </Map>

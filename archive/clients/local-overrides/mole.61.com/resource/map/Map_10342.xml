@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
-		<Npc ID="10213" Layer="depthLevel" Name="巴图鲁" Ex="214" Ey="226" Cmd="s" Param="341" Data="6" AddTaskOption="1" />
-		<Npc ID="10216" Layer="depthLevel" Name="艾莲娜" Ex="819" Ey="274" Cmd="s" Param="2" AddTaskOption="1" />
+		<Npc ID="10213" Layer="depthLevel" Name="batulu" Ex="214" Ey="226" Cmd="s" Param="341" Data="6" AddTaskOption="1" />
+		<Npc ID="10216" Layer="depthLevel" Name="Elena" Ex="819" Ey="274" Cmd="s" Param="2" AddTaskOption="1" />
 	</NpcList>
 	
 	<Triggers>
@@ -14,23 +14,23 @@
 		<Trigger ResName="posBtn0" Layer="controlLevel" Ex="722" Ey="412" Cmd="act" Param="goMole0" />
 		<Trigger ResName="posBtn1" Layer="controlLevel" Ex="668" Ey="443" Cmd="act" Param="goMole1" />
 		<Trigger ResName="xiaoGou_mc" Layer="depthLevel" Ex="690" Ey="268" Cmd="p" Param="CatchFishImprovePanel" Tips="Vớt cá" />
-		<Trigger ResName="weilaixing_mc" Layer="depthLevel" Ex="535" Ey="391" Cmd="p" Param="WeiLaiXingBigClassPanel" Tips="蒙牛Ngôi Sao Tương Lai" />
+		<Trigger ResName="weilaixing_mc" Layer="depthLevel" Ex="535" Ey="391" Cmd="p" Param="WeiLaiXingBigClassPanel" Tips="Mengniu Ngôi Sao Tương Lai" />
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10213" Face="正常" Msg="欢迎来到永夜哨站，我是这里的酋长，巴图鲁。" Option="您好！" Cmd="none" Param="1" AddTaskOption="1" />
-		<Talk ID="2" NpcID="10216" Face="正常" Msg="Thế Giới Chuột Chũi Moly会不会比摩利亚更漂亮呢？好想去看看~哎嘿嘿。" Option="随时欢迎你来玩~" Cmd="none" Param="1" AddTaskOption="1" />
-		<Talk ID="4" NpcID="10216" Face="正常" Msg="{$username}，遇到什么难事了，我能帮你做些什么呢？" Option="我要点亮火炬，但是我没有火种，你能帮帮我吗？" Cmd="s" Param="5" AddTaskOption="0" />
-		<Talk ID="5" NpcID="10216" Face="正常" Msg="当然可以，我可以把火种给你，但是能不能带着卢瓦伊去参观下Thế Giới Chuột Chũi Moly。回来给我讲讲关与Thế Giới Chuột Chũi Moly的故事。" Option="当然，我愿意带她去参观Thế Giới Chuột Chũi Moly" Cmd="s" Param="6" AddTaskOption="0" />
-		<Talk ID="6" NpcID="10216" Face="正常" Msg="卢瓦伊拿着火种，{$username}会带你前往Thế Giới Chuột Chũi Moly，点燃火炬。记得回来给我讲讲你的所见所闻哦~" Option="我们这就出发" Cmd="s" Param="7" AddTaskOption="0" />
-		<Talk ID="7" NpcID="10216" Face="正常" Msg="先不要走，火神已经苏醒，不要忘记带卢瓦伊去熔岩火山去看看哦~" Option="放心啦，我不会忘记的" Cmd="act" Param="fireCup0" AddTaskOption="0" />
+		<Talk ID="1" NpcID="10213" Face="正常" Msg="Chào mừng đến với Tiền đồn Evernight, tôi là thủ lĩnh ở đây, Baturou." Option="Xin chào!" Cmd="none" Param="1" AddTaskOption="1" />
+		<Talk ID="2" NpcID="10216" Face="正常" Msg="Liệu Thế Giới Chuột Chũi Moly có đẹp hơn Moriah không? Tôi thực sự muốn xem nó ~ Hehehe." Option="Bạn có thể thoải mái chơi bất cứ lúc nào ~" Cmd="none" Param="1" AddTaskOption="1" />
+		<Talk ID="4" NpcID="10216" Face="正常" Msg="{$username}, bạn có gặp khó khăn gì không? Tôi có thể làm gì để giúp bạn?" Option="Tôi muốn thắp một ngọn đuốc nhưng tôi không có bùi nhùi, bạn có thể giúp tôi được không?" Cmd="s" Param="5" AddTaskOption="0" />
+		<Talk ID="5" NpcID="10216" Face="正常" Msg="Tất nhiên là tôi có thể truyền lửa cho bạn, nhưng bạn có thể đưa Luvay đi thăm Thế Giới Chuột Chũi Moly được không? Về kể cho tôi nghe câu chuyện của Kwan và Thế Giới Chuột Chũi Moly." Option="Tất nhiên là tôi muốn đưa cô ấy đi thăm Thế Giới Chuột Chũi Moly" Cmd="s" Param="6" AddTaskOption="0" />
+		<Talk ID="6" NpcID="10216" Face="正常" Msg="Louvay cầm củi,{$username}Nó sẽ đưa bạn đến Thế Giới Chuột Chũi Moly và thắp đuốc. Hãy nhớ quay lại và kể cho tôi những gì bạn đã thấy và đã nghe nhé ~" Option="Chúng tôi sắp rời đi bây giờ" Cmd="s" Param="7" AddTaskOption="0" />
+		<Talk ID="7" NpcID="10216" Face="正常" Msg="Đừng rời đi, Thần lửa đã thức tỉnh, đừng quên đưa Luvay đến núi lửa dung nham~" Option="Đừng lo, tôi sẽ không quên đâu" Cmd="act" Param="fireCup0" AddTaskOption="0" />
 		
-		<Talk ID="341" NpcID="10213" Face="正常" Msg="欢迎来到永夜哨站，我是这里的酋长，巴图鲁。" Option="您好！" Cmd="none" Param="1" AddTaskOption="1" />
-		<Talk ID="342" NpcID="10213" Face="正常" Msg="欢迎来到永夜哨站，我是这里的酋长，巴图鲁。" Option="您好！$酋长好，我来看你了！" Cmd="none$s" Param="1$343" AddTaskOption="1" />
-		<Talk ID="343" NpcID="10213" Face="正常" Msg="Cư dân Moly，感谢你来看我，但我还是很思念我的女儿。。。" Option="放心，你的女儿一定会没事了~" Cmd="act" Param="npcSwapPrize" AddTaskOption="1" Data="6" />
+		<Talk ID="341" NpcID="10213" Face="正常" Msg="Chào mừng đến với Tiền đồn Evernight, tôi là thủ lĩnh ở đây, Baturou." Option="Xin chào!" Cmd="none" Param="1" AddTaskOption="1" />
+		<Talk ID="342" NpcID="10213" Face="正常" Msg="Chào mừng đến với Tiền đồn Evernight, tôi là thủ lĩnh ở đây, Baturou." Option="Xin chào!$Xin chào Giám đốc, tôi đến đây để gặp bạn!" Cmd="none$s" Param="1$343" AddTaskOption="1" />
+		<Talk ID="343" NpcID="10213" Face="正常" Msg="Cư dân Moly, cám ơn bạn đã đến thăm tôi, nhưng tôi vẫn nhớ con gái. . ." Option="Đừng lo lắng, con gái của bạn sẽ ổn thôi ~" Cmd="act" Param="npcSwapPrize" AddTaskOption="1" Data="6" />
 	
-		<Talk ID="100" NpcID="10279" Face="正常" Msg="我愧对庄园，我多么希望跟大家说声对不起。" Option="你也是有苦衷的，我们都知道。" Cmd="s" Param="101" />
-		<Talk ID="101" NpcID="10279" Face="正常" Msg="你把我召唤出来，让我有机会跟大家说对不起，这点礼物就当我的小小心意。" Option="你太客气啦！" Cmd="act" Param="WorshipNPC_over" />
+		<Talk ID="100" NpcID="10279" Face="正常" Msg="Tôi rất xấu hổ về trang viên, và tôi ước mình có thể nói lời xin lỗi với mọi người." Option="Bạn cũng có lý do riêng của mình, chúng tôi đều biết điều đó." Cmd="s" Param="101" />
+		<Talk ID="101" NpcID="10279" Face="正常" Msg="Bạn đã triệu tập tôi và cho tôi cơ hội để nói lời xin lỗi với mọi người. Món quà này chỉ là một món quà nhỏ từ tôi." Option="Bạn lịch sự quá!" Cmd="act" Param="WorshipNPC_over" />
 		
 	
 	</Talks>

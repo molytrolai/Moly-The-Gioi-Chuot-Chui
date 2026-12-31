@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 		<Npc ID="10053" Layer="controlLevel" Name="Thợ săn M" Ex="308" Ey="272" Cmd="s" Param="2" AddTaskOption="1" />
@@ -8,11 +8,11 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="2" NpcID="10053" Face="正常" Msg="我是周游世界的Thợ săn M，你找我有什么事吗？" Option="我有许多猪猪币$Không có việc gì đâu" Cmd="act$none" Param="OpenPigExchange$1" AddTaskOption="1" />
+		<Talk ID="2" NpcID="10053" Face="正常" Msg="Tôi là Thợ Săn M, người đi khắp thế giới. Bạn muốn gì ở tôi?" Option="Tôi có rất nhiều tiền lợn$Không có việc gì đâu" Cmd="act$none" Param="OpenPigExchange$1" AddTaskOption="1" />
 	
-		<Talk ID="3650" NpcID="10053" Face="正常" Msg="SMC小猎人职业正在火热召集中，你有这个勇气加入这个勇敢与智慧共存的职业吗？" Option="野生动物知识问答！$观察训练和抓捕训练！$参加驯养训练！$Không có việc gì đâu" Cmd="act$act$act$none" Param="Open3650$Open3652$Open3653$1" />
+		<Talk ID="3650" NpcID="10053" Face="正常" Msg="Nghề thợ săn SMC hiện đang có nhu cầu rất cao. Bạn có đủ can đảm để tham gia vào nghề này, nơi mà sự dũng cảm và trí tuệ cùng tồn tại?" Option="Câu đố về động vật hoang dã!$Huấn luyện quan sát và huấn luyện nắm bắt!$Tham gia huấn luyện thuần hóa!$Không có việc gì đâu" Cmd="act$act$act$none" Param="Open3650$Open3652$Open3653$1" />
 	
-		<Talk ID="3651" NpcID="10053" Face="正常" Msg="你已经通过了这项考验，看看还有什么没有完成的吧！" Option="Được rồi" />
+		<Talk ID="3651" NpcID="10053" Face="正常" Msg="Bạn đã vượt qua bài kiểm tra này, hãy xem những gì còn dang dở!" Option="Được rồi" />
 	
 	</Talks>
 </Map>

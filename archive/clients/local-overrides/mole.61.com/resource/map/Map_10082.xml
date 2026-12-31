@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
-		<Npc ID="10184" Layer="controlLevel" Name="许愿星" Ex="473" Ey="531" Cmd="act" Param="checkCnt" />
+		<Npc ID="10184" Layer="controlLevel" Name="ngôi sao ước nguyện" Ex="473" Ey="531" Cmd="act" Param="checkCnt" />
 	</NpcList>
 	
 	<Triggers>
@@ -9,8 +9,8 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10184" Face="正常" Msg="真不好意思，你今天已经许了3个愿望了，诚心祈祷吧！明天还可以再来许愿！" Option="查看鲜花排行榜！$查看我的星星！$那我明天再来！" Cmd="act$act$none" Param="flowerRankList$viewMyStars$none" AddTaskOption="1" />
-		<Talk ID="2" NpcID="10184" Face="正常" Msg="{$username}，你好，我是能帮助你实现愿望的许愿星！" Option="查看鲜花排行榜！$查看我的星星！$你真的可以帮助我实现愿望吗？" Cmd="act$act$s" Param="flowerRankList$viewMyStars$3" AddTaskOption="1" />
-		<Talk ID="3" NpcID="10184" Face="正常" Msg="嗯，当然！我能让流星帮你把愿望挂在浩瀚的天际，只要你诚心祈祷，你的愿望就一定能实现！不过，你每天最多只能许下3个愿望，不能贪心哦！" Option="我要许愿！$我还有事，待会儿再来许愿！" Cmd="act$none" Param="wantVow$null" AddTaskOption="1" />	
+		<Talk ID="1" NpcID="10184" Face="正常" Msg="Tôi rất xin lỗi. Hôm nay bạn đã thực hiện được ba điều ước. Hãy cầu nguyện một cách chân thành! Ngày mai bạn có thể đến lại để thực hiện một điều ước!" Option="Kiểm tra bảng xếp hạng hoa!$Kiểm tra các ngôi sao của tôi!$Vậy ngày mai tôi sẽ quay lại!" Cmd="act$act$none" Param="flowerRankList$viewMyStars$none" AddTaskOption="1" />
+		<Talk ID="2" NpcID="10184" Face="正常" Msg="{$username}, Xin chào, tôi là ngôi sao ước nguyện có thể giúp bạn thực hiện được mong muốn của mình!" Option="Kiểm tra bảng xếp hạng hoa!$Kiểm tra các ngôi sao của tôi!$Bạn thực sự có thể giúp tôi thực hiện mong muốn của tôi?" Cmd="act$act$s" Param="flowerRankList$viewMyStars$3" AddTaskOption="1" />
+		<Talk ID="3" NpcID="10184" Face="正常" Msg="Vâng, tất nhiên! Tôi có thể để những ngôi sao băng giúp bạn treo những điều ước của mình lên bầu trời rộng lớn. Chỉ cần bạn chân thành cầu nguyện thì điều ước của bạn chắc chắn sẽ thành hiện thực! Tuy nhiên, bạn chỉ có thể thực hiện tối đa 3 điều ước mỗi ngày nên đừng tham lam nhé!" Option="Tôi muốn thực hiện một điều ước!$Tôi còn có việc phải làm, lát nữa tôi sẽ quay lại ước!" Cmd="act$none" Param="wantVow$null" AddTaskOption="1" />	
 	</Talks>
 </Map>

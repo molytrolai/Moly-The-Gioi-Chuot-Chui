@@ -1,17 +1,17 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
-		<Npc ID="10039" Layer="controlLevel" Name="库洛" Ex="331" Ey="289" Cmd="s" Param="1" AddTaskOption="1" /> 
+		<Npc ID="10039" Layer="controlLevel" Name="Kuro" Ex="331" Ey="289" Cmd="s" Param="1" AddTaskOption="1" /> 
 	</NpcList>
 	
 	<Triggers>
 	<Trigger ResName="door_mc" Layer="controlLevel" Ex="150" Ey="350" Cmd="alt_map" Param="4" Tips="Đến Chân núi Molylaya" /></Triggers>
 	
 	<Talks>
-		<Talk ID="999" NpcID="10039" Face="正常" Msg="又到父亲节了呀？Cư dân Moly也要记得给你爸爸礼物哦~" Option="好~" Cmd="act" Param="fatherDayOver" AddTaskOption="1" />
+		<Talk ID="999" NpcID="10039" Face="正常" Msg="Lại là Ngày của Cha nữa à? Cư dân Moly cũng nhớ tặng quà cho bố nhé~" Option="được rồi~" Cmd="act" Param="fatherDayOver" AddTaskOption="1" />
 		
-		<Talk ID="1" NpcID="10039" Face="正常" Option="火灵骑士$Không có việc gì đâu" Cmd="act$none" Param="fireKnight$6" Msg="嘿，你好啊！我是SMC的消防署长库洛，负责维护整个庄园的消防安全！有什么需要我帮忙的么？" AddTaskOption="1" />
-		<Talk ID="2" NpcID="10039" Face="正常" Option="Tôi hiểu rồi!" Cmd="none" Param="1" AddTaskOption="1" Msg="做的不错，给你火灵骑士资格证，加油哦~" />
-		<Talk ID="3" NpcID="10039" Face="正常" Option="Tôi hiểu rồi!" Cmd="none" Param="2" AddTaskOption="1" Msg="你还没有火之精灵，等你得到了火之精灵再来找我吧~" />
+		<Talk ID="1" NpcID="10039" Face="正常" Option="Hiệp sĩ lửa linh hồn$Không có việc gì đâu" Cmd="act$none" Param="fireKnight$6" Msg="Này! Tôi là Kuro, giám đốc cứu hỏa của SMC, chịu trách nhiệm duy trì an toàn cháy nổ trong toàn bộ khu nhà! Bạn có cần tôi giúp gì không?" AddTaskOption="1" />
+		<Talk ID="2" NpcID="10039" Face="正常" Option="Tôi hiểu rồi!" Cmd="none" Param="1" AddTaskOption="1" Msg="Làm tốt lắm, tôi sẽ trao cho bạn chứng chỉ đủ tiêu chuẩn Hiệp sĩ Hỏa Tinh Linh, cố lên nào~" />
+		<Talk ID="3" NpcID="10039" Face="正常" Option="Tôi hiểu rồi!" Cmd="none" Param="2" AddTaskOption="1" Msg="Bạn chưa có Hỏa Tinh, khi nào có Hỏa Tinh hãy đến với tôi nhé~" />
 	</Talks>
 </Map>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	 <NpcList>
 	 	<Npc ID="10278" Layer="controlLevel" Name="Bác Siêu" Ex="214" Ey="339" Cmd="s" Param="4" />
@@ -8,6 +8,6 @@
 	</Triggers>
 
 	<Talks>
-		<Talk ID="4" NpcID="10276" Face="正常" Msg="小勇士，你好，我是可爱的雪绒草，想要了解我的秘密吗？" Option="了解时空钥匙雪绒草" Cmd="p" Param="TimeOfSpaceKeyPanel" />
+		<Talk ID="4" NpcID="10276" Face="正常" Msg="Xin chào chiến binh nhỏ, tôi là Edelweiss đáng yêu. Bạn có muốn biết bí mật của tôi không?" Option="Tìm hiểu chìa khóa thời gian và không gian Edelweiss" Cmd="p" Param="TimeOfSpaceKeyPanel" />
 	</Talks>
 </Map>

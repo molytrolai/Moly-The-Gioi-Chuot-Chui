@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListAll>  
+	   <item NPCID="52" NPCname="Kevin" NPCnamess="kevin">
+		 <npcTips msg="no" tips="Tôi là Kevin, giám khảo các lớp bay, lặn và động vật tại trường Cao đẳng Ram!;Tầng trên bên trái là nơi tổ chức chuyến bay thử nghiệm. Hãy tìm một chỗ ngồi và Ram có thể làm bài kiểm tra!;Phía sau tôi, các câu hỏi thi lặn đã được chuẩn bị sẵn. Ram, người đã hoàn thành khóa học lặn, có thể tham gia kỳ thi.;Trên bảng đen có một tấm áp phích về bài thi Lớp Động vật. Ram đã học xong Thú lớp 1 nên đến đó thi nhé!;Bạn muốn làm bài kiểm tra? Bạn phải đến phòng giảng dạy để đăng ký lớp học của Ram trước nhé!;Bạn có biết Ram có thể làm gì nếu vượt qua kỳ thi không? Đây là một bí mật nhỏ!" changID="no" Job="no" />
+	     
+      </item>
+</ListAll>

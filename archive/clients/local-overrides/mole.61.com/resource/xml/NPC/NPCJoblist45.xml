@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListAll>   
+ 
+	  <item NPCID="45" NPCname="phóng viên" NPCnamess="amy">
+	     <npcTips msg="Moly Press đang tuyển dụng các nhà báo, và Molys rất vui lòng đăng ký!" tips="no" changID="no" Job="ok" />
+	     <JobList JobID="16" msg0="Xin chào! Tôi là Amy, Giảng viên Nhà báo của SMC, đồng thời tôi cũng là phóng viên cấp cao của Moly Press. rr Mong muốn lớn nhất của tôi là đào tạo được những nhà báo xuất sắc cho Vương Quốc Moly. Nếu bạn cảm thấy mình đủ dũng cảm để tìm tòi, khám phá và thực sự yêu thích nghề báo thì bây giờ bạn có thể nhấn vào huy hiệu SMC ở góc trên bên phải để nhận nhiệm vụ nhà báo." msg1="Thật đáng tiếc khi bạn chưa thể trở thành thành viên của chúng tôi vì nhiệm vụ của bạn vẫn chưa hoàn thành. rr Nhưng đừng nản lòng. Chỉ cần quan sát cẩn thận và sử dụng bộ não của bạn. Tôi tin bạn sẽ thành công. Cố lên!" msg2="Tuyệt vời! Bạn đã tìm thấy cả ba bộ phận của máy ảnh và Ram của bạn đã hoàn thành lớp chế tạo. rr Bạn có muốn bắt đầu xây dựng máy ảnh Ram của mình ngay bây giờ không?" msg3="no" needGood="190036;190037;190038;190045" getGood="no" needGoodname="thân máy ảnh;phim ảnh;bột long lanh;Chứng chỉ khóa học thủ công" getGoodname="no" changID="no" />
+
+	     <JobList JobID="17" msg0="Bây giờ bạn chỉ cần vượt qua bài kiểm tra cuối cùng để trở thành một phóng viên xuất sắc. Bấm vào huy hiệu SMC ở góc trên bên phải để xem nhé!" msg1="Thật đáng tiếc khi bạn chưa thể trở thành thành viên của chúng tôi vì nhiệm vụ của bạn vẫn chưa hoàn thành. rr Nhưng đừng nản lòng. Chỉ cần quan sát cẩn thận và sử dụng bộ não của bạn. Tôi tin bạn sẽ thành công. Cố lên!" msg2="Xin chúc mừng! Bạn đã là một phóng viên xuất sắc, đồng thời bạn sẽ nhận được một bộ đồ phóng viên, đó là biểu tượng của địa vị nhà báo. Hãy nhanh tay cầm máy ảnh lên để ghi lại những khoảnh khắc tuyệt vời của Moly Manor nhé. Dùng bút ghi lại từng chi tiết của Moly Manor. Nhiệm vụ của bạn là cung cấp những báo cáo xuất sắc hơn cho tất cả các Molys nhỏ trong Vương Quốc Moly!" msg3="Này! Bạn đã là một phóng viên có trình độ. Hãy nhanh tay cầm máy ảnh lên để ghi lại những khoảnh khắc tuyệt vời của Moly Manor nhé. Hãy dùng bút ghi lại từng chi tiết của Moly Manor. Nhiệm vụ của bạn là cung cấp những báo cáo xuất sắc hơn cho tất cả các Molys nhỏ trong Vương Quốc Moly!" needGood="190039;190040;190041" getGood="12150;12151;12152" needGoodname="Giấy viết tay ca-rô;máy ảnh;Sổ tay phóng viên" getGoodname="Bộ đồ ba mảnh của phóng viên" changID="no" />
+		
+		
+      </item>
+
+
+</ListAll>

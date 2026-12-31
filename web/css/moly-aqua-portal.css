@@ -29,11 +29,37 @@
 }
 
 /* Override dark SaaS mesh when Daylight Aqua mode is active */
+:root {
+  --moly-font-main: "Patrick Hand", "Nunito", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+}
+
+body.moly-aqua-day,
+body.moly-aqua-play,
+body.moly-aqua-admin {
+  font-family: var(--moly-font-main) !important;
+}
+
+body.moly-aqua-day button,
+body.moly-aqua-day input,
+body.moly-aqua-day select,
+body.moly-aqua-day textarea,
+body.moly-aqua-play button,
+body.moly-aqua-play input,
+body.moly-aqua-play select,
+body.moly-aqua-play textarea,
+body.moly-aqua-admin button,
+body.moly-aqua-admin input,
+body.moly-aqua-admin select,
+body.moly-aqua-admin textarea {
+  font-family: var(--moly-font-main) !important;
+}
+
 body.moly-aqua-day,
 body.moly-aqua-play {
   background-color: #bfeaff !important;
   color: var(--aqua-ink) !important;
-  font-family: "Nunito", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif !important;
+  font-family: var(--moly-font-main) !important;
+  font-size: 15.5px;
 }
 
 body.moly-aqua-day h1,
@@ -42,6 +68,7 @@ body.moly-aqua-day h3,
 body.moly-aqua-day h4 {
   color: #0e3a63 !important;
   text-shadow: none !important;
+  font-family: var(--moly-font-main) !important;
 }
 
 body.moly-aqua-day .aqua-panel-warm h2,
@@ -52,8 +79,13 @@ body.moly-aqua-day .aqua-panel-warm h3 {
 body.moly-aqua-day .modal-box h1,
 body.moly-aqua-day .modal-box h2,
 body.moly-aqua-day .modal-box h3,
-body.moly-aqua-day .modal-box h4 {
-  color: #f8fafc !important;
+body.moly-aqua-day .modal-box h4,
+body.moly-aqua-play:not(.aqua-night) .modal-box h1,
+body.moly-aqua-play:not(.aqua-night) .modal-box h2,
+body.moly-aqua-play:not(.aqua-night) .modal-box h3,
+body.moly-aqua-play:not(.aqua-night) .modal-box h4 {
+  color: #0e3a63 !important;
+  font-family: var(--moly-font-main) !important;
 }
 
 body.moly-aqua-day::before,
@@ -219,14 +251,43 @@ body.moly-aqua-day .nav-btn-play {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 7px;
+  min-height: 38px;
+  padding: 7px 16px;
+  font-size: 15px;
+  line-height: 1.2;
+  white-space: nowrap;
+  box-sizing: border-box;
   border-radius: 999px !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
   cursor: pointer;
   border: 2px solid rgba(255, 255, 255, 0.85) !important;
   transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease !important;
   user-select: none;
+}
+
+.aqua-btn .moly-ui-ico,
+.nav-btn .moly-ui-ico,
+.btn-ctrl .moly-ui-ico,
+.btn .moly-ui-ico {
+  width: 18px !important;
+  height: 18px !important;
+  flex-shrink: 0;
+  vertical-align: -3px;
+}
+
+.nav-btn,
+.btn-ctrl,
+body.moly-aqua-day .btn,
+body.moly-aqua-play .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 34px;
+  line-height: 1.25;
+  box-sizing: border-box;
 }
 
 /* Top glossy glass sheen */
@@ -995,8 +1056,8 @@ body.moly-aqua-admin .modal-overlay {
   position: fixed !important;
   inset: 0 !important;
   z-index: 2050 !important;
-  padding: clamp(16px, 4dvh, 42px) clamp(12px, 3.5vw, 32px) !important;
-  align-items: safe center !important;
+  padding: 20px 28px !important;
+  align-items: center !important;
   justify-content: center !important;
   overflow-y: auto !important;
   background: rgba(14, 48, 86, 0.45) !important;
@@ -1016,8 +1077,9 @@ body.moly-aqua-admin .modal-box {
   border: 2px solid rgba(74, 178, 248, 0.72) !important;
   border-radius: 22px !important;
   box-shadow: 0 24px 56px rgba(14, 68, 118, 0.28), inset 0 2px 0 #ffffff !important;
-  width: min(100%, var(--modal-max-w, 480px)) !important;
-  max-height: calc(100dvh - clamp(44px, 9dvh, 96px)) !important;
+  width: min(100%, var(--modal-max-w, 500px)) !important;
+  max-height: calc(100dvh - 40px) !important;
+  margin: auto !important;
   display: flex !important;
   flex-direction: column !important;
   overflow: hidden !important;
@@ -1026,7 +1088,52 @@ body.moly-aqua-admin .modal-box {
 
 body.moly-aqua-day #modal-account.is-wide .modal-box,
 body.moly-aqua-play #modal-account.is-wide .modal-box {
+  --modal-max-w: 720px;
+}
+
+body.moly-aqua-day #modal-news .modal-box,
+body.moly-aqua-day #modal-kingdom .modal-box,
+body.moly-aqua-day #modal-smc .modal-box,
+body.moly-aqua-play #modal-smc .modal-box {
+  --modal-max-w: 840px;
+}
+
+body.moly-aqua-day #modal-lamu .modal-box,
+body.moly-aqua-day #modal-leaderboard .modal-box,
+body.moly-aqua-day #modal-newspaper .modal-box,
+body.moly-aqua-day #modal-faq .modal-box,
+body.moly-aqua-play #modal-lamu .modal-box,
+body.moly-aqua-play #modal-leaderboard .modal-box,
+body.moly-aqua-play #modal-newspaper .modal-box {
   --modal-max-w: 680px;
+}
+
+@media (max-width: 900px) {
+  body.moly-aqua-day .modal-overlay,
+  body.moly-aqua-play .modal-overlay,
+  body.moly-aqua-admin .modal-overlay {
+    padding: 16px 12px !important;
+  }
+  body.moly-aqua-day .modal-box,
+  body.moly-aqua-play .modal-box,
+  body.moly-aqua-admin .modal,
+  body.moly-aqua-admin .modal-box {
+    max-height: calc(100dvh - 32px) !important;
+  }
+}
+
+@media (max-width: 640px) {
+  body.moly-aqua-day .modal-overlay,
+  body.moly-aqua-play .modal-overlay,
+  body.moly-aqua-admin .modal-overlay {
+    padding: 14px 10px !important;
+  }
+  body.moly-aqua-day .modal-box,
+  body.moly-aqua-play .modal-box,
+  body.moly-aqua-admin .modal,
+  body.moly-aqua-admin .modal-box {
+    max-height: calc(100dvh - 28px) !important;
+  }
 }
 
 body.moly-aqua-day .modal-box .modal-header,
@@ -1223,11 +1330,22 @@ body.moly-aqua-play .modal-box .modal-link-muted {
 /* Harmonize dark inline sub-cards inside Daylight Aqua Modals & Profile */
 body.moly-aqua-day .modal-box [style*="#0f172a"],
 body.moly-aqua-day .modal-box [style*="#1e293b"],
+body.moly-aqua-day .modal-box [style*="rgba(15, 23, 42"],
+body.moly-aqua-day .modal-box [style*="rgba(30, 41, 59"],
+body.moly-aqua-day .modal-box [style*="rgba(22, 34, 52"],
+body.moly-aqua-day .modal-box [style*="rgba(10, 16, 28"],
+body.moly-aqua-day .modal-box [style*="rgba(30, 48, 72"],
 body.moly-aqua-play:not(.aqua-night) .modal-box [style*="#0f172a"],
-body.moly-aqua-play:not(.aqua-night) .modal-box [style*="#1e293b"] {
-  background: rgba(255, 255, 255, 0.88) !important;
+body.moly-aqua-play:not(.aqua-night) .modal-box [style*="#1e293b"],
+body.moly-aqua-play:not(.aqua-night) .modal-box [style*="rgba(15, 23, 42"],
+body.moly-aqua-play:not(.aqua-night) .modal-box [style*="rgba(30, 41, 59"],
+body.moly-aqua-play:not(.aqua-night) .modal-box [style*="rgba(22, 34, 52"],
+body.moly-aqua-play:not(.aqua-night) .modal-box [style*="rgba(10, 16, 28"],
+body.moly-aqua-play:not(.aqua-night) .modal-box [style*="rgba(30, 48, 72"] {
+  background: rgba(255, 255, 255, 0.90) !important;
   border-color: rgba(74, 178, 248, 0.45) !important;
   color: #16324f !important;
+  box-shadow: 0 4px 12px rgba(14, 68, 118, 0.08) !important;
 }
 
 body.moly-aqua-day .modal-box h4,
@@ -1235,8 +1353,176 @@ body.moly-aqua-play:not(.aqua-night) .modal-box h4,
 body.moly-aqua-day .modal-box #dash-username,
 body.moly-aqua-play:not(.aqua-night) .modal-box #dash-username,
 body.moly-aqua-day .modal-box #rc-logged-nickname,
-body.moly-aqua-play:not(.aqua-night) .modal-box #rc-logged-nickname {
+body.moly-aqua-play:not(.aqua-night) .modal-box #rc-logged-nickname,
+body.moly-aqua-day .modal-box #rc-bank-holder,
+body.moly-aqua-day .modal-box #rc-zalopay-name,
+body.moly-aqua-play:not(.aqua-night) .modal-box #rc-bank-holder,
+body.moly-aqua-play:not(.aqua-night) .modal-box #rc-zalopay-name,
+body.moly-aqua-day .modal-box #lookup-res-uname,
+body.moly-aqua-play:not(.aqua-night) .modal-box #lookup-res-uname {
   color: #0e3a63 !important;
+}
+
+/* Readable bright-background text colors for inline dark-theme yellow/gray spans inside modals */
+body.moly-aqua-day .modal-box [style*="color: #cbd5e1"],
+body.moly-aqua-day .modal-box [style*="color: #e2e8f0"],
+body.moly-aqua-day .modal-box [style*="color: #94a3b8"],
+body.moly-aqua-day .modal-box [style*="color: #64748b"],
+body.moly-aqua-play:not(.aqua-night) .modal-box [style*="color: #cbd5e1"],
+body.moly-aqua-play:not(.aqua-night) .modal-box [style*="color: #e2e8f0"],
+body.moly-aqua-play:not(.aqua-night) .modal-box [style*="color: #94a3b8"],
+body.moly-aqua-play:not(.aqua-night) .modal-box [style*="color: #64748b"] {
+  color: #2c4c6b !important;
+}
+
+body.moly-aqua-day .modal-box [style*="color: #fde047"],
+body.moly-aqua-day .modal-box [style*="color: #fdba74"],
+body.moly-aqua-play:not(.aqua-night) .modal-box [style*="color: #fde047"],
+body.moly-aqua-play:not(.aqua-night) .modal-box [style*="color: #fdba74"] {
+  color: #b45309 !important;
+}
+
+body.moly-aqua-day .modal-box [style*="color: #34d399"],
+body.moly-aqua-day .modal-box [style*="color: #a7f3d0"],
+body.moly-aqua-play:not(.aqua-night) .modal-box [style*="color: #34d399"],
+body.moly-aqua-play:not(.aqua-night) .modal-box [style*="color: #a7f3d0"] {
+  color: #047857 !important;
+}
+
+body.moly-aqua-day .modal-box [style*="color: #38bdf8"],
+body.moly-aqua-day .modal-box [style*="color: #60a5fa"],
+body.moly-aqua-day .modal-box [style*="color: #93c5fd"],
+body.moly-aqua-play:not(.aqua-night) .modal-box [style*="color: #38bdf8"],
+body.moly-aqua-play:not(.aqua-night) .modal-box [style*="color: #60a5fa"],
+body.moly-aqua-play:not(.aqua-night) .modal-box [style*="color: #93c5fd"] {
+  color: #0369a1 !important;
+}
+
+body.moly-aqua-day .modal-box [style*="color: #fca5a5"],
+body.moly-aqua-play:not(.aqua-night) .modal-box [style*="color: #fca5a5"] {
+  color: #b91c1c !important;
+}
+
+/* Fix Recharge Denomination Chips (.moly-amount-chip) on Daylight Aqua */
+body.moly-aqua-day .moly-amount-chip,
+body.moly-aqua-play:not(.aqua-night) .moly-amount-chip {
+  background: linear-gradient(180deg, #ffffff 0%, #f0f9ff 100%) !important;
+  border: 1.5px solid rgba(74, 178, 248, 0.55) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 2px 8px rgba(14, 68, 118, 0.08) !important;
+}
+
+body.moly-aqua-day .moly-amount-chip:hover,
+body.moly-aqua-play:not(.aqua-night) .moly-amount-chip:hover {
+  background: #e0f2fe !important;
+  border-color: #0284c7 !important;
+}
+
+body.moly-aqua-day .moly-amount-chip.active,
+body.moly-aqua-play:not(.aqua-night) .moly-amount-chip.active {
+  background: linear-gradient(180deg, #fff7ed 0%, #fed7aa 100%) !important;
+  border: 2px solid #ea580c !important;
+  box-shadow: 0 4px 12px rgba(234, 88, 12, 0.22) !important;
+}
+
+body.moly-aqua-day .moly-amount-chip .chip-val,
+body.moly-aqua-play:not(.aqua-night) .moly-amount-chip .chip-val {
+  color: #0e3a63 !important;
+  font-size: 16px !important;
+  font-weight: 800 !important;
+}
+
+body.moly-aqua-day .moly-amount-chip.active .chip-val,
+body.moly-aqua-play:not(.aqua-night) .moly-amount-chip.active .chip-val {
+  color: #c2410c !important;
+}
+
+body.moly-aqua-day .moly-amount-chip .chip-beans,
+body.moly-aqua-play:not(.aqua-night) .moly-amount-chip .chip-beans {
+  color: #3b5f80 !important;
+  font-size: 12.5px !important;
+  font-weight: 700 !important;
+}
+
+body.moly-aqua-day .moly-amount-chip.active .chip-beans,
+body.moly-aqua-play:not(.aqua-night) .moly-amount-chip.active .chip-beans {
+  color: #9a3412 !important;
+}
+
+/* Recharge Method Selector Pills */
+body.moly-aqua-day .rc-method-btn,
+body.moly-aqua-play:not(.aqua-night) .rc-method-btn {
+  background: #ffffff !important;
+  color: #15406b !important;
+  border: 1.5px solid rgba(74, 178, 248, 0.55) !important;
+  border-radius: 999px !important;
+  padding: 7px 10px !important;
+  font-size: 13.5px !important;
+  font-weight: 700 !important;
+}
+
+body.moly-aqua-day .rc-method-btn.is-active,
+body.moly-aqua-play:not(.aqua-night) .rc-method-btn.is-active {
+  background: linear-gradient(180deg, #ffab2e 0%, #ea580c 100%) !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+  box-shadow: 0 3px 0 #c2410c !important;
+}
+
+body.moly-aqua-day .rc-method-btn.is-active-zalo,
+body.moly-aqua-play:not(.aqua-night) .rc-method-btn.is-active-zalo {
+  background: linear-gradient(180deg, #38bdf8 0%, #0284c7 100%) !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+  box-shadow: 0 3px 0 #0369a1 !important;
+}
+
+/* Modal Back / Close / Green / Blue Buttons inside Daylight Aqua Modals */
+body.moly-aqua-day .modal-box .modal-header button.nav-btn,
+body.moly-aqua-play:not(.aqua-night) .modal-box .modal-header button.btn-ctrl {
+  background: #e0f2fe !important;
+  color: #0e3a63 !important;
+  border: 1.5px solid #7dd3fc !important;
+  border-radius: 999px !important;
+  padding: 5px 12px !important;
+  font-size: 13px !important;
+}
+
+body.moly-aqua-day .modal-box [style*="background: #10b981"],
+body.moly-aqua-day .modal-box .nav-btn-green,
+body.moly-aqua-play:not(.aqua-night) .modal-box .btn-ctrl-green {
+  background: linear-gradient(180deg, #34d399 0%, #059669 100%) !important;
+  color: #ffffff !important;
+  border: 1.5px solid #ffffff !important;
+  box-shadow: 0 3px 0 #047857 !important;
+}
+
+/* MolyNotify Glass Dialog Daylight Aqua Harmonization */
+body.moly-aqua-day .moly-alert-modal,
+body.moly-aqua-play:not(.aqua-night) .moly-alert-modal,
+body.moly-aqua-admin:not(.aqua-night) .moly-alert-modal {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.98) 0%, rgba(235, 248, 255, 0.96) 100%) !important;
+  border: 2px solid var(--aqua-border-sky) !important;
+  box-shadow: 0 24px 56px rgba(14, 68, 118, 0.28), inset 0 2px 0 #ffffff !important;
+  font-family: var(--moly-font-main) !important;
+}
+
+body.moly-aqua-day .moly-alert-title,
+body.moly-aqua-play:not(.aqua-night) .moly-alert-title,
+body.moly-aqua-admin:not(.aqua-night) .moly-alert-title {
+  color: #0e3a63 !important;
+  text-shadow: none !important;
+  font-family: var(--moly-font-main) !important;
+}
+
+body.moly-aqua-day .moly-alert-msg,
+body.moly-aqua-play:not(.aqua-night) .moly-alert-msg,
+body.moly-aqua-admin:not(.aqua-night) .moly-alert-msg {
+  background: rgba(224, 242, 254, 0.72) !important;
+  border: 1.5px solid rgba(74, 178, 248, 0.45) !important;
+  color: #16324f !important;
+  font-family: var(--moly-font-main) !important;
+  font-size: 15px !important;
 }
 
 body.moly-aqua-day .profile-panel [style*="rgba(15, 23, 42"] {
@@ -1399,7 +1685,7 @@ body.moly-aqua-admin {
   background-size: cover !important;
   background-attachment: fixed !important;
   color: #16324f !important;
-  font-family: "Nunito", "Segoe UI", Arial, sans-serif !important;
+  font-family: var(--moly-font-main) !important;
 }
 
 body.moly-aqua-admin .card,
@@ -1814,12 +2100,24 @@ body.moly-aqua-play.aqua-night .loading-overlay .loading-text {
   color: #cbd5e1 !important;
 }
 
-/* Mobile Dock Daylight Aqua Override */
+/* Mobile Dock & Dock Popups Daylight Aqua + Steady Rounded Floating Capsule */
+body.moly-aqua-day .moly-launcher-dock.moly-dock-scrolling {
+  opacity: 1 !important;
+  pointer-events: auto !important;
+  filter: none !important;
+}
+
+@media (min-width: 769px) {
+  body.moly-aqua-day .moly-launcher-dock.moly-dock-scrolling {
+    transform: translateX(-50%) !important;
+  }
+}
+
 body.moly-aqua-day .moly-launcher-dock,
 body.moly-aqua-day .moly-mobile-topbar {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.94) 0%, rgba(226, 244, 255, 0.90) 100%) !important;
-  border-color: var(--aqua-border-sky) !important;
-  box-shadow: 0 -4px 20px rgba(14, 68, 118, 0.16) !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(226, 244, 255, 0.92) 100%) !important;
+  border: 2px solid var(--aqua-border-sky) !important;
+  box-shadow: 0 10px 28px rgba(14, 68, 118, 0.20), inset 0 2px 0 #ffffff !important;
 }
 
 body.moly-aqua-day .moly-dock-btn-secondary {
@@ -1833,7 +2131,114 @@ body.moly-aqua-day .moly-dock-btn-primary {
   color: #ffffff !important;
 }
 
+@media (max-width: 768px) {
+  body.moly-aqua-day .moly-launcher-dock {
+    bottom: 10px !important;
+    left: 10px !important;
+    right: 10px !important;
+    width: auto !important;
+    max-width: 520px !important;
+    margin: 0 auto !important;
+    border-radius: 26px !important;
+    padding: 8px 10px !important;
+    gap: 8px !important;
+    box-shadow: 0 14px 32px rgba(14, 68, 118, 0.26), inset 0 2px 0 #ffffff !important;
+  }
+  body.moly-aqua-day .moly-launcher-dock.moly-dock-scrolling {
+    transform: none !important;
+  }
+  body.moly-aqua-day .moly-dock-tab-item .moly-dock-btn {
+    border-radius: 18px !important;
+    padding: 6px 4px !important;
+    min-height: 50px !important;
+    box-shadow: 0 2px 6px rgba(14, 68, 118, 0.08) !important;
+  }
+  body.moly-aqua-day .moly-dock-tab-item .moly-dock-btn.active {
+    background: linear-gradient(180deg, #fff7ed 0%, #ffedd5 100%) !important;
+    border: 2px solid #f59e0b !important;
+    color: #c2410c !important;
+  }
+  body.moly-aqua-day .moly-dock-label {
+    font-size: 12px !important;
+    font-weight: 700 !important;
+  }
+  body.moly-aqua-day .moly-dock-hero-tab {
+    flex: 1.28 !important;
+  }
+  body.moly-aqua-day .moly-dock-hero-btn {
+    width: auto !important;
+    min-width: 82px !important;
+    height: 62px !important;
+    padding: 6px 12px !important;
+    margin-top: -22px !important;
+    border-radius: 24px !important;
+    background: linear-gradient(180deg, #ffbe44 0%, #f97316 55%, #ea580c 100%) !important;
+    border: 2.5px solid #ffffff !important;
+    box-shadow: 0 5px 0 #c2410c, 0 10px 22px rgba(234, 88, 12, 0.45) !important;
+    animation: none !important;
+  }
+  body.moly-aqua-day .moly-dock-hero-btn .hero-play-label {
+    font-size: 11px !important;
+    letter-spacing: 0 !important;
+    line-height: 1.1 !important;
+    white-space: nowrap !important;
+    margin-top: 2px !important;
+    text-shadow: 0 1px 2px rgba(124, 45, 18, 0.85) !important;
+  }
+  body.moly-aqua-day .moly-dock-popup {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.98) 0%, rgba(232, 247, 255, 0.96) 100%) !important;
+    border: 2px solid var(--aqua-border-sky) !important;
+    border-radius: 24px !important;
+    box-shadow: 0 20px 44px rgba(14, 68, 118, 0.24), inset 0 2px 0 #ffffff !important;
+    padding: 10px !important;
+    color: #16324f !important;
+    bottom: calc(100% + 12px) !important;
+  }
+  body.moly-aqua-day .moly-popup-header {
+    color: #c2410c !important;
+    border-bottom: 1.5px solid rgba(74, 178, 248, 0.35) !important;
+    font-size: 14px !important;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  body.moly-aqua-day .moly-popup-item {
+    border-radius: 16px !important;
+    color: #15406b !important;
+  }
+  body.moly-aqua-day .moly-popup-item:hover,
+  body.moly-aqua-day .moly-popup-item:active {
+    background: #e0f2fe !important;
+    color: #0369a1 !important;
+  }
+  body.moly-aqua-day .popup-item-title {
+    color: #0e3a63 !important;
+    font-size: 15px !important;
+  }
+  body.moly-aqua-day .popup-item-desc {
+    color: #486988 !important;
+    font-size: 12.5px !important;
+  }
+  body.moly-aqua-day #dock-item-logout .popup-item-title {
+    color: #dc2626 !important;
+  }
+}
+
 /* ================= RESPONSIVE ================= */
+@media (min-width: 769px) and (max-width: 1040px) {
+  body.moly-aqua-day .moly-launcher-dock {
+    max-width: calc(100vw - 24px) !important;
+    padding: 6px 10px !important;
+    gap: 6px !important;
+    overflow-x: auto;
+  }
+  body.moly-aqua-day .moly-launcher-dock .moly-dock-pill {
+    padding: 6px 10px !important;
+    font-size: 13px !important;
+    white-space: nowrap !important;
+  }
+}
+
 @media (max-width: 920px) {
   .portal-stage-grid,
   .portal-body-grid {

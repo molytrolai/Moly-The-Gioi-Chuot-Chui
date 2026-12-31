@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListAll>  
+	  <item NPCID="46" NPCname="Jesse" NPCnamess="Jesse">
+		 <npcTips msg="Moly, ai muốn làm hướng dẫn viên thì báo cáo cho tôi nhé!" tips="Rất vui được gặp bạn, tôi là Jesse, Giảng viên Hướng dẫn của SMC, chịu trách nhiệm đào tạo những hướng dẫn viên xuất sắc.;Trách nhiệm chính của Hướng dẫn SMC là giúp hướng dẫn những công dân mới vừa đến Vương Quốc Moly.;Bạn muốn trở thành một hướng dẫn viên hữu ích? Bạn có thể nhấp vào huy hiệu SMC ở góc trên bên phải để nhận nhiệm vụ khai mạc." changID="no" Job="ok" />
+	     <JobList JobID="0" msg0="" msg1="Này, nhiệm vụ của bạn vẫn chưa hoàn thành, bạn có thể tìm thấy manh mối nhiệm vụ trong danh sách nhiệm vụ!" msg2="Xin chúc mừng! Bạn đã trở thành người hướng dẫn. Phần thưởng là bạn nhận được một bộ hướng dẫn du lịch gồm bốn món." msg3="Nhiệm vụ của mọi hướng dẫn viên là phải nhiệt tình và hữu ích. Bạn có thể nhấp vào huy hiệu SMC ở góc trên bên phải để nhận thêm nhiệm vụ hướng dẫn." needGood="190001;190002;190003;190004" getGood="12060;12061;12062;12063" needGoodname="băng đỏ;băng màu vàng;băng xanh;băng màu xanh" getGoodname="Bộ bốn món hướng dẫn viên du lịch" changID="no" />
+      </item>
+
+</ListAll>

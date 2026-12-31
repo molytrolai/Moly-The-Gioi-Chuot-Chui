@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListAll>  
+	  <item NPCID="53" NPCname="bồ đề" NPCnamess="bodhi">
+		 <npcTips msg="no" tips="no" changID="no" Job="no" />
+	     
+      </item>
+
+</ListAll>

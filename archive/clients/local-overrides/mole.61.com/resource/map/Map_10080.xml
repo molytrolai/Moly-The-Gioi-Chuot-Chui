@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 
@@ -15,19 +15,19 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="500" NpcID="10311" Face="正常" Msg="神秘的黑衣人把我变成了满头白发的老摩尔，谁来帮我恢复青春。" Option="喂他喝药$Không có việc gì đâu" Cmd="act$none" Param="takeTheMedicine$null" />
-		<Talk ID="501" NpcID="10310" Face="正常" Msg="谢谢你好心的Cư dân Moly。" Option="是谁把你变成这样的？" Cmd="act" Param="backToYouthOver" />
-		<Talk ID="502" NpcID="10310" Face="正常" Msg="我隐约看到她好像有一头长发" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
-		<Talk ID="503" NpcID="10310" Face="正常" Msg="她身上有阵迷人的香气" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
-		<Talk ID="504" NpcID="10310" Face="正常" Msg="听说吸取摩尔的青春可以让他们永葆青春" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
-		<Talk ID="505" NpcID="10310" Face="正常" Msg="神秘黑衣人，好可怕，我不知道，不要问我了,55555" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
-		<Talk ID="506" NpcID="10310" Face="正常" Msg="如果她再出现，我一定会认出她。" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
-		<Talk ID="1" NpcID="10153" Face="焦急" Msg="啊啊啊啊~~~这是怎么回事？" Option="都是高富帅干的好事！" Cmd="s" Param="2" AddTaskOption="1" />
-		<Talk ID="2" NpcID="10153" Face="焦急" Msg="哼！那个坏蛋~我们一定要想办法把讨厌的梦境夜叉驱逐出去~" Option="我们打得过他吗？( ⊙ o ⊙ )" Cmd="s" Param="3" AddTaskOption="1" />
-		<Talk ID="3" NpcID="10153" Face="焦急" Msg="表担心，我会召集一些天使一起来帮忙的！你也多召集一些Cư dân Moly，我们一起行动吧！" Option="嗯，Được rồi！" Cmd="none" Param="null" AddTaskOption="1" />
+		<Talk ID="500" NpcID="10311" Face="正常" Msg="Người đàn ông bí ẩn mặc đồ đen đã biến tôi thành một ông già Moly với mái tóc trắng. Ai có thể giúp tôi lấy lại tuổi thanh xuân?" Option="Cho nó uống thuốc$Không có việc gì đâu" Cmd="act$none" Param="takeTheMedicine$null" />
+		<Talk ID="501" NpcID="10310" Face="正常" Msg="Cảm ơn lòng tốt của bạn Cư dân Moly." Option="Ai đã biến bạn thành thế này?" Cmd="act" Param="backToYouthOver" />
+		<Talk ID="502" NpcID="10310" Face="正常" Msg="Tôi mơ hồ thấy cô ấy có vẻ để tóc dài" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
+		<Talk ID="503" NpcID="10310" Face="正常" Msg="Cô ấy có mùi thơm quyến rũ" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
+		<Talk ID="504" NpcID="10310" Face="正常" Msg="Tôi nghe nói rằng việc hấp thụ tuổi trẻ của Moly có thể khiến họ trẻ mãi." Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
+		<Talk ID="505" NpcID="10310" Face="正常" Msg="Người đàn ông áo đen bí ẩn đáng sợ quá tôi không biết đừng hỏi tôi 55555" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
+		<Talk ID="506" NpcID="10310" Face="正常" Msg="Nếu cô ấy xuất hiện lần nữa, tôi chắc chắn sẽ nhận ra cô ấy." Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
+		<Talk ID="1" NpcID="10153" Face="焦急" Msg="Ahhhhhh~~~ Chuyện gì đang xảy ra vậy?" Option="Tất cả đều là việc tốt của người đàn ông giàu có và đẹp trai!" Cmd="s" Param="2" AddTaskOption="1" />
+		<Talk ID="2" NpcID="10153" Face="焦急" Msg="Ừm! Kẻ xấu đó~ Chúng ta phải tìm cách trục xuất Yasha khó chịu khỏi Dreamland~" Option="Chúng ta có thể đánh bại anh ta không? ( ⊙ o ⊙ )" Cmd="s" Param="3" AddTaskOption="1" />
+		<Talk ID="3" NpcID="10153" Face="焦急" Msg="Tôi lo lắng, tôi sẽ gọi vài thiên thần đến giúp đỡ! Các bạn cũng nên tập hợp thêm Cư dân Moly và cùng nhau hành động nhé!" Option="Được rồi!" Cmd="none" Param="null" AddTaskOption="1" />
 		
-		<Talk ID="4" NpcID="10175" Face="正常" Msg="3月1日——3日，每晚19:00——19:30，带上Lamu就可以在我们的志愿者小摊领取火炬哟！传递圣火，为Lamu运动会加把力！" Option="我想领取火炬$查看活动规则和奖励说明$Được rồi，Tôi hiểu rồi!" Cmd="act$p$none" Param="getTorch$TorchIntroPanel$null" />
-		<Talk ID="5" NpcID="10209" Face="正常" Msg="我们是永不言弃的大地队，我们的口号是“希望之队，冠军之队！”低调不代表弱小，选择主场只是一个开始，我们要证明自己的功底！" Option="Tham gia Cúp Hỏa Thần" Cmd="act" Param="sport1" />
-		<Talk ID="8888" NpcID="10209" Face="正常" Msg="你已经是我们土元素队的队员咯！" Option="Tôi muốn nộp huân chương$Nhận băng tay$Nhận đồng phục đội" Cmd="act$act$act" Param="sport2$sport3$sport4" />
+		<Talk ID="4" NpcID="10175" Face="正常" Msg="Từ ngày 1 đến ngày 3 tháng 3, mỗi tối từ 19:00 đến 19:30, các bạn có thể cùng Lamu rước đuốc tại gian hàng tình nguyện của chúng tôi nhé! Vượt qua ngọn đuốc và tiếp thêm sức mạnh cho Thế vận hội Lamu!" Option="Tôi muốn nhận ngọn đuốc$Xem quy tắc sự kiện và mô tả phần thưởng$Được rồi，Tôi hiểu rồi!" Cmd="act$p$none" Param="getTorch$TorchIntroPanel$null" />
+		<Talk ID="5" NpcID="10209" Face="正常" Msg="Chúng tôi là Đội Trái đất không bao giờ bỏ cuộc. Khẩu hiệu của chúng tôi là &quot;Đội hy vọng, Đội vô địch!&quot; Sống khiêm tốn không có nghĩa là yếu đuối. Việc chọn sân nhà chỉ là bước khởi đầu. Chúng ta phải chứng minh kỹ năng của mình!" Option="Tham gia Cúp Hỏa Thần" Cmd="act" Param="sport1" />
+		<Talk ID="8888" NpcID="10209" Face="正常" Msg="Bạn đã là thành viên của nhóm nguyên tố đất của chúng tôi!" Option="Tôi muốn nộp huân chương$Nhận băng tay$Nhận đồng phục đội" Cmd="act$act$act" Param="sport2$sport3$sport4" />
 	</Talks>
 </Map>

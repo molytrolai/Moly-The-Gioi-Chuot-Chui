@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
-		<Npc ID="10223" Layer="depthLevel" Name="摩尔王灵魂" Ex="224" Ey="350" Cmd="s" Param="1" AddTaskOption="1" />
+		<Npc ID="10223" Layer="depthLevel" Name="Linh hồn của vị vua Moorish" Ex="224" Ey="350" Cmd="s" Param="1" AddTaskOption="1" />
 	</NpcList>
 	
 	<Triggers>
@@ -9,6 +9,6 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10223" Face="正常" Msg="{$username}，用你的智慧解除疯狂剧作家的诅咒吧，将大家从悲剧的结局中解救出来！" Option="我会将大家都救出来的！" Cmd="none" Param="1" AddTaskOption="1" />
+		<Talk ID="1" NpcID="10223" Face="正常" Msg="{$username}, hãy dùng trí tuệ của mình để hóa giải lời nguyền của nhà viết kịch điên rồ và cứu mọi người khỏi cái kết bi thảm!" Option="Tôi sẽ giải cứu mọi người!" Cmd="none" Param="1" AddTaskOption="1" />
 	</Talks>
 </Map>

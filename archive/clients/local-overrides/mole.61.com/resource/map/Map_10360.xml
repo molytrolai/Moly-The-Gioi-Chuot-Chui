@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	 <NpcList>
 	 	<Npc ID="10260" Layer="depthLevel" Name="Kula" Ex="423" Ey="353" Cmd="s" Param="1" AddTaskOption="1" />
@@ -9,10 +9,10 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10260" Face="感动" Msg="我的女神是不是特别可爱？特别优雅？特别迷人？特别……" Option="庄园周年庆到来啦！$Kula的考验$元素骑士新套装" Cmd="act$act$p" Param="npcTalk$openTollgate$ElementKnightExploitClothesPanel" />
+		<Talk ID="1" NpcID="10260" Face="感动" Msg="Chẳng phải nữ thần của tôi đặc biệt dễ thương sao? Đặc biệt thanh lịch? Đặc biệt quyến rũ? Đặc biệt..." Option="Ngày kỷ niệm của trang viên đã đến rồi!$Bài kiểm tra của Kula$Bộ hiệp sĩ nguyên tố mới" Cmd="act$act$p" Param="npcTalk$openTollgate$ElementKnightExploitClothesPanel" />
 		
-		<Talk ID="30" NpcID="10260" Face="正常" Msg="哇哈哈，竟然有人邀请我去参加周年庆舞会，小子你以为我是那么容易被邀请的吗？" Option="那怎样才能邀请你？" Cmd="s" Param="31" />
-		<Talk ID="31" NpcID="10260" Face="正常" Msg="接受我的考验吧，看看你实力如何，我再考虑要不要收下这邀请函。(挑战元素骑士副本一次)" Option="那看我的厉害！" Cmd="act" Param="beginGame" />
+		<Talk ID="30" NpcID="10260" Face="正常" Msg="Wow haha, thực sự có người đã mời tôi đến buổi khiêu vũ kỷ niệm. Này chàng trai, anh nghĩ tôi được mời dễ dàng thế sao?" Option="Vậy làm sao tôi có thể mời bạn?" Cmd="s" Param="31" />
+		<Talk ID="31" NpcID="10260" Face="正常" Msg="Hãy chấp nhận bài kiểm tra của tôi và xem bạn mạnh mẽ đến mức nào. Sau đó tôi sẽ cân nhắc xem có nên chấp nhận lời mời này hay không. (Thử thách bản sao Elemental Knight một lần)" Option="Sau đó hãy nhìn xem tôi tuyệt vời như thế nào!" Cmd="act" Param="beginGame" />
 		<Talk ID="32" NpcID="10260" Face="正常" Msg="Ủa! Thư mời này hình như không phải gửi cho mình, hu hu hu~ Buồn quá đi!" Option="Ngại quá, mình nhầm rồi o(╯□╰)o" Cmd="null" Param="none" />
 	</Talks>
 </Map>

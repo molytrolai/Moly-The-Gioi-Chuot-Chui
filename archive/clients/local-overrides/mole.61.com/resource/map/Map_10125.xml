@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
-		<Npc ID="10073" Layer="controlLevel" Name="小火花" Ex="587" Ey="116" Cmd="s" Param="1" />
+		<Npc ID="10073" Layer="controlLevel" Name="tia lửa nhỏ" Ex="587" Ey="116" Cmd="s" Param="1" />
 	</NpcList>
 	
 	<Triggers>
@@ -9,11 +9,11 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10073" Face="正常" Msg="真高兴见到你，虽然我们在这生活了很久，这还是第二次有新朋友进来呢！第一次？是一个带着眼罩的坏家伙，你见过他吗？" Option="Ghép mảnh vỡ$Trò chuyện đôi chút" Cmd="act$rs" Param="Lamu_LamuWorldConver$2-4" Data="105$0" AddTaskOption="1" />
+		<Talk ID="1" NpcID="10073" Face="正常" Msg="Thật vui được gặp bạn. Mặc dù chúng tôi đã sống ở đây rất lâu nhưng đây là lần thứ hai có những người bạn mới đến! Đầu tiên? Anh ta là một kẻ xấu với một cái bịt mắt. Bạn đã nhìn thấy anh ấy chưa?" Option="Ghép mảnh vỡ$Trò chuyện đôi chút" Cmd="act$rs" Param="Lamu_LamuWorldConver$2-4" Data="105$0" AddTaskOption="1" />
 		
-		<Talk ID="2" NpcID="10073" Face="正常" Msg="你知道吗，水火木每个村都有一个酋长，他们都各自掌握着一种基础技能，我们可是学了好久才学会的，不知道你掌握三种基础技能需要多久呢！" Option="Tôi hiểu rồi!" Cmd="none" Param="" />
-		<Talk ID="3" NpcID="10073" Face="正常" Msg="只有学习了水、火、木三位酋长传授的技能，才能进入藏宝神殿进化为神力Lamu呢。" Option="Tôi hiểu rồi!" Cmd="none" Param="" />
-		<Talk ID="4" NpcID="10073" Face="正常" Msg="我们的村落里有许多只有用火系技能才能得到的材料哦，你学会技能了就可以找找看哦!" Option="Tôi hiểu rồi!" Cmd="none" Param="" />
+		<Talk ID="2" NpcID="10073" Face="正常" Msg="Bạn có biết rằng mỗi làng Nước, Lửa và Mộc đều có một tù trưởng và mỗi làng đều thành thạo một kỹ năng cơ bản? Chúng tôi phải mất một thời gian dài để học nó. Tôi không biết bạn sẽ mất bao lâu để thành thạo ba kỹ năng cơ bản!" Option="Tôi hiểu rồi!" Cmd="none" Param="" />
+		<Talk ID="3" NpcID="10073" Face="正常" Msg="Chỉ khi học được các kỹ năng được dạy bởi ba thủ lĩnh nước, lửa và gỗ, bạn mới có thể vào ngôi đền kho báu và tiến hóa thành sức mạnh thần thánh Lamu." Option="Tôi hiểu rồi!" Cmd="none" Param="" />
+		<Talk ID="4" NpcID="10073" Face="正常" Msg="Có rất nhiều nguyên liệu trong làng chúng tôi chỉ có thể có được bằng cách sử dụng kỹ năng lửa. Một khi bạn học được các kỹ năng, bạn có thể tìm kiếm chúng!" Option="Tôi hiểu rồi!" Cmd="none" Param="" />
 		<Talk ID="5" NpcID="10073" Face="正常" Msg="" Option="" Cmd="" Param="" />
 	</Talks>
 </Map>

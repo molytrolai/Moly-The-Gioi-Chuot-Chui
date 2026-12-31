@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 		<Npc ID="10026" Layer="controlLevel" Name="Mục sư Crow" Ex="314" Ey="258" Cmd="s" Param="1" AddTaskOption="1" />
@@ -10,17 +10,17 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="999" NpcID="10026" Face="正常" Msg="随时欢迎你们来玩，这是小礼物！" Option="谢谢" Cmd="act" Param="fatherDayOver" AddTaskOption="1" />
+		<Talk ID="999" NpcID="10026" Face="正常" Msg="Bạn luôn được chào đón đến chơi, đây là một món quà nhỏ!" Option="cảm ơn bạn" Cmd="act" Param="fatherDayOver" AddTaskOption="1" />
 		
-		<Talk ID="1" NpcID="10026" Face="正常" Msg="我是Mục sư Crow神父，在黑森林探险中我发现了超级Lamu的秘密，你现在就想拥有它吗？ " Option="成为超级Lamu$Không có việc gì đâu" Cmd="act$none" Param="crowBecomeVip$1" AddTaskOption="1" />
+		<Talk ID="1" NpcID="10026" Face="正常" Msg="Tôi là Cha Mục Sư Quạ. Trong chuyến phiêu lưu ở Rừng Đen, tôi đã khám phá ra bí mật của Super Lamu. Bạn có muốn sở hữu nó ngay bây giờ không?" Option="Trở thành siêu Lamu$Không có việc gì đâu" Cmd="act$none" Param="crowBecomeVip$1" AddTaskOption="1" />
 		
-		<Talk ID="27" NpcID="10026" Face="正常" Option="Tôi hiểu rồi!" Cmd="none" Param="" Msg="亲爱的Cư dân Moly，你的智慧值没有达到20呢！快去城堡二楼玩修复摩尔名画游戏吧，那可以增加你的智慧值哦！" />
-		<Talk ID="28" NpcID="10026" Face="正常" Option="我准备接受理论知识考核！$Mình có việc phải đi trước đây!" Cmd="s$none" Param="29$0" Msg="亲爱的Cư dân Moly，你也想成为一名健康营养师啊！但是健康营养师可是肩负着整个庄园中所有摩尔的健康呢！所以我必须要对你进行理论知识和健康实践的考核哦！" />
-		<Talk ID="29" NpcID="10026" Face="正常" Option="恩，我准备好了呢！$Mình có việc phải đi trước đây!" Cmd="act$none" Param="taskInfoEvent$" Msg="亲爱的Cư dân Moly，就让我看看你的学识是否能够胜任这个职业吧！" />
-		<Talk ID="30" NpcID="10026" Face="正常" Option="Được rồi！我现在就要实践！$Mình có việc phải đi trước đây!" Cmd="s$none" Param="32$" Msg="恭喜Cư dân Moly，你已经对健康营养知识有了一定的认知，现在我要对你进行实践的考核喽！" />
-		<Talk ID="31" NpcID="10026" Face="正常" Option="Được rồi！我现在就要实践！$Mình có việc phải đi trước đây!" Cmd="s$none" Param="32$" Msg="恭喜Cư dân Moly，你已经对健康营养知识有了一定的认知，现在我要对你进行实践的考核喽！" />
-		<Talk ID="32" NpcID="10026" Face="正常" Option="我知道喽！$Mình có việc phải đi trước đây!" Cmd="act$none" Param="task274OpenGame$" Msg="健康的绿色食品能让Cư dân Moly健康的成长，而煎炸的快餐食物会让我们可爱的Cư dân Moly变成一个个不健康的小胖子哦！" />
-		<Talk ID="33" NpcID="10026" Face="正常" Option="恩，我会努力的哦！$Mình có việc phải đi trước đây!" Cmd="act$none" Param="task274OverGame$" Msg="亲爱的Cư dân Moly，恭喜你成为了一名合格的健康营养师哦！以后庄园中所有摩尔的健康营养就靠你喽！" />
+		<Talk ID="27" NpcID="10026" Face="正常" Option="Tôi hiểu rồi!" Cmd="none" Param="" Msg="Thưa Cư dân Moly, giá trị trí tuệ của bạn chưa đạt tới 20! Hãy lên tầng hai của lâu đài để chơi trò chơi khôi phục những bức tranh nổi tiếng của Moly, trò chơi này có thể nâng cao trí tuệ của bạn!" />
+		<Talk ID="28" NpcID="10026" Face="正常" Option="Tôi đã sẵn sàng làm bài kiểm tra kiến thức lý thuyết!$Mình có việc phải đi trước đây!" Cmd="s$none" Param="29$0" Msg="Cư dân Moly thân mến, bạn cũng mong muốn trở thành chuyên gia dinh dưỡng sức khỏe! Nhưng chuyên gia dinh dưỡng sức khỏe phải chịu trách nhiệm về sức khỏe của tất cả nốt ruồi trong toàn bộ trang viên! Vì vậy tôi phải đánh giá kiến ​​thức lý thuyết và sức khỏe thực hành của bạn!" />
+		<Talk ID="29" NpcID="10026" Face="正常" Option="Vâng, tôi đã sẵn sàng!$Mình có việc phải đi trước đây!" Cmd="act$none" Param="taskInfoEvent$" Msg="Bạn Cư dân Moly thân mến, cho tôi xem kiến thức của bạn có phù hợp với nghề này không nhé!" />
+		<Talk ID="30" NpcID="10026" Face="正常" Option="Được rồi! Tôi muốn thực hành nó ngay bây giờ!$Mình có việc phải đi trước đây!" Cmd="s$none" Param="32$" Msg="Xin chúc mừng Cư dân Moly, bạn đã có những hiểu biết nhất định về kiến thức sức khỏe và dinh dưỡng, bây giờ tôi muốn tiến hành đánh giá thực tế về bạn!" />
+		<Talk ID="31" NpcID="10026" Face="正常" Option="Được rồi! Tôi muốn thực hành nó ngay bây giờ!$Mình có việc phải đi trước đây!" Cmd="s$none" Param="32$" Msg="Xin chúc mừng Cư dân Moly, bạn đã có những hiểu biết nhất định về kiến thức sức khỏe và dinh dưỡng, bây giờ tôi muốn tiến hành đánh giá thực tế về bạn!" />
+		<Talk ID="32" NpcID="10026" Face="正常" Option="Tôi biết!$Mình có việc phải đi trước đây!" Cmd="act$none" Param="task274OpenGame$" Msg="Thức ăn xanh tốt cho sức khỏe có thể giúp Cư dân Moly lớn lên khỏe mạnh, trong khi đồ ăn nhanh chiên rán có thể biến Cư dân Moly đáng yêu của chúng ta thành những cục mỡ nhỏ không lành mạnh!" />
+		<Talk ID="33" NpcID="10026" Face="正常" Option="Được rồi, tôi sẽ cố gắng hết sức!$Mình có việc phải đi trước đây!" Cmd="act$none" Param="task274OverGame$" Msg="Thưa Cư dân Moly, chúc mừng bạn đã trở thành chuyên gia dinh dưỡng sức khỏe đủ tiêu chuẩn! Kể từ bây giờ, sức khỏe và dinh dưỡng của tất cả chuột chũi trong trang viên sẽ phụ thuộc vào bạn!" />
 		
 		<Talk ID="34" NpcID="10026" Face="正常" Option="" Cmd="" Param="" Msg="" />
 					

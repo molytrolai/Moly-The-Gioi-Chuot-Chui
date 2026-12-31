@@ -1,603 +1,603 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Questions>
 	<Question ID="1" Content="Khi phát hiện có đám cháy hoặc hỏa hoạn, số điện thoại khẩn cấp gọi Cứu hỏa tại Việt Nam là gì?" OptionA="113" OptionB="114" OptionC="115" OptionD="112" Answer="2" />
-    <Question ID="2" Content="地震发生时，我们该往哪里逃生？" OptionA="高大建筑物、窄小胡同" OptionB="高压线、变压器" OptionC="陡山坡、河岸边" OptionD="开阔地带" Answer="4" />
+    <Question ID="2" Content="Khi xảy ra động đất, chúng ta nên chạy trốn ở đâu?" OptionA="Nhà cao tầng, ngõ hẹp" OptionB="Đường dây cao thế, máy biến áp" OptionC="Sườn đồi dốc, bờ sông" OptionD="khu vực mở" Answer="4" />
   <Question ID="3" Content="Khi phát hiện có hỏa hoạn hoặc đám cháy nguy hiểm, số điện thoại khẩn cấp gọi lực lượng Cứu hỏa tại Việt Nam là gì?" OptionA="113" OptionB="114" OptionC="115" OptionD="111" Answer="2" />
-  <Question ID="4" Content="下列哪项不属于地球内部三层？" OptionA="地壳" OptionB="地幔" OptionC="地核" OptionD="地心" Answer="4" />
-  <Question ID="5" Content="地震造成的最普遍的灾害是什么？" OptionA="各类建（构）筑物的破坏和倒塌" OptionB="有煤气、毒气体泄漏" OptionC="引起火灾、水灾" OptionD="细菌、放射物扩散" Answer="1" />
+  <Question ID="4" Content="Lớp nào sau đây không thuộc 3 lớp bên trong của Trái Đất?" OptionA="lớp vỏ" OptionB="áo choàng" OptionC="lõi trái đất" OptionD="trung tâm trái đất" Answer="4" />
+  <Question ID="5" Content="Những thảm họa thường gặp nhất do động đất gây ra là gì?" OptionA="Thiệt hại và sụp đổ của các loại công trình (công trình) khác nhau" OptionB="Có rò rỉ gas hoặc khí độc" OptionC="Gây cháy nổ, lũ lụt" OptionD="Sự khuếch tán của vi khuẩn và bức xạ" Answer="1" />
   <Question ID="6" Content="Biển nào sau đây có diện tích lớn nhất trên thế giới?" OptionA="Biển Caribe" OptionB="Biển Đen" OptionC="Biển San Hô (Coral Sea)" OptionD="Biển Đỏ" Answer="3" />
   <Question ID="7" Content="Phong trào 'Tết trồng cây' đầy ý nghĩa tại Việt Nam vào mỗi dịp đầu xuân được khởi xướng bởi ai?" OptionA="Chủ tịch Hồ Chí Minh" OptionB="Đại tướng Võ Nguyên Giáp" OptionC="Nhà giáo Chu Văn An" OptionD="Danh y Tuệ Tĩnh" Answer="1" />
-  <Question ID="8" Content="防震减灾工作的最后一个环节是什么？" OptionA="地震监测预报" OptionB="震后救灾与重建" OptionC="震灾预防" OptionD="地震应急" Answer="2" />
-  <Question ID="9" Content="从事什么工作的人整天忙得团团转？" OptionA="记者" OptionB="律师" OptionC="护士" OptionD="芭蕾舞演员" Answer="4" />
+  <Question ID="8" Content="Bước cuối cùng trong công tác phòng chống động đất và giảm nhẹ thiên tai là gì?" OptionA="Giám sát và dự báo động đất" OptionB="Cứu trợ và tái thiết sau động đất" OptionC="Phòng chống thiên tai động đất" OptionD="trường hợp khẩn cấp về động đất" Answer="2" />
+  <Question ID="9" Content="Loại công việc nào khiến người ta bận rộn cả ngày?" OptionA="phóng viên" OptionB="luật sư" OptionC="y tá" OptionD="vũ công ba lê" Answer="4" />
   <Question ID="10" Content="Hòn đảo tự nhiên lớn nhất thế giới hiện nay là hòn đảo nào?" OptionA="Đảo Greenland" OptionB="Đảo Madagascar" OptionC="Đảo Borneo" OptionD="Đảo New Guinea" Answer="1" />
-  <Question ID="11" Content="你知道《七步诗》的作者是谁吗？" OptionA="曹植" OptionB="曹冲" OptionC="曹操" OptionD="" Answer="1" />
-  <Question ID="12" Content="你知道奥运会五环旗中，黄色代表什么吗？" OptionA="亚洲" OptionB="欧洲" OptionC="非洲" OptionD="大洋洲" Answer="1" />
-  <Question ID="13" Content="鸡蛋一打有多少个？" OptionA="一个" OptionB="两个" OptionC="二十个" OptionD="一个也没有，都碎了" Answer="4" />
+  <Question ID="11" Content="Bạn có biết tác giả cuốn &quot;Thơ bảy bước&quot; là ai không?" OptionA="Tào Chỉ" OptionB="Tào Xung" OptionC="Tào Tháo" OptionD="" Answer="1" />
+  <Question ID="12" Content="Bạn có biết màu vàng trên lá cờ năm vòng Olympic tượng trưng cho điều gì không?" OptionA="Châu Á" OptionB="Châu Âu" OptionC="Châu Phi" OptionD="Châu Đại Dương" Answer="1" />
+  <Question ID="13" Content="Một tá gồm bao nhiêu quả trứng?" OptionA="10" OptionB="11" OptionC="13" OptionD="12" Answer="4" />
   <Question ID="14" Content="Thủ đô của nước Cộng hòa Xã hội Chủ nghĩa Việt Nam là thành phố nào?" OptionA="Hà Nội" OptionB="Hải Phòng" OptionC="Đà Nẵng" OptionD="TP. Hồ Chí Minh" Answer="1" />
-  <Question ID="15" Content="被称为“画圣”的古代画家是谁？" OptionA="吴道子" OptionB="顾恺之" OptionC="韩干" OptionD="张择端" Answer="1" />
+  <Question ID="15" Content="Họa sĩ cổ đại được mệnh danh là &quot;Hiền nhân hội họa&quot; là ai?" OptionA="Ngô Đạo Tử" OptionB="Cố Khai Chi" OptionC="Hàn Cán" OptionD="Trương Trạch Đoan" Answer="1" />
   <Question ID="16" Content="Đỉnh núi nào được mệnh danh là 'Nóc nhà của Đông Dương' nằm tại Việt Nam?" OptionA="Đỉnh Fansipan" OptionB="Đỉnh Bạch Mộc Lương Tử" OptionC="Đỉnh Tây Côn Lĩnh" OptionD="Đỉnh Ngọc Linh" Answer="1" />
-  <Question ID="17" Content="几级地震属于微震，人体感觉不到？" OptionA="6.5级以上" OptionB="5级至6.5级" OptionC="2级至4级" OptionD="小于2级" Answer="4" />
-  <Question ID="18" Content="提出学习要“温故而知新”的是谁？" OptionA="老子" OptionB="孔子" OptionC="庄子" OptionD="墨子" Answer="2" />
+  <Question ID="17" Content="Động đất ở mức độ nào được phân loại là chấn động vi mô mà cơ thể con người không thể cảm nhận được?" OptionA="Cấp độ 6,5 trở lên" OptionB="Cấp 5 đến Cấp 6,5" OptionC="Cấp 2 đến Cấp 4" OptionD="Dưới mức 2" Answer="4" />
+  <Question ID="18" Content="Ai đề xuất rằng việc học phải “ ôn lại chuyện cũ, học cái mới”?" OptionA="Lão Tử" OptionB="Khổng Tử" OptionC="Trang Tử" OptionD="Mặc tử" Answer="2" />
   <Question ID="19" Content="Con sông nào chảy qua Thủ đô Hà Nội mang phù sa màu mỡ bồi đắp đồng bằng Bắc Bộ?" OptionA="Sông Hồng" OptionB="Sông Cầu" OptionC="Sông Đáy" OptionD="Sông Đuống" Answer="1" />
-  <Question ID="20" Content="大卫养了只老母鸡，在梅森的花盆里下了个鸡蛋，这个鸡蛋该属于谁呢？" OptionA="梅森" OptionB="大卫" OptionC="老母鸡" OptionD="共同拥有" Answer="3" />
+  <Question ID="20" Content="David nuôi một con gà mái già và đẻ một quả trứng vào chậu hoa của Mason. Quả trứng này nên thuộc về ai?" OptionA="Mason" OptionB="David" OptionC="gà mái già" OptionD="sở hữu chung" Answer="3" />
   <Question ID="21" Content="Quần đảo Hoàng Sa và Quần đảo Trường Sa thuộc chủ quyền thiêng liêng của quốc gia nào?" OptionA="Việt Nam" OptionB="Philippines" OptionC="Malaysia" OptionD="Brunei" Answer="1" />
-  <Question ID="22" Content="下列哪项不属于破坏性地震预报三要素？" OptionA="时间" OptionB="地点" OptionC="震级" OptionD="破坏易损程度" Answer="4" />
-  <Question ID="23" Content="是谁发现了好望角？" OptionA="达.伽马" OptionB="迪亚士" OptionC="麦哲伦" OptionD="哥伦布" Answer="2" />
-  <Question ID="24" Content="青蛙比树跳得高，你相信吗？" OptionA="不相信" OptionB="相信，因为树不会跳" OptionC="" OptionD="" Answer="2" />
-  <Question ID="25" Content="名言“生命在于运动”是谁说的？ " OptionA="车尔尼夫斯基" OptionB="普希金" OptionC="伏尔泰" OptionD="契诃夫" Answer="3" />
-  <Question ID="26" Content="奥运会每四年举办一次,会期不超过多少天? " OptionA="14天" OptionB="16天" OptionC="20天" OptionD="21天" Answer="2" />
+  <Question ID="22" Content="Yếu tố nào sau đây không thuộc ba yếu tố dự báo động đất có sức tàn phá?" OptionA="thời gian" OptionB="vị trí" OptionC="Độ lớn" OptionD="Dễ bị tổn thương" Answer="4" />
+  <Question ID="23" Content="Ai đã phát hiện ra Mũi Hảo Vọng?" OptionA="Da Gama" OptionB="Dias" OptionC="Magellan" OptionD="columbus" Answer="2" />
+  <Question ID="24" Content="Ếch có thể nhảy cao hơn cây, bạn có tin không?" OptionA="Đừng tin điều đó" OptionB="Hãy tin điều đó, vì cây không nhảy" OptionC="" OptionD="" Answer="2" />
+  <Question ID="25" Content="Ai đã nói câu nói nổi tiếng “Cuộc sống nằm ở sự chuyển động”?" OptionA="Chernyvsky" OptionB="Pushkin" OptionC="Voltaire" OptionD="Chekhov" Answer="3" />
+  <Question ID="26" Content="Thế vận hội Olympic được tổ chức bốn năm một lần và thời gian của chúng không quá bao nhiêu ngày?" OptionA="14 ngày" OptionB="16 ngày" OptionC="20 ngày" OptionD="21 ngày" Answer="2" />
   <Question ID="27" Content="Hồ nước ngọt tự nhiên trên núi lớn nhất của Việt Nam là hồ nào?" OptionA="Hồ Tây (Hà Nội)" OptionB="Hồ Ba Bể (Bắc Kạn)" OptionC="Hồ Tơ Nưng (Gia Lai)" OptionD="Hồ Dầu Tiếng" Answer="2" />
-  <Question ID="28" Content="下列农民起义哪次是洪秀全领导的? " OptionA="大泽乡起义" OptionB="黄巾起义" OptionC="赤眉起义" OptionD="金田起义" Answer="4" />
+  <Question ID="28" Content="Cuộc khởi nghĩa nông dân nào sau đây do Hồng Tú Toàn lãnh đạo?" OptionA="Cuộc nổi dậy của thị trấn Daze" OptionB="Cuộc nổi loạn khăn xếp màu vàng" OptionC="Cuộc nổi dậy của lông mày đỏ" OptionD="Cuộc nổi dậy Cẩm Thiên" Answer="4" />
   <Question ID="29" Content="Hang động tự nhiên lớn nhất thế giới được phát hiện tại Vườn quốc gia Phong Nha - Kẻ Bàng tên là gì?" OptionA="Hang Sơn Đoòng" OptionB="Hang Én" OptionC="Động Phong Nha" OptionD="Động Thiên Đường" Answer="1" />
   <Question ID="30" Content="Tỉnh nào nằm ở địa đầu cực Nam của Tổ quốc Việt Nam?" OptionA="Cà Mau" OptionB="Kiên Giang" OptionC="Bạc Liêu" OptionD="Sóc Trăng" Answer="1" />
-  <Question ID="31" Content="“办事不认真容易出错”这句话错在哪里？" OptionA="没有错" OptionB="全错了" OptionC="错在第二个字" OptionD="错在最后一个字" Answer="4" />
-  <Question ID="32" Content="太阳系中质量最大的行星是哪个？" OptionA="地球" OptionB="水星" OptionC="木星" OptionD="冥王星" Answer="3" />
-  <Question ID="33" Content="如果北极有一幢房子，有只熊从窗边路过，这只熊是什么颜色呢?" OptionA="棕色" OptionB="黑色" OptionC="白色" OptionD="" Answer="3" />
-  <Question ID="34" Content="世界地震史上，造成人员伤亡最多的是哪次地震？" OptionA="1556年陕西华县8级地震" OptionB="1933年四川叠溪7.5级地震" OptionC="1739年银川8级地震" OptionD="1976年河北唐山7.8级地震" Answer="1" />
-  <Question ID="35" Content="嫦娥姐姐住在哪里呢？" OptionA="太阳上" OptionB="月亮上" OptionC="星星上" OptionD="地球上" Answer="2" />
-  <Question ID="36" Content="“腊八粥”最早起源于什么？" OptionA="祭祀" OptionB="民间庆祝丰收的风俗" OptionC="佛教" OptionD="道教" Answer="3" />
-  <Question ID="37" Content="什么人一年只上一天班，还不怕被解雇呢？" OptionA="老师" OptionB="医生" OptionC="老板" OptionD="圣诞老人" Answer="4" />
-  <Question ID="38" Content="躺着看书的最大受害者是我们的什么？" OptionA="鼻子" OptionB="嘴巴" OptionC="眼睛" OptionD="耳朵" Answer="3" />
-  <Question ID="39" Content="围棋共有多少个棋子？" OptionA="360" OptionB="361" OptionC="362" OptionD="365" Answer="2" />
-  <Question ID="40" Content="鸡蛋扔出去了却还没有破，为什么？" OptionA="还没有落地" OptionB="是橡皮做的" OptionC="假鸡蛋" OptionD="" Answer="1" />
-  <Question ID="41" Content="下列历史上的大动乱跟吴三桂有关的是？" OptionA="八王之乱" OptionB="三藩之乱" OptionC="七国之乱" OptionD="安史之乱" Answer="2" />
-  <Question ID="42" Content="月亮是地球的什么？" OptionA="行星" OptionB="恒星" OptionC="卫星" OptionD="彗星" Answer="3" />
-  <Question ID="43" Content="下列哪一层最常发生地震？" OptionA="地壳" OptionB="地幔" OptionC="地核" OptionD="" Answer="1" />
-  <Question ID="44" Content="拖拉机的前轮和后轮一般是哪个大呢？" OptionA="一样大" OptionB="前轮大" OptionC="后轮大" OptionD="" Answer="3" />
-  <Question ID="45" Content="下列哪个有溶解油污的作用？" OptionA="水" OptionB="汽油" OptionC="酒精" OptionD="水银" Answer="3" />
-  <Question ID="46" Content="世界名画《和平鸽》的创作者是谁？" OptionA="毕加索" OptionB="梵高" OptionC="达芬奇" OptionD="拉斐尔" Answer="1" />
+  <Question ID="31" Content="Một chiếc xe có bốn bánh thì có bao nhiêu bánh?" OptionA="1" OptionB="2" OptionC="3" OptionD="4" Answer="4" />
+  <Question ID="32" Content="Hành tinh nào có khối lượng lớn nhất trong hệ mặt trời?" OptionA="trái đất" OptionB="Thủy ngân" OptionC="Sao Mộc" OptionD="Sao Diêm Vương" Answer="3" />
+  <Question ID="33" Content="Nếu có một ngôi nhà ở Bắc Cực và một con gấu đi ngang qua cửa sổ thì con gấu sẽ có màu gì?" OptionA="nâu" OptionB="màu đen" OptionC="trắng" OptionD="" Answer="3" />
+  <Question ID="34" Content="Trong lịch sử động đất thế giới, trận động đất nào gây nhiều thương vong nhất?" OptionA="Trận động đất 1556 độ richter ở huyện Hoa Tiên, tỉnh Thiểm Tây" OptionB="1933 Trận động đất Diexi cường độ 7,5 độ richter ở Tứ Xuyên" OptionC="1739 Trận động đất mạnh 8 độ Yinchuan" OptionD="1976 Đường Sơn, Hà Bắc, trận động đất mạnh 7,8 độ richter" Answer="1" />
+  <Question ID="35" Content="Chị Chang'e sống ở đâu?" OptionA="trên mặt trời" OptionB="trên mặt trăng" OptionC="trên các ngôi sao" OptionD="trên trái đất" Answer="2" />
+  <Question ID="36" Content="Nguồn gốc sớm nhất của &quot;cháo Laba&quot; là gì?" OptionA="sự hy sinh" OptionB="Phong tục dân gian mừng mùa màng" OptionC="Phật giáo" OptionD="Đạo giáo" Answer="3" />
+  <Question ID="37" Content="Ai có thể chỉ làm việc một ngày trong năm mà không sợ bị sa thải?" OptionA="giáo viên" OptionB="bác sĩ" OptionC="ông chủ" OptionD="ông già Noel" Answer="4" />
+  <Question ID="38" Content="Nạn nhân lớn nhất của việc nằm xuống và đọc sách là gì?" OptionA="mũi" OptionB="miệng" OptionC="mắt" OptionD="đôi tai" Answer="3" />
+  <Question ID="39" Content="Có bao nhiêu quân cờ trong cờ vây?" OptionA="360" OptionB="361" OptionC="362" OptionD="365" Answer="2" />
+  <Question ID="40" Content="Quả trứng được ném đi nhưng nó không vỡ. Tại sao?" OptionA="Chưa hạ cánh" OptionB="Nó được làm bằng cao su" OptionC="trứng giả" OptionD="" Answer="1" />
+  <Question ID="41" Content="Những biến động lớn nào trong lịch sử sau đây có liên quan đến Ngô Tam Quế?" OptionA="Cuộc nổi dậy của tám vị vua" OptionB="Cuộc nổi dậy của San Francisco" OptionC="Cuộc nổi dậy của bảy vương quốc" OptionD="Cuộc nổi loạn Anshi" Answer="2" />
+  <Question ID="42" Content="Mặt trăng đối với trái đất là gì?" OptionA="hành tinh" OptionB="ngôi sao" OptionC="vệ tinh" OptionD="sao chổi" Answer="3" />
+  <Question ID="43" Content="Tầng nào sau đây dễ bị ảnh hưởng bởi động đất nhất?" OptionA="lớp vỏ" OptionB="áo choàng" OptionC="lõi trái đất" OptionD="" Answer="1" />
+  <Question ID="44" Content="Bánh trước hay bánh sau của máy kéo nhìn chung cái nào lớn hơn?" OptionA="cùng kích thước" OptionB="Bánh trước lớn" OptionC="Bánh sau lớn" OptionD="" Answer="3" />
+  <Question ID="45" Content="Chất nào sau đây có thể làm tan vết dầu?" OptionA="nước" OptionB="xăng" OptionC="rượu" OptionD="thủy ngân" Answer="3" />
+  <Question ID="46" Content="Ai là tác giả của bức tranh nổi tiếng thế giới &quot;Chim bồ câu hòa bình&quot;?" OptionA="Picasso" OptionB="van gogh" OptionC="da vinci" OptionD="Raphael" Answer="1" />
   <Question ID="47" Content="Cột cờ Lũng Cú - điểm cực Bắc địa đầu Tổ quốc thuộc tỉnh nào của Việt Nam?" OptionA="Hà Giang" OptionB="Cao Bằng" OptionC="Lào Cai" OptionD="Lạng Sơn" Answer="1" />
-  <Question ID="48" Content="什么海不产鱼？" OptionA="黑海" OptionB="摩罗地海" OptionC="红海" OptionD="辞海" Answer="4" />
-  <Question ID="49" Content="巴黎圣母院是什么式建筑的代表作？" OptionA="巴洛克" OptionB="洛可可" OptionC="哥特" OptionD="" Answer="3" />
+  <Question ID="48" Content="Biển nào không có cá?" OptionA="biển đen" OptionB="biển bệnh hoạn" OptionC="biển đỏ" OptionD="Từ hải" Answer="4" />
+  <Question ID="49" Content="Notre Dame de Paris là kiệt tác kiến trúc như thế nào?" OptionA="kiểu baroque" OptionB="Rococo" OptionC="người Goth" OptionD="" Answer="3" />
   <Question ID="50" Content="Vùng biển nằm ở phía Đông Việt Nam, gắn liền với chủ quyền và không gian sinh tồn của dân tộc ta có tên là gì?" OptionA="Biển Đỏ" OptionB="Biển Đông" OptionC="Biển Đen" OptionD="Biển San Hô" Answer="2" />
-  <Question ID="51" Content="世界最大的内陆国是？ " OptionA="阿富汗" OptionB="哈萨克斯坦" OptionC="瑞士" OptionD="蒙古" Answer="2" />
+  <Question ID="51" Content="Quốc gia không giáp biển lớn nhất thế giới là gì?" OptionA="Afghanistan" OptionB="Kazakhstan" OptionC="Thụy Sĩ" OptionD="Mông Cổ" Answer="2" />
   <Question ID="52" Content="Vườn quốc gia đầu tiên được thành lập tại Việt Nam (năm 1962) là vườn quốc gia nào?" OptionA="Vườn quốc gia Ba Vì" OptionB="Vườn quốc gia Cát Tiên" OptionC="Vườn quốc gia Cúc Phương" OptionD="Vườn quốc gia Phong Nha - Kẻ Bàng" Answer="3" />
   <Question ID="53" Content="Thành phố nào là trung tâm kinh tế, tài chính lớn nhất miền Nam Việt Nam?" OptionA="TP. Hồ Chí Minh" OptionB="Cần Thơ" OptionC="Biên Hòa" OptionD="Vũng Tàu" Answer="1" />
-  <Question ID="54" Content="在寒冷的冬日清晨，为什么有一位女士在河里拼命游泳？" OptionA="她是冬泳爱好者" OptionB="她在抓鱼" OptionC="她不小心掉进河里的" OptionD="" Answer="3" />
-  <Question ID="55" Content="漏气的车胎放在水里，漏气的地方会怎么样？" OptionA="没有反应" OptionB="爆炸" OptionC="产生气泡" OptionD="" Answer="3" />
-  <Question ID="56" Content="最早的春联是在什么上面的？" OptionA="刻在木上" OptionB="写在纸上" OptionC="雕在石上" OptionD="绣在绸上" Answer="1" />
-  <Question ID="57" Content="人走路时摆动双臂主要是为了什么？" OptionA="减少能量消耗" OptionB="校正头部位置" OptionC="平衡走路姿势" OptionD="加快行走速度" Answer="3" />
-  <Question ID="58" Content="草原上有一群羊，怎样才能一下子把它们全抓住？" OptionA="用相机抓拍下来" OptionB="让牧羊人抓" OptionC="根本抓不住" OptionD="" Answer="1" />
-  <Question ID="59" Content="哈雷彗星绕太阳运行的周期约为多少？" OptionA="１６年" OptionB="３６年" OptionC="５６年" OptionD="７６年" Answer="4" />
-  <Question ID="60" Content="如果你有一双翅膀会怎么做？" OptionA="告诉好朋友" OptionB="飞起来" OptionC="不告诉任何人" OptionD="赶紧上医院" Answer="4" />
-  <Question ID="61" Content="下列哪个国家因“卒可攻王,攻后”而禁止下国际象棋？" OptionA="印度" OptionB="印尼" OptionC="肯尼亚" OptionD="沙特阿拉伯" Answer="4" />
-  <Question ID="62" Content=" 咖啡的故乡是哪里？" OptionA="亚洲" OptionB="美洲" OptionC="大洋洲" OptionD="非洲" Answer="4" />
-  <Question ID="63" Content="地震发生时该怎么办？" OptionA="使用电梯" OptionB="向阳台跑" OptionC="随手用物件护头和捂住口鼻" OptionD="跳楼" Answer="3" />
-  <Question ID="64" Content="我们感受到的光明和温暖来自哪里呢？" OptionA="月亮" OptionB="太阳" OptionC="云朵" OptionD="彩虹" Answer="2" />
-  <Question ID="65" Content="铁放在外面会生锈，金子放在外面会怎么样？" OptionA="生锈" OptionB="没有变化" OptionC="越来越多" OptionD="被偷走" Answer="4" />
-  <Question ID="66" Content="《兰亭集序》是哪一位古代书法家的杰作？" OptionA="张旭" OptionB="王献之" OptionC="王羲之" OptionD="张芝" Answer="3" />
-  <Question ID="67" Content="下列古都哪个被称为“六朝古都”？" OptionA="洛阳" OptionB="西安" OptionC="南京" OptionD="北京" Answer="3" />
+  <Question ID="54" Content="Tại sao lại có một người phụ nữ bơi lội liều lĩnh trên sông vào một buổi sáng mùa đông lạnh giá?" OptionA="Cô ấy là người đam mê bơi lội mùa đông" OptionB="cô ấy đang bắt cá" OptionC="Cô vô tình rơi xuống sông" OptionD="" Answer="3" />
+  <Question ID="55" Content="Nếu cho một chiếc lốp xe bị xẹp vào nước thì chỗ bị thủng sẽ ra sao?" OptionA="không có phản hồi" OptionB="vụ nổ" OptionC="tạo ra bong bóng" OptionD="" Answer="3" />
+  <Question ID="56" Content="Câu đối Lễ hội mùa xuân sớm nhất là gì?" OptionA="khắc trên gỗ" OptionB="viết trên giấy" OptionC="khắc trên đá" OptionD="thêu trên lụa" Answer="1" />
+  <Question ID="57" Content="Lý do chính khiến mọi người vung tay khi đi bộ là gì?" OptionA="Giảm tiêu thụ năng lượng" OptionB="Vị trí đầu đúng" OptionC="tư thế đi bộ cân bằng" OptionD="tăng tốc độ đi bộ" Answer="3" />
+  <Question ID="58" Content="Có một nhóm cừu trên đồng cỏ. Làm thế nào chúng ta có thể bắt tất cả chúng cùng một lúc?" OptionA="Chụp nó bằng máy ảnh" OptionB="Hãy để người chăn cừu bắt" OptionC="Không thể bắt được nó chút nào" OptionD="" Answer="1" />
+  <Question ID="59" Content="Sao chổi Halley mất bao lâu để quay quanh Mặt trời?" OptionA="16 năm" OptionB="36 years" OptionC="56 years" OptionD="76 years" Answer="4" />
+  <Question ID="60" Content="Bạn sẽ làm gì nếu có một đôi cánh?" OptionA="kể cho những người bạn tốt" OptionB="bay lên" OptionC="đừng nói với ai" OptionD="Đi bệnh viện nhanh đi" Answer="4" />
+  <Question ID="61" Content="Nước nào sau đây cấm chơi cờ vì “quân tốt có thể tấn công vua và hậu”?" OptionA="Ấn Độ" OptionB="Indonesia" OptionC="Kenya" OptionD="Ả Rập Saudi" Answer="4" />
+  <Question ID="62" Content="Quê hương của cà phê ở đâu?" OptionA="Châu Á" OptionB="Mỹ" OptionC="Châu Đại Dương" OptionD="Châu Phi" Answer="4" />
+  <Question ID="63" Content="Làm gì khi xảy ra động đất?" OptionA="sử dụng thang máy" OptionB="Chạy ra ban công" OptionC="Sử dụng các vật dụng ngẫu nhiên để bảo vệ đầu và che miệng và mũi" OptionD="nhảy khỏi tòa nhà" Answer="3" />
+  <Question ID="64" Content="Ánh sáng và sự ấm áp mà chúng ta cảm thấy đến từ đâu?" OptionA="mặt trăng" OptionB="mặt trời" OptionC="đám mây" OptionD="cầu vồng" Answer="2" />
+  <Question ID="65" Content="Sắt sẽ rỉ sét nếu để ngoài trời, nhưng vàng sẽ ra sao nếu để ngoài trời?" OptionA="gỉ" OptionB="không thay đổi" OptionC="ngày càng nhiều" OptionD="bị đánh cắp" Answer="4" />
+  <Question ID="66" Content="“Lời nói đầu bộ sưu tập Lanting” là kiệt tác của nhà thư pháp cổ đại nào?" OptionA="Trương Húc" OptionB="Vương Tiên Chi" OptionC="Vương Hi Chi" OptionD="Trương Chí" Answer="3" />
+  <Question ID="67" Content="Cố đô nào sau đây được mệnh danh là “Cổ đô của sáu triều đại”?" OptionA="Lạc Dương" OptionB="Tây An" OptionC="Nam Kinh" OptionD="Bắc Kinh" Answer="3" />
   <Question ID="68" Content="Tại Việt Nam, ba đầu số khẩn cấp 113 - 114 - 115 lần lượt phục vụ mục đích gì?" OptionA="Cứu hỏa - Công an - Cấp cứu" OptionB="Cảnh sát - Cứu hỏa - Cấp cứu y tế" OptionC="Cấp cứu - Cứu hỏa - Điện lực" OptionD="Bưu điện - Cứu hỏa - Cảnh sát" Answer="2" />
-  <Question ID="69" Content="地上分别掉了一张5元和50元的钞票，你看见了会捡起哪张？" OptionA="捡5元的" OptionB="捡50元的" OptionC="两张都不捡" OptionD="两张都捡" Answer="4" />
-  <Question ID="70" Content="下列哪项不属于天然地震？" OptionA="构造地震" OptionB="火山地震" OptionC="水库地震" OptionD="陷落地震" Answer="4" />
-  <Question ID="71" Content="我们人类的家园——地球，围绕着哪个星球转动呢？" OptionA="太阳" OptionB="月亮" OptionC="木星" OptionD="天王星" Answer="1" />
-  <Question ID="72" Content="“空山不见人，但闻人语响。返景入深林，复照青苔上。”这是一首什么诗？" OptionA="山水诗" OptionB="边塞诗" OptionC="离别诗" OptionD="" Answer="1" />
-  <Question ID="73" Content="冻疮是由于皮肤哪一部分受损而引起的？" OptionA="毛囊" OptionB="汗腺" OptionC="竖毛肌" OptionD="毛细血管" Answer="4" />
-  <Question ID="74" Content="有“钢琴诗人”之称的是谁？" OptionA="贝多芬" OptionB="海顿" OptionC="莫扎特" OptionD="肖邦" Answer="4" />
-  <Question ID="75" Content="为什么一只蜗牛从新疆爬到海南只用了两分钟？" OptionA="它是坐飞机的" OptionB="在地图上爬的" OptionC="时间算错了" OptionD="" Answer="2" />
-  <Question ID="76" Content="读完“北京大学”最快需要多长时间？" OptionA="两秒就可以读完这四个字" OptionB="五年" OptionC="四年" OptionD="三年" Answer="1" />
+  <Question ID="69" Content="Tờ 5 nhân dân tệ và tờ 50 nhân dân tệ rơi xuống đất. Bạn sẽ chọn cái nào khi nhìn thấy nó?" OptionA="Chọn một cái 5 nhân dân tệ" OptionB="Nhận 50 nhân dân tệ" OptionC="Không nhận một trong hai" OptionD="Đón cả hai" Answer="4" />
+  <Question ID="70" Content="Trường hợp nào sau đây không phải là động đất tự nhiên?" OptionA="trận động đất kiến tạo" OptionB="trận động đất núi lửa" OptionC="Động đất hồ chứa" OptionD="trận động đất sụp đổ" Answer="4" />
+  <Question ID="71" Content="Ngôi nhà của con người, trái đất, quay quanh hành tinh nào?" OptionA="mặt trời" OptionB="mặt trăng" OptionC="Sao Mộc" OptionD="Sao Thiên Vương" Answer="1" />
+  <Question ID="72" Content="&quot;Trong núi trống không có người, lại có thể nghe được tiếng người. Trở lại rừng sâu, ánh sáng lại chiếu lên trên rêu.&quot; Đây là thể loại thơ gì?" OptionA="thơ phong cảnh" OptionB="Thơ biên giới" OptionC="Bài thơ chia tay" OptionD="" Answer="1" />
+  <Question ID="73" Content="Chilblains là do tổn thương ở bộ phận nào trên da?" OptionA="nang tóc" OptionB="tuyến mồ hôi" OptionC="cơ bắp pili" OptionD="mao mạch" Answer="4" />
+  <Question ID="74" Content="Ai được mệnh danh là &quot;nhà thơ piano&quot;?" OptionA="Beethoven" OptionB="Haydn" OptionC="Mozart" OptionD="Chopin" Answer="4" />
+  <Question ID="75" Content="Vì sao ốc sên từ Tân Cương tới Hải Nam chỉ mất 2 phút?" OptionA="Đó là bằng máy bay" OptionB="Leo núi trên bản đồ" OptionC="Tính sai thời gian" OptionD="" Answer="2" />
+  <Question ID="76" Content="Mất bao lâu để hoàn thành việc học tại Đại học Bắc Kinh?" OptionA="Bạn có thể đọc bốn từ này trong hai giây" OptionB="năm năm" OptionC="bốn năm" OptionD="ba năm" Answer="1" />
   <Question ID="77" Content="Hồ nước ngọt tự nhiên trên núi lớn nhất của Việt Nam nằm tại tỉnh Bắc Kạn là hồ nào?" OptionA="Hồ Ba Bể" OptionB="Hồ Tây" OptionC="Hồ Núi Cốc" OptionD="Hồ Thác Bà" Answer="1" />
-  <Question ID="78" Content="“五角大楼”是美国哪个机构的代称？" OptionA="中情局" OptionB="国防部" OptionC="信息工程部" OptionD="劳工部" Answer="2" />
-  <Question ID="79" Content="下列哪部作品不属于杜甫的“三别”？" OptionA="《新婚别》" OptionB="《垂老别》" OptionC="《无家别》" OptionD="《生死别》" Answer="4" />
+  <Question ID="78" Content="&quot;Lầu Năm Góc&quot; là tên của cơ quan nào của Mỹ?" OptionA="CIA" OptionB="Bộ Quốc phòng" OptionC="Phòng Kỹ thuật thông tin" OptionD="Sở lao động" Answer="2" />
+  <Question ID="79" Content="Tác phẩm nào sau đây không thuộc “Tam biệt” của Đỗ Phủ?" OptionA="&quot;Tạm biệt đám cưới&quot;" OptionB="&quot;Tạm biệt&quot;" OptionC="&quot;Không có nhà&quot;" OptionD="&quot;Tạm biệt giữa sự sống và cái chết&quot;" Answer="4" />
   <Question ID="80" Content="Hòn đảo có diện tích tự nhiên lớn nhất của Việt Nam được mệnh danh là 'Đảo Ngọc' là đảo nào?" OptionA="Đảo Phú Quốc" OptionB="Đảo Cát Bà" OptionC="Đảo Côn Sơn" OptionD="Đảo Lý Sơn" Answer="1" />
   <Question ID="81" Content="Quần thể di tích Cố đô Huế nằm ở miền nào của đất nước Việt Nam?" OptionA="Miền Trung" OptionB="Miền Bắc" OptionC="Miền Nam" OptionD="Tây Nguyên" Answer="1" />
-  <Question ID="82" Content="太阳是一颗什么星？" OptionA="行星" OptionB="恒星" OptionC="彗星" OptionD="" Answer="2" />
+  <Question ID="82" Content="Mặt trời là loại sao gì?" OptionA="hành tinh" OptionB="ngôi sao" OptionC="sao chổi" OptionD="" Answer="2" />
   <Question ID="83" Content="Ai là vị anh hùng lãnh đạo chiến thắng Bạch Đằng năm 938, chấm dứt hơn một nghìn năm Bắc thuộc?" OptionA="Ngô Quyền" OptionB="Đinh Bộ Lĩnh" OptionC="Lê Hoàn" OptionD="Lý Bí" Answer="1" />
-  <Question ID="84" Content="俗称的“黑管”是哪种木管乐器？" OptionA="单簧管" OptionB="双簧管" OptionC="巴松" OptionD="" Answer="1" />
-  <Question ID="85" Content="白人、黑人和黄种人，身上哪部分颜色是完全相同的? " OptionA="皮肤" OptionB="血液" OptionC="头发" OptionD="眼睛" Answer="2" />
+  <Question ID="84" Content="Loại nhạc cụ hơi bằng gỗ nào thường được gọi là &quot;clarinet&quot;?" OptionA="kèn clarinet" OptionB="kèn ô-boa" OptionC="kèn basson" OptionD="" Answer="1" />
+  <Question ID="85" Content="Bộ phận nào trên cơ thể có cùng màu giữa người da trắng, người da đen và người da vàng?" OptionA="da" OptionB="máu" OptionC="tóc" OptionD="mắt" Answer="2" />
   <Question ID="86" Content="Thác nước tự nhiên lớn và hùng vĩ nhất Việt Nam nằm trên biên giới tại tỉnh Cao Bằng tên là gì?" OptionA="Thác Cam Ly" OptionB="Thác Bản Giốc" OptionC="Thác Pongour" OptionD="Thác Datanla" Answer="2" />
-  <Question ID="87" Content="睡美人最怕什么呢？" OptionA="不漂亮" OptionB="天亮了" OptionC="饿肚子" OptionD="失眠" Answer="4" />
+  <Question ID="87" Content="Người đẹp ngủ trong rừng sợ nhất điều gì?" OptionA="Không đẹp" OptionB="trời đã sáng" OptionC="đói bụng" OptionD="mất ngủ" Answer="4" />
   <Question ID="88" Content="Đại công trình thủy điện lớn nhất Đông Nam Á được xây dựng trên sông Đà tại tỉnh nào của Việt Nam?" OptionA="Sơn La" OptionB="Hòa Bình" OptionC="Lai Châu" OptionD="Điện Biên" Answer="1" />
   <Question ID="89" Content="Vùng đất nào ở Tây Nguyên nổi tiếng là thủ phủ cà phê của Việt Nam?" OptionA="Buôn Ma Thuột (Đắk Lắk)" OptionB="Pleiku (Gia Lai)" OptionC="Kon Tum" OptionD="Đà Lạt (Lâm Đồng)" Answer="1" />
   <Question ID="90" Content="Vịnh biển nào của Việt Nam hai lần được UNESCO vinh danh là Di sản Thiên nhiên Thế giới?" OptionA="Vịnh Hạ Long" OptionB="Vịnh Cam Ranh" OptionC="Vịnh Xuân Đài" OptionD="Vịnh Lăng Cô" Answer="1" />
-  <Question ID="91" Content="“豆寇年华”是指几岁？" OptionA="13岁" OptionB="14岁" OptionC="15岁" OptionD="16岁" Answer="1" />
-  <Question ID="92" Content="人们常说：“无事不登三宝殿”你知道“三宝”是指哪三宝吗？" OptionA="纸、砚、笔" OptionB="书、剑、琴" OptionC="佛、法、僧" OptionD="金、银、玉" Answer="3" />
-  <Question ID="93" Content="丝姐姐在洗衣服，为什么洗了半天，她的衣服还是脏的?" OptionA="没有放洗衣粉" OptionB="洗得不够用力" OptionC="洗的是别人的衣服" OptionD="" Answer="3" />
+  <Question ID="91" Content="&quot;Doukou Nianhua&quot; nghĩa là bao nhiêu tuổi?" OptionA="13 tuổi" OptionB="14 tuổi" OptionC="15 tuổi" OptionD="16 tuổi" Answer="1" />
+  <Question ID="92" Content="Người ta thường nói: “Dù có chuyện gì xảy ra cũng đừng đến Tam Bảo Điện”. Bạn có biết “Tam Bảo” ám chỉ ba báu nào không?" OptionA="Giấy, mực, bút" OptionB="cuốn sách, thanh kiếm, đàn piano" OptionC="Phật, Pháp, Tăng" OptionD="vàng, bạc, ngọc" Answer="3" />
+  <Question ID="93" Content="Chị Si đang giặt quần áo. Tại sao quần áo giặt lâu ngày vẫn bẩn?" OptionA="Không có bột giặt" OptionB="Không giặt đủ mạnh" OptionC="Giặt quần áo của người khác" OptionD="" Answer="3" />
   <Question ID="94" Content="Con gì nhỏ bé mà tha được mồi to, khi gặp nước lũ thì kết thành bè nổi?" OptionA="Con kiến" OptionB="Con voi" OptionC="Con trâu" OptionD="Con gấu" Answer="1" />
   <Question ID="95" Content="Con gì ăn lá dâu tằm, nhả tơ óng ả dệt nên lụa là?" OptionA="Con tằm" OptionB="Con sâu róm" OptionC="Con nhện" OptionD="Con cuốn chiếu" Answer="1" />
-  <Question ID="96" Content="什么条件下柿子才可以结冰？" OptionA="什么条件下都不会" OptionB="零摄氏度" OptionC="低于零摄氏度" OptionD="什么条件下都可以" Answer="3" />
-  <Question ID="97" Content="菩提口袋里原来有十个硬币，但它们都掉了，那他口袋里还有什么呢？" OptionA="一个硬币" OptionB="10个硬币" OptionC="一个洞" OptionD="什么都没有了" Answer="3" />
-  <Question ID="98" Content="什么东西不能用放大镜放大？" OptionA="面积" OptionB="长度" OptionC="大小" OptionD="角度" Answer="4" />
-  <Question ID="99" Content="ＷＮＢＡ代表什么？" OptionA="美国男子职业篮球赛" OptionB="美国女子职业篮球赛" OptionC="美国大学生职业篮球赛" OptionD="" Answer="2" />
-  <Question ID="100" Content="《三国演义》中的“凤雏”是谁？" OptionA="诸葛亮" OptionB="庞统" OptionC="徐庶" OptionD="陈宫" Answer="2" />
+  <Question ID="96" Content="Trong những điều kiện nào quả hồng có thể được đông lạnh?" OptionA="Không có bất kỳ điều kiện nào" OptionB="0 độ C" OptionC="dưới 0 độ C" OptionD="Không sao trong mọi điều kiện" Answer="3" />
+  <Question ID="97" Content="Bồ Đề ban đầu có mười đồng xu trong túi, nhưng tất cả đều rơi ra ngoài. Vậy trong túi của anh ta còn có gì nữa?" OptionA="một đồng xu" OptionB="10 xu" OptionC="một cái lỗ" OptionD="Không còn gì" Answer="3" />
+  <Question ID="98" Content="Cái gì không thể phóng đại được bằng kính lúp?" OptionA="khu vực" OptionB="chiều dài" OptionC="kích thước" OptionD="góc" Answer="4" />
+  <Question ID="99" Content="WNBA có nghĩa là gì?" OptionA="Trận đấu bóng rổ chuyên nghiệp nam Hoa Kỳ" OptionB="Hiệp hội bóng rổ quốc gia nữ" OptionC="trò chơi bóng rổ đại học" OptionD="" Answer="2" />
+  <Question ID="100" Content="&quot;Phong Sở&quot; trong &quot;Tam Quốc Diễn Nghĩa&quot; là ai?" OptionA="Gia Cát Lượng" OptionB="Pang Tong" OptionC="Từ Thục" OptionD="Trần Công" Answer="2" />
   <Question ID="101" Content="Sông Mê Kông khi chảy vào lãnh thổ Việt Nam được chia thành 9 nhánh đổ ra biển nên gọi là dòng sông gì?" OptionA="Sông Cửu Long" OptionB="Sông Tiền" OptionC="Sông Hậu" OptionD="Sông Vàm Cỏ" Answer="1" />
-  <Question ID="102" Content="尼克肚子很饿，冰箱里有鸡肉、鱼罐头、披萨，你猜他会先打开哪个？" OptionA="鸡肉" OptionB="鱼罐头" OptionC="披萨" OptionD="冰箱" Answer="4" />
-  <Question ID="103" Content="一般情况下，司机进汽车后第一件事情是什么？" OptionA="踩油门" OptionB="关车门" OptionC="坐下" OptionD="拿出车钥匙" Answer="3" />
-  <Question ID="104" Content="大炮为什么射不到星星呢？" OptionA="星星太远了" OptionB="方向不对" OptionC="星星会闪" OptionD="" Answer="3" />
-  <Question ID="105" Content="有一条狗从来不洗澡，为什么不生跳蚤呢？" OptionA="狗只能生小狗" OptionB="跳蚤被它吃掉了" OptionC="它自己偷偷的洗澡了" OptionD="" Answer="1" />
-  <Question ID="106" Content="属于国家一类保护动物的是？" OptionA="天鹅" OptionB="娃娃鱼" OptionC="孔雀" OptionD="丹顶鹤" Answer="4" />
+  <Question ID="102" Content="Nick đang rất đói. Có thịt gà, cá hộp và pizza trong tủ lạnh. Bạn nghĩ anh ấy sẽ mở cái nào đầu tiên?" OptionA="gà" OptionB="cá đóng hộp" OptionC="pizza" OptionD="tủ lạnh" Answer="4" />
+  <Question ID="103" Content="Trong những trường hợp bình thường, việc đầu tiên người lái xe làm sau khi lên xe là gì?" OptionA="Đạp ga" OptionB="đóng cửa xe" OptionC="ngồi xuống" OptionD="lấy chìa khóa xe ra" Answer="3" />
+  <Question ID="104" Content="Tại sao pháo không thể bắn trúng các ngôi sao?" OptionA="Những ngôi sao ở quá xa" OptionB="Sai hướng" OptionC="Những ngôi sao sẽ lấp lánh" OptionD="" Answer="3" />
+  <Question ID="105" Content="Tại sao chó không tắm thì tại sao không bị bọ chét?" OptionA="Chó chỉ có thể sinh ra chó con" OptionB="Bọ chét đã bị nó ăn" OptionC="Nó bí mật đi tắm một mình" OptionD="" Answer="1" />
+  <Question ID="106" Content="Những loài động vật nào thuộc loại bảo vệ quốc gia đầu tiên?" OptionA="thiên nga" OptionB="kỳ nhông khổng lồ" OptionC="con công" OptionD="sếu đầu đỏ" Answer="4" />
   <Question ID="107" Content="Cao nguyên nào ở tỉnh Lâm Đồng nổi tiếng với khí hậu mát mẻ quanh năm và ngàn hoa khoe sắc?" OptionA="Cao nguyên Lâm Viên (Đà Lạt)" OptionB="Cao nguyên Mộc Châu" OptionC="Cao nguyên Đồng Văn" OptionD="Cao nguyên Pleiku" Answer="1" />
   <Question ID="108" Content="Bãi biển nào ở miền Trung Việt Nam từng được tạp chí Forbes bình chọn là một trong những bãi biển quyến rũ nhất hành tinh?" OptionA="Bãi biển Mỹ Khê (Đà Nẵng)" OptionB="Bãi biển Sầm Sơn" OptionC="Bãi biển Cửa Lò" OptionD="Bãi biển Đồ Sơn" Answer="1" />
-  <Question ID="109" Content="下列哪一位著名画家擅长画虎？" OptionA="张大千" OptionB="张善子" OptionC="徐悲鸿" OptionD="齐白石" Answer="2" />
-  <Question ID="110" Content="馒头是谁发明的？" OptionA="李冰" OptionB="诸葛亮" OptionC="曹操" OptionD="屈原" Answer="2" />
-  <Question ID="111" Content="世界上最大的宫殿是？" OptionA="故宫" OptionB="白宫" OptionC="爱丽舍宫" OptionD="克里姆林宫" Answer="1" />
-  <Question ID="112" Content="“国有国法，家有家规”，动物园有什么“规”呢？" OptionA="没有什么规" OptionB="动物园法则" OptionC="乌龟" OptionD="" Answer="3" />
-  <Question ID="113" Content="用什么方式，可以使眉毛长在眼睛下面？" OptionA="没有方法" OptionB="倒立" OptionC="把眉毛剃掉" OptionD="" Answer="2" />
-  <Question ID="114" Content="第一届奥运会什么时候开始举行？" OptionA="1890年" OptionB="1894年" OptionC="1896年" OptionD="1900年" Answer="3" />
-  <Question ID="115" Content="秦时,人们开凿沟通湘江和漓江的运河是？" OptionA="秦渠" OptionB="灵渠" OptionC="唐徕渠" OptionD="郑国渠" Answer="2" />
-  <Question ID="116" Content="奔驰汽车原产于哪一个国家？" OptionA="美国" OptionB="日本" OptionC="德国" OptionD="英国" Answer="3" />
-  <Question ID="117" Content="林则徐“虎门销烟”的时间是？" OptionA="1839年6月" OptionB="1840年6月" OptionC="1841年1月" OptionD="1842年6月" Answer="1" />
-  <Question ID="118" Content="理发师最不喜欢的人是谁？" OptionA="长头发的人" OptionB="短头发的人" OptionC="白头发的人" OptionD="没有头发的人" Answer="4" />
-  <Question ID="119" Content="第一届世界杯足球赛是在哪个国家举行？" OptionA="法国" OptionB="意大利" OptionC="乌拉圭" OptionD="巴西" Answer="3" />
-  <Question ID="120" Content="色盲患者最普遍的不易分辨的颜色是什么？" OptionA="红绿" OptionB="蓝绿" OptionC="红蓝" OptionD="绿蓝" Answer="1" />
+  <Question ID="109" Content="Họa sĩ nổi tiếng nào sau đây vẽ giỏi về hổ?" OptionA="Trương Đại Thiên" OptionB="Trương Sơn Tử" OptionC="Từ Bắc Hồng" OptionD="Tề Bạch Thạch" Answer="2" />
+  <Question ID="110" Content="Ai đã phát minh ra bánh hấp?" OptionA="Lý Băng" OptionB="Gia Cát Lượng" OptionC="Tào Tháo" OptionD="Khuất Nguyên" Answer="2" />
+  <Question ID="111" Content="Cung điện lớn nhất thế giới là gì?" OptionA="Tử Cấm Thành" OptionB="nhà trắng" OptionC="Cung điện Elysée" OptionD="Điện Kremlin" Answer="1" />
+  <Question ID="112" Content="&quot;Nhà nước có luật quốc gia và mỗi gia đình đều có những quy định riêng.&quot; Sở thú có những &quot;quy tắc&quot; gì?" OptionA="không có quy tắc" OptionB="quy định sở thú" OptionC="rùa" OptionD="" Answer="3" />
+  <Question ID="113" Content="Làm thế nào bạn có thể làm cho lông mày mọc dưới mắt?" OptionA="không thể nào" OptionB="trồng cây chuối" OptionC="cạo lông mày" OptionD="" Answer="2" />
+  <Question ID="114" Content="Thế vận hội Olympic đầu tiên diễn ra khi nào?" OptionA="1890" OptionB="1894" OptionC="1896" OptionD="1900" Answer="3" />
+  <Question ID="115" Content="Thời nhà Tần, người ta xây kênh đào nối sông Tương Giang và sông Lệ Giang?" OptionA="Qinqu" OptionB="ngôn ngữ" OptionC="Đường Lai Qu" OptionD="Zheng Guoqu" Answer="2" />
+  <Question ID="116" Content="Xe Mercedes-Benz có xuất xứ từ nước nào?" OptionA="Hoa Kỳ" OptionB="Nhật Bản" OptionC="nước Đức" OptionD="Vương quốc Anh" Answer="3" />
+  <Question ID="117" Content="Lin Zexu đã &quot;bỏ thuốc lá ở Humen&quot; khi nào?" OptionA="tháng 6 năm 1839" OptionB="tháng 6 năm 1840" OptionC="tháng 1 năm 1841" OptionD="tháng 6 năm 1842" Answer="1" />
+  <Question ID="118" Content="Người thợ làm tóc ít yêu thích nhất là ai?" OptionA="người tóc dài" OptionB="người tóc ngắn" OptionC="người tóc trắng" OptionD="người không có tóc" Answer="4" />
+  <Question ID="119" Content="World Cup đầu tiên được tổ chức ở quốc gia nào?" OptionA="Pháp" OptionB="Ý" OptionC="Uruguay" OptionD="Brazil" Answer="3" />
+  <Question ID="120" Content="Đèn tín hiệu màu đỏ yêu cầu người đi đường làm gì?" OptionA="Dừng lại" OptionB="Đi nhanh hơn" OptionC="Bật đèn pha" OptionD="Rẽ ngay" Answer="1" />
   <Question ID="121" Content="Con gì sớm sớm gáy vang 'Ò ó o' báo hiệu trời sáng gọi mọi người thức giấc?" OptionA="Con gà trống" OptionB="Con gà mái" OptionC="Con vịt" OptionD="Con ngỗng" Answer="1" />
-  <Question ID="122" Content="“世界环境日”是在每年的哪一天？" OptionA="6月4日" OptionB="6月5日" OptionC="6月6日" OptionD="6月7日" Answer="2" />
-  <Question ID="123" Content="什么东西力气再大也扛不起？" OptionA="大石头" OptionB="罪名" OptionC="大山" OptionD="" Answer="2" />
-  <Question ID="124" Content="当今社会，偷什么不犯法？" OptionA="偷笑" OptionB="偷钱" OptionC="偷衣服" OptionD="偷食物" Answer="1" />
-  <Question ID="125" Content="下列国家哪个素有“足球王国”之称？" OptionA="德国" OptionB="意大利" OptionC="阿根廷" OptionD="巴西" Answer="4" />
+  <Question ID="122" Content="Ngày Môi trường Thế giới là ngày nào trong năm?" OptionA="ngày 4 tháng 6" OptionB="ngày 5 tháng 6" OptionC="ngày 6 tháng 6" OptionD="ngày 7 tháng 6" Answer="2" />
+  <Question ID="123" Content="Thứ gì mà dù bạn có khỏe đến mấy cũng không thể gánh nổi?" OptionA="hòn đá lớn" OptionB="tội ác" OptionC="núi" OptionD="" Answer="2" />
+  <Question ID="124" Content="Trong xã hội ngày nay, ăn trộm cái gì là không phạm pháp?" OptionA="cười khúc khích" OptionB="ăn trộm tiền" OptionC="ăn trộm quần áo" OptionD="ăn trộm đồ ăn" Answer="1" />
+  <Question ID="125" Content="Quốc gia nào sau đây được mệnh danh là &quot;Vương quốc bóng đá&quot;?" OptionA="nước Đức" OptionB="Ý" OptionC="Argentina" OptionD="Brazil" Answer="4" />
   <Question ID="126" Content="Cây cầu quay đầu tiên tại Việt Nam bắc qua sông Hàn nằm ở thành phố nào?" OptionA="Đà Nẵng" OptionB="Hà Nội" OptionC="Hải Phòng" OptionD="Huế" Answer="1" />
-  <Question ID="127" Content="“山重水复疑无路,柳暗花明又一村”谁的诗句？" OptionA="李白" OptionB="辛弃疾" OptionC="苏轼" OptionD="陆游" Answer="4" />
-  <Question ID="128" Content="“打蛇打七寸”的七寸是指？" OptionA="咽喉" OptionB="心脏" OptionC="头部" OptionD="尾巴" Answer="2" />
+  <Question ID="127" Content="Bài thơ của ai là “Sông núi nghi hoặc không lối đi, liễu hoa rực rỡ còn có thôn khác”?" OptionA="Lý Bạch" OptionB="Xin Qiji" OptionC="Tô Thị" OptionD="Lục Du" Answer="4" />
+  <Question ID="128" Content="Bảy tấc trong &quot;bảy tấc rắn&quot; có nghĩa là gì?" OptionA="Họng" OptionB="trái tim" OptionC="cái đầu" OptionD="đuôi" Answer="2" />
   <Question ID="129" Content="Cánh đồng lúa nào lớn nhất vùng Tây Bắc gắn liền với câu nói 'nhất Thanh, nhì Lò, tam Than, tứ Tấc'?" OptionA="Cánh đồng Mường Thanh (Điện Biên)" OptionB="Cánh đồng Mường Lò" OptionC="Cánh đồng Than Uyên" OptionD="Cánh đồng Quang Huy" Answer="1" />
-  <Question ID="130" Content="你知道不晕车的最好办法是什么吗？" OptionA="自己开车" OptionB="坐在前面" OptionC="步行" OptionD="坐在车后面" Answer="3" />
-  <Question ID="131" Content="2008年奥运会在哪个城市举行？" OptionA="巴黎" OptionB="费城" OptionC="莫斯科" OptionD="北京" Answer="4" />
+  <Question ID="130" Content="Bạn có biết cách tốt nhất để tránh say tàu xe là gì không?" OptionA="tự lái xe" OptionB="ngồi phía trước" OptionC="đi bộ" OptionD="ngồi ở phía sau xe" Answer="3" />
+  <Question ID="131" Content="Thế vận hội Olympic 2008 sẽ được tổ chức ở thành phố nào?" OptionA="Paris" OptionB="Philadelphia" OptionC="Mátxcơva" OptionD="Bắc Kinh" Answer="4" />
   <Question ID="132" Content="Hồ nước ngọt tự nhiên lớn nhất nằm ngay giữa lòng Thủ đô Hà Nội là hồ nào?" OptionA="Hồ Tây" OptionB="Hồ Hoàn Kiếm" OptionC="Hồ Trúc Bạch" OptionD="Hồ Bảy Mẫu" Answer="1" />
   <Question ID="133" Content="Hồ Hoàn Kiếm tại Hà Nội gắn liền với truyền thuyết lịch sử vua Lê Lợi trả gươm báu cho ai?" OptionA="Rùa Vàng" OptionB="Long Vương" OptionC="Lạc Long Quân" OptionD="Tiên Ông" Answer="1" />
-  <Question ID="134" Content="伊莲英语很流利，可是有些老外却听不懂，为什么？" OptionA="伊莲没有讲英语" OptionB="非英语国家的老外" OptionC="老外听力不好" OptionD="" Answer="2" />
-  <Question ID="135" Content="为什么警察一看见小偷就跑呢?" OptionA="小偷手上有武器" OptionB="小偷人很多" OptionC="警察想快点抓住小偷" OptionD="" Answer="3" />
+  <Question ID="134" Content="Elaine thông thạo tiếng Anh nhưng một số người nước ngoài không thể hiểu được cô ấy. Tại sao?" OptionA="Elaine không nói được tiếng Anh" OptionB="Người nước ngoài đến từ các quốc gia không nói tiếng Anh" OptionC="Người nước ngoài nghe kém" OptionD="" Answer="2" />
+  <Question ID="135" Content="Tại sao cảnh sát bỏ chạy khi thấy kẻ trộm?" OptionA="Tên trộm có vũ khí" OptionB="Có nhiều kẻ trộm" OptionC="Cảnh sát muốn nhanh chóng bắt được tên trộm" OptionD="" Answer="3" />
   <Question ID="136" Content="Vận động viên đầu tiên mang về Huy chương Vàng Olympic lịch sử cho thể thao Việt Nam (năm 2016) là ai?" OptionA="Hoàng Xuân Vinh (Bắn súng)" OptionB="Trần Hiếu Ngân (Taekwondo)" OptionC="Hoàng Anh Tuấn (Cử tạ)" OptionD="Nguyễn Thị Ánh Viên (Bơi lội)" Answer="1" />
-  <Question ID="137" Content="太阳系中的恒星是哪个？" OptionA="天王星" OptionB="太阳" OptionC="木星" OptionD="海王星" Answer="2" />
-  <Question ID="138" Content="你知道高空中，空气的压力是怎么样的吗？" OptionA="小" OptionB="大" OptionC="和地面一样" OptionD="" Answer="1" />
-  <Question ID="139" Content="三国时期，吴国首都建业是今天的哪里？" OptionA="北京" OptionB="无锡" OptionC="苏州" OptionD="南京" Answer="4" />
-  <Question ID="140" Content="法律是由哪里制定和认可的" OptionA="企业" OptionB="个人" OptionC="国家" OptionD="" Answer="3" />
-  <Question ID="141" Content="什么东西只能加，不能减？" OptionA="体积" OptionB="重量" OptionC="年龄" OptionD="容量" Answer="3" />
-  <Question ID="142" Content="为什么兔兔能用一只手让车子停下来？" OptionA="她是在拦出租车" OptionB="她力大无穷" OptionC="遇到红灯了" OptionD="是兔兔朋友的车子" Answer="1" />
-  <Question ID="143" Content="为什么上课铃声一响，教室里就空无一人了？" OptionA="是双休日" OptionB="大家走错教室了" OptionC="这节是体育课" OptionD="老师忘记来上课了" Answer="3" />
-  <Question ID="144" Content="你可知道被人颂称“诗魔”的是谁？ " OptionA="白居易" OptionB="王维" OptionC="刘禹锡" OptionD="李商隐" Answer="1" />
-  <Question ID="145" Content="“但愿人长久，千里共婵娟”是哪位作家的作品？" OptionA="苏轼" OptionB="苏辙" OptionC="苏洵" OptionD="" Answer="1" />
-  <Question ID="146" Content="“中华人民共和国”这一国名最早是由谁提出的？" OptionA="张奚若" OptionB="任弼时" OptionC="毛泽东" OptionD="周恩来" Answer="2" />
-  <Question ID="147" Content="铅笔有硬软之分,用英文字母来表示,下列符号相比哪个表示较硬" OptionA="H" OptionB="HB" OptionC="B" OptionD="2B" Answer="1" />
-  <Question ID="148" Content="徐志摩、胡适等作家是属于哪一个文学流派的？" OptionA="江湖派" OptionB="桐城派" OptionC="公安派" OptionD="新月派" Answer="4" />
-  <Question ID="149" Content="世上什么东西比天还高？" OptionA="心（心比天高）" OptionB="飞机" OptionC="飞碟" OptionD="星星" Answer="1" />
+  <Question ID="137" Content="Ngôi sao nào trong hệ mặt trời?" OptionA="Sao Thiên Vương" OptionB="mặt trời" OptionC="Sao Mộc" OptionD="sao hải vương" Answer="2" />
+  <Question ID="138" Content="Bạn có biết áp suất không khí ở độ cao như thế nào không?" OptionA="nhỏ bé" OptionB="lớn" OptionC="Tương tự như mặt đất" OptionD="" Answer="1" />
+  <Question ID="139" Content="Thời Tam Quốc, Jianye, thủ đô của nước Ngô ngày nay ở đâu?" OptionA="Bắc Kinh" OptionB="Vô Tích" OptionC="Tô Châu" OptionD="Nam Kinh" Answer="4" />
+  <Question ID="140" Content="Luật pháp được ban hành và công nhận ở đâu?" OptionA="doanh nghiệp" OptionB="cá nhân" OptionC="đất nước" OptionD="" Answer="3" />
+  <Question ID="141" Content="Cái gì chỉ được thêm vào mà không được bớt đi?" OptionA="khối lượng" OptionB="trọng lượng" OptionC="tuổi tác" OptionD="công suất" Answer="3" />
+  <Question ID="142" Content="Tại sao Bunny có thể dừng xe bằng một tay?" OptionA="Cô ấy đang gọi taxi" OptionB="Cô ấy mạnh mẽ" OptionC="Gặp đèn đỏ" OptionD="Đó là xe của bạn Tutu" Answer="1" />
+  <Question ID="143" Content="Tại sao không có ai trong lớp khi chuông reo?" OptionA="Cuối tuần rồi" OptionB="Mọi người vào nhầm lớp" OptionC="Đây là giờ học thể dục" OptionD="Cô giáo quên đến lớp" Answer="3" />
+  <Question ID="144" Content="Bạn có biết ai được mệnh danh là “Quỷ thơ” không?" OptionA="Bạch Cư Dị" OptionB="Vương Vĩ" OptionC="Lưu Ngọc Hi" OptionD="Lý Thượng Âm" Answer="1" />
+  <Question ID="145" Content="“Cầu mong chúng ta sống mãi, cùng chia sẻ vẻ đẹp của vầng trăng cách xa nhau ngàn dặm” là tác phẩm của nhà văn nào?" OptionA="Tô Thị" OptionB="Tô Chế" OptionC="Tô Tấn" OptionD="" Answer="1" />
+  <Question ID="146" Content="Ai là người đầu tiên đề xuất tên nước &quot;Cộng hòa Nhân dân Trung Hoa&quot;?" OptionA="Trương Tích Nhược" OptionB="Nhậm Bishi" OptionC="Mao Trạch Đông" OptionD="Chu Ân Lai" Answer="2" />
+  <Question ID="147" Content="Bút chì được chia thành cứng và mềm, được thể hiện bằng các chữ cái tiếng Anh. Ký hiệu nào sau đây biểu thị khó hơn?" OptionA="H" OptionB="HB" OptionC="B" OptionD="2B" Answer="1" />
+  <Question ID="148" Content="Các nhà văn như Xu Zhimo và Hu Shi thuộc trường phái văn học nào?" OptionA="phe giang hồ" OptionB="Trường Thông Thành" OptionC="Phe công an" OptionD="Giáo phái Lưỡi liềm" Answer="4" />
+  <Question ID="149" Content="Cái gì trên thế giới cao hơn bầu trời?" OptionA="Trái tim (trái tim cao hơn bầu trời)" OptionB="máy bay" OptionC="đĩa bay" OptionD="ngôi sao" Answer="1" />
   <Question ID="150" Content="Hệ thống sông nào dài nhất bắt nguồn và chảy hoàn toàn trên lãnh thổ Việt Nam?" OptionA="Sông Đồng Nai" OptionB="Sông Thái Bình" OptionC="Sông Mã" OptionD="Sông Cả" Answer="1" />
   <Question ID="151" Content="Đèo Hải Vân nổi tiếng với danh xưng 'Thiên hạ đệ nhất hùng quan' nằm giữa ranh giới hai địa phương nào?" OptionA="Thừa Thiên Huế và Đà Nẵng" OptionB="Quảng Bình và Hà Tĩnh" OptionC="Quảng Nam và Quảng Ngãi" OptionD="Bình Định và Phú Yên" Answer="1" />
   <Question ID="152" Content="Vị vua nào đã ban hành 'Chiếu dời đô' chuyển kinh đô từ Hoa Lư về Thăng Long vào mùa thu năm 1010?" OptionA="Lý Thái Tổ (Lý Công Uẩn)" OptionB="Lý Thánh Tông" OptionC="Lý Nhân Tông" OptionD="Trần Thái Tông" Answer="1" />
-  <Question ID="153" Content="著名的亚欧间的海峡是？" OptionA="马六甲海峡" OptionB="土耳其海峡" OptionC="直布罗陀海峡" OptionD="" Answer="2" />
+  <Question ID="153" Content="Eo biển nổi tiếng giữa châu Á và châu Âu là gì?" OptionA="eo biển Malacca" OptionB="eo biển Thổ Nhĩ Kỳ" OptionC="eo biển Gibraltar" OptionD="" Answer="2" />
   <Question ID="154" Content="Vườn quốc gia nào được thành lập đầu tiên tại Việt Nam vào năm 1962?" OptionA="Vườn quốc gia Cúc Phương" OptionB="Vườn quốc gia Ba Vì" OptionC="Vườn quốc gia Cát Tiên" OptionD="Vườn quốc gia Bạch Mã" Answer="1" />
-  <Question ID="155" Content="大卡车撞到了小轿车，十分严重，小轿车司机却没事，为什么？" OptionA="小轿车司机当时不在车上" OptionB="小轿车司机是超人" OptionC="小轿车司机睡着了" OptionD="" Answer="1" />
-  <Question ID="156" Content="为什么杰西新买的袜子会有一个洞呢？" OptionA="袜子烂了" OptionB="有一个洞才可以穿进去" OptionC="是别人的旧袜子" OptionD="" Answer="2" />
-  <Question ID="157" Content="世界游泳锦标赛最长的是男子1500米什么泳式？" OptionA="自由泳" OptionB="蛙泳" OptionC="仰泳 " OptionD="蝶泳" Answer="1" />
-  <Question ID="158" Content="现任国际奥委会主席的是？" OptionA="维凯拉斯" OptionB="罗格" OptionC="顾拜旦" OptionD="萨马兰奇" Answer="2" />
-  <Question ID="159" Content="饱食后不宜做剧烈运动这是因为什么？" OptionA="会得阑尾炎" OptionB="有障消化" OptionC="导致神经衰弱" OptionD="呕吐" Answer="2" />
-  <Question ID="160" Content="下列哪一个口号不是奥运会的口号？" OptionA="更高" OptionB="更快" OptionC="更强" OptionD="更好" Answer="4" />
-  <Question ID="161" Content="比赛时,一队白帽,另一队蓝帽,守门员红帽,这是什么比赛？" OptionA="冰球" OptionB="橄榄球" OptionC="水球" OptionD="曲棍球" Answer="3" />
+  <Question ID="155" Content="Xe tải lớn tông vào ô tô rất nặng nhưng tài xế ô tô vẫn bình an vô sự. Tại sao?" OptionA="Người điều khiển ô tô lúc đó không có mặt trên xe" OptionB="Lái xe là siêu nhân" OptionC="Tài xế ô tô ngủ quên" OptionD="" Answer="1" />
+  <Question ID="156" Content="Tại sao đôi tất mới của Jesse lại bị thủng một lỗ?" OptionA="Tất bị rách" OptionB="Có một cái lỗ để đưa nó qua" OptionC="Đó là đôi tất cũ của người khác" OptionD="" Answer="2" />
+  <Question ID="157" Content="Phong cách bơi dài nhất 1500 mét nam tại Giải vô địch bơi lội thế giới là gì?" OptionA="tự do" OptionB="bơi ếch" OptionC="bơi ngửa" OptionD="đột quỵ bướm" Answer="1" />
+  <Question ID="158" Content="Chủ tịch hiện tại của Ủy ban Olympic quốc tế là ai?" OptionA="vikelas" OptionB="Roger" OptionC="de Coubertin" OptionD="Samaranch" Answer="2" />
+  <Question ID="159" Content="Tại sao không nên tập thể dục vất vả sau bữa ăn no?" OptionA="Sẽ bị viêm ruột thừa" OptionB="Suy giảm tiêu hóa" OptionC="gây suy nhược thần kinh" OptionD="Nôn mửa" Answer="2" />
+  <Question ID="160" Content="Khẩu hiệu nào sau đây không phải là khẩu hiệu của Thế vận hội Olympic?" OptionA="cao hơn" OptionB="nhanh hơn" OptionC="mạnh mẽ hơn" OptionD="tốt hơn" Answer="4" />
+  <Question ID="161" Content="Trong trận đấu, một đội đội mũ trắng, đội kia đội mũ xanh và thủ môn đội mũ đỏ. Đây là loại trò chơi gì?" OptionA="khúc côn cầu trên băng" OptionB="bóng bầu dục" OptionC="bóng nước" OptionD="khúc côn cầu" Answer="3" />
   <Question ID="162" Content="Thác nước tự nhiên lớn và đẹp nhất Việt Nam nằm trên biên giới Việt - Trung tại Cao Bằng tên là gì?" OptionA="Thác Bản Giốc" OptionB="Thác Cam Ly" OptionC="Thác Pongour" OptionD="Thác Datanla" Answer="1" />
-  <Question ID="163" Content=" 神话《白蛇传》中“白娘娘盗仙草”盗的是？" OptionA="人参" OptionB="冬虫夏草" OptionC="灵芝" OptionD="田七" Answer="3" />
+  <Question ID="163" Content="Trong huyền thoại “Truyền thuyết về bạch xà”, “Bạch tiểu thư ăn trộm cỏ tiên” đã trộm cái gì?" OptionA="nhân sâm" OptionB="đông trùng hạ thảo" OptionC="nấm linh chi" OptionD="Thiên Kỳ" Answer="3" />
   <Question ID="164" Content="Rừng ngập mặn Cần Giờ - Khu dự trữ sinh quyển thế giới nằm tại địa phương nào của Việt Nam?" OptionA="TP. Hồ Chí Minh" OptionB="Đồng Nai" OptionC="Tiền Giang" OptionD="Bà Rịa - Vũng Tàu" Answer="1" />
-  <Question ID="165" Content="世界上最大的动物是哪一种？" OptionA="蓝鲸" OptionB="水母" OptionC="恐龙" OptionD="大象" Answer="1" />
+  <Question ID="165" Content="Động vật lớn nhất trên thế giới là gì?" OptionA="cá voi xanh" OptionB="sứa" OptionC="khủng long" OptionD="con voi" Answer="1" />
   <Question ID="166" Content="Mũi Đại Lãnh (Mũi Điện) - nơi đón ánh bình minh đầu tiên trên đất liền của Việt Nam thuộc tỉnh nào?" OptionA="Phú Yên" OptionB="Khánh Hòa" OptionC="Bình Thuận" OptionD="Ninh Thuận" Answer="1" />
   <Question ID="167" Content="Cột mốc ngã ba biên giới 'một tiếng gà gáy ba nước cùng nghe' (Việt Nam - Lào - Campuchia) nằm tại đâu?" OptionA="Ngã ba Đông Dương (Kon Tum)" OptionB="Tây Trang (Điện Biên)" OptionC="Lao Bảo (Quảng Trị)" OptionD="Bờ Y (Gia Lai)" Answer="1" />
   <Question ID="168" Content="Quần thể danh thắng Tràng An được UNESCO công nhận là di sản hỗn hợp (văn hóa và thiên nhiên) thuộc tỉnh nào?" OptionA="Ninh Bình" OptionB="Nam Định" OptionC="Hà Nam" OptionD="Thanh Hóa" Answer="1" />
-  <Question ID="169" Content="坦克是哪个国家发明的？" OptionA="英国" OptionB="德国" OptionC="美国" OptionD="法国" Answer="1" />
-  <Question ID="170" Content="坐长途车要注意揉搓小腿、大腿这是为防止？" OptionA="晕车" OptionB="心理压力增大" OptionC="窒息" OptionD="脚浮肿" Answer="4" />
-  <Question ID="171" Content="山东山西的“山”是指？" OptionA="泰山" OptionB="太行山" OptionC="沂蒙山" OptionD="恒山" Answer="2" />
-  <Question ID="172" Content="1990年第十一届亚运会在哪个城市举行？" OptionA="东京" OptionB="汉城" OptionC="北京" OptionD="曼谷" Answer="3" />
-  <Question ID="173" Content="下列哪位武术家是迷踪拳的创始人？" OptionA="董海川" OptionB="张长兴" OptionC="霍元甲" OptionD="李存义" Answer="3" />
-  <Question ID="174" Content="周恩来倡导中小学生每天必须多长时间的体育运动？" OptionA="半小时" OptionB="一小时" OptionC="一个半小时" OptionD="二小时" Answer="2" />
-  <Question ID="175" Content="李白的《静夜思》表达了一种思乡之情，对吗？" OptionA="对" OptionB="不对" OptionC="" OptionD="" Answer="1" />
+  <Question ID="169" Content="Nước nào đã phát minh ra xe tăng?" OptionA="Vương quốc Anh" OptionB="nước Đức" OptionC="Hoa Kỳ" OptionD="Pháp" Answer="1" />
+  <Question ID="170" Content="Khi đi ô tô đường dài, bạn nên chú ý xoa bóp bắp chân và đùi. Đây có phải là để ngăn chặn?" OptionA="say tàu xe" OptionB="Căng thẳng tâm lý gia tăng" OptionC="làm ngạt thở" OptionD="sưng chân" Answer="4" />
+  <Question ID="171" Content="&quot;Núi&quot; ở Sơn Đông và Sơn Tây có nghĩa là gì?" OptionA="Núi Tài" OptionB="Núi Thái Hành" OptionC="Núi Yimeng" OptionD="Hành Sơn" Answer="2" />
+  <Question ID="172" Content="Đại hội thể thao châu Á lần thứ 11 được tổ chức vào năm 1990 ở thành phố nào?" OptionA="Tokyo" OptionB="Seoul" OptionC="Bắc Kinh" OptionD="bangkok" Answer="3" />
+  <Question ID="173" Content="Võ sĩ nào sau đây là người sáng lập Mizong Quan?" OptionA="Đông Hải Xuyên" OptionB="Trương Trường Hưng" OptionC="Không sợ hãi" OptionD="Lý Tồn Nghĩa" Answer="3" />
+  <Question ID="174" Content="Chu Ân Lai chủ trương học sinh tiểu học và trung học phải hoạt động thể chất bao nhiêu giờ mỗi ngày?" OptionA="nửa giờ" OptionB="một giờ" OptionC="một tiếng rưỡi" OptionD="hai giờ" Answer="2" />
+  <Question ID="175" Content="“Suy nghĩ đêm tĩnh lặng” của Lý Bạch thể hiện nỗi nhớ nhà phải không?" OptionA="Có" OptionB="sai" OptionC="" OptionD="" Answer="1" />
   <Question ID="176" Content="Bài thơ thần 'Nam quốc sơn hà' được xem là bản Tuyên ngôn Độc lập đầu tiên của nước ta vang lên trong cuộc kháng chiến chống quân Tống của ai?" OptionA="Trần Hưng Đạo" OptionB="Lý Thường Kiệt" OptionC="Nguyễn Trãi" OptionD="Quang Trung" Answer="2" />
-  <Question ID="177" Content="“知天命”代指什么年纪？" OptionA="二十岁" OptionB="七十岁" OptionC="三十岁" OptionD="五十岁" Answer="4" />
-  <Question ID="178" Content="你知道曲棍球每半场的时间是多少分钟吗？" OptionA="30" OptionB="35" OptionC="40" OptionD="45" Answer="3" />
+  <Question ID="177" Content="“Biết mệnh” ám chỉ độ tuổi nào?" OptionA="hai mươi tuổi" OptionB="bảy mươi tuổi" OptionC="Ba mươi tuổi" OptionD="năm mươi tuổi" Answer="4" />
+  <Question ID="178" Content="Bạn có biết một hiệp khúc côn cầu kéo dài bao nhiêu phút không?" OptionA="30" OptionB="35" OptionC="40" OptionD="45" Answer="3" />
   <Question ID="179" Content="Phố cổ Hội An với những mái ngói rêu phong và đèn lồng rực rỡ thuộc tỉnh nào của miền Trung?" OptionA="Quảng Nam" OptionB="Quảng Ngãi" OptionC="Bình Định" OptionD="Huế" Answer="1" />
-  <Question ID="180" Content="奥运会上的马拉松比赛的起源与什么有关？" OptionA="游戏" OptionB="战争" OptionC="打赌" OptionD="竞赛" Answer="2" />
-  <Question ID="181" Content="“人不可有傲气,但不可无傲骨”是谁的座右铭？" OptionA="孙中山" OptionB="李大钊" OptionC="徐悲鸿" OptionD="周恩来" Answer="3" />
+  <Question ID="180" Content="Nguồn gốc của cuộc đua marathon Olympic là gì?" OptionA="trò chơi" OptionB="chiến tranh" OptionC="cá cược" OptionD="Cạnh tranh" Answer="2" />
+  <Question ID="181" Content="Phương châm của ai là “Không thể kiêu ngạo nhưng không thể không kiêu ngạo”?" OptionA="Tôn Trung Sơn" OptionB="Lý Đại Chiêu" OptionC="Từ Bắc Hồng" OptionD="Chu Ân Lai" Answer="3" />
   <Question ID="182" Content="Thánh địa Mỹ Sơn - quần thể kiến trúc đền tháp Chăm Pa cổ xưa nằm tại tỉnh nào?" OptionA="Quảng Nam" OptionB="Khánh Hòa" OptionC="Ninh Thuận" OptionD="Bình Thuận" Answer="1" />
   <Question ID="183" Content="Hoàng thành Thăng Long - trung tâm quyền lực chính trị qua nhiều triều đại phong kiến nằm ở đâu?" OptionA="Hà Nội" OptionB="Huế" OptionC="Ninh Bình" OptionD="Thanh Hóa" Answer="1" />
-  <Question ID="184" Content="著有“农村三部曲”的著名作家是？" OptionA="巴金" OptionB="茅盾" OptionC="郭沫若" OptionD="欧阳山" Answer="2" />
-  <Question ID="185" Content="下列哪位文学家没有获得过诺贝尔文学奖？" OptionA="泰戈尔" OptionB="罗曼.罗兰" OptionC="海明威" OptionD="鲁迅" Answer="4" />
-  <Question ID="186" Content="有“二十万行长诗”之称的世界最长的史诗是？" OptionA="《摩诃婆罗多》" OptionB="《罗摩衍那》" OptionC="《荷马史诗》" OptionD="《唐璜》" Answer="1" />
-  <Question ID="187" Content="“天下兴亡,匹夫有责”是哪位思想家的名言？" OptionA="黄宗羲" OptionB="顾炎武" OptionC="王夫之" OptionD="王充" Answer="2" />
+  <Question ID="184" Content="Nhà văn nổi tiếng viết “Bộ ba nông thôn” là ai?" OptionA="Bát Cẩm" OptionB="Mao Đôn" OptionC="Quách Mạt Nhược" OptionD="Âu Dương Sơn" Answer="2" />
+  <Question ID="185" Content="Nhà văn nào sau đây chưa đoạt giải Nobel Văn học?" OptionA="Rabindranath Tagore" OptionB="Romain Rolland" OptionC="Hemingway" OptionD="Lỗ Tấn" Answer="4" />
+  <Question ID="186" Content="Bản anh hùng ca dài nhất thế giới được mệnh danh là “bài thơ dài hai trăm ngàn dòng” là gì?" OptionA="&quot;Mahabharata&quot;" OptionB="Ramayana" OptionC="&quot;Homer&quot;" OptionD="&quot;Don Juan&quot;" Answer="1" />
+  <Question ID="187" Content="“Mọi người đều phải chịu trách nhiệm về sự thăng trầm của thế giới” là câu nói nổi tiếng của nhà tư tưởng nào?" OptionA="Hoàng Tông Hi" OptionB="Cố Diễn Vũ" OptionC="Vương Phúc Chí" OptionD="Vương Xung" Answer="2" />
   <Question ID="188" Content="Không gian văn hóa Cồng chiêng Tây Nguyên của Việt Nam được UNESCO công nhận là gì?" OptionA="Kiệt tác di sản truyền khẩu và phi vật thể của nhân loại" OptionB="Di sản thiên nhiên thế giới" OptionC="Kỳ quan kiến trúc cổ" OptionD="Di sản tư liệu thế giới" Answer="1" />
-  <Question ID="189" Content="莎士比亚四大悲剧中哪部又称“王子复仇记”？" OptionA="《奥赛罗》" OptionB="《哈姆雷特》" OptionC="《麦克白斯》" OptionD="《李尔王》" Answer="2" />
-  <Question ID="190" Content="“红娘”由来是出自下列哪部古典名剧？" OptionA="《琵琶记》" OptionB="《西厢记》" OptionC="《长生殿》" OptionD="《桃花扇》" Answer="2" />
-  <Question ID="191" Content="“琴棋书画”中的“棋”指的是什么？" OptionA="象棋" OptionB="围棋" OptionC="军棋" OptionD="国际象棋" Answer="2" />
-  <Question ID="192" Content="谁是“中山装”的创始人？" OptionA="黄隆生" OptionB="孙中山" OptionC="汪精卫" OptionD="黄兴" Answer="2" />
-  <Question ID="193" Content="《阳关三叠》是什么时候的琴曲？" OptionA="汉代" OptionB="隋唐" OptionC="宋元" OptionD="明清" Answer="2" />
+  <Question ID="189" Content="Bi kịch nào trong bốn bi kịch lớn của Shakespeare còn được gọi là &quot;Sự trả thù của hoàng tử&quot;?" OptionA="&quot;Othello&quot;" OptionB="&quot;Ấp&quot;" OptionC="&quot;Macbeth&quot;" OptionD="&quot;Vua Lear&quot;" Answer="2" />
+  <Question ID="190" Content="&quot;Người mai mối&quot; bắt nguồn từ bộ phim truyền hình cổ điển nào sau đây?" OptionA="&quot;Câu chuyện của Pipa&quot;" OptionB="&quot;Phòng Tây&quot;" OptionC="&quot;Cung điện của sự sống vĩnh cửu&quot;" OptionD="&quot;Quạt hoa đào&quot;" Answer="2" />
+  <Question ID="191" Content="Trong cụm 'cầm, kỳ, thư, họa', 'kỳ' thường chỉ môn cờ nào?" OptionA="Cờ tướng" OptionB="Cờ vây" OptionC="Cờ quân sự" OptionD="Cờ vua" Answer="2" />
+  <Question ID="192" Content="Ai là người sáng lập ra &quot;bộ đồ Mao&quot;?" OptionA="Hoàng Long Thăng" OptionB="Tôn Trung Sơn" OptionC="Vương Tinh Vệ" OptionD="Hoàng Hưng" Answer="2" />
+  <Question ID="193" Content="Nhạc piano &quot;Yangguan Sandie&quot; được sáng tác khi nào?" OptionA="nhà Hán" OptionB="Nhà Tùy và nhà Đường" OptionC="Nhà Tống và nhà Nguyên" OptionD="Triều đại nhà Minh và nhà Thanh" Answer="2" />
   <Question ID="194" Content="Nghệ thuật Đờn ca tài tử là nét văn hóa truyền thống đặc sắc của vùng miền nào tại Việt Nam?" OptionA="Nam Bộ" OptionB="Bắc Bộ" OptionC="Tây Bắc" OptionD="Duyên hải miền Trung" Answer="1" />
-  <Question ID="195" Content="安徒生童话《海的女儿》里，小美人鱼变成人是为了见到谁？" OptionA="渔夫" OptionB="国王" OptionC="皇后" OptionD="王子" Answer="3" />
-  <Question ID="196" Content="世界上最深的湖是哪个？" OptionA="里海" OptionB="贝加尔湖" OptionC="苏必利尔湖" OptionD="" Answer="2" />
-  <Question ID="197" Content="“画龙点睛”的传说中被点睛的龙会怎样？" OptionA="飞走" OptionB="扭动" OptionC="眨眼" OptionD="不动" Answer="1" />
+  <Question ID="195" Content="Trong truyện cổ tích “Con gái của biển cả” của Andersen, Nàng tiên cá biến thành người để gặp ai?" OptionA="ngư dân" OptionB="vua" OptionC="Nữ hoàng" OptionD="hoàng tử" Answer="3" />
+  <Question ID="196" Content="Hồ nào sâu nhất thế giới?" OptionA="biển Caspian" OptionB="hồ baikal" OptionC="hồ cao cấp" OptionD="" Answer="2" />
+  <Question ID="197" Content="Điều gì sẽ xảy ra với con rồng được hoàn thiện trong truyền thuyết?" OptionA="bay đi" OptionB="xoắn" OptionC="chớp mắt" OptionD="Không di chuyển" Answer="1" />
   <Question ID="198" Content="Dân ca Quan họ - làn điệu dân ca mượt mà, sâu lắng gắn liền với vùng đất nào?" OptionA="Bắc Ninh - Bắc Giang (Kinh Bắc)" OptionB="Phú Thọ" OptionC="Hà Tây" OptionD="Nghệ An" Answer="1" />
   <Question ID="199" Content="Vị danh tướng ba lần lãnh đạo quân dân Đại Việt đánh tan quân xâm lược Nguyên Mông hung hãn là ai?" OptionA="Trần Quốc Toản" OptionB="Hưng Đạo Đại Vương Trần Quốc Tuấn" OptionC="Trần Khánh Dư" OptionD="Phạm Ngũ Lão" Answer="2" />
   <Question ID="200" Content="Hát Xoan - nét sinh hoạt văn hóa tín ngưỡng độc đáo của người Việt gắn liền với vùng đất cội nguồn nào?" OptionA="Phú Thọ (Đất Tổ Hùng Vương)" OptionB="Tuyên Quang" OptionC="Yên Bái" OptionD="Vĩnh Phúc" Answer="1" />
-  <Question ID="201" Content="“春风不度玉门关”是谁的诗句？" OptionA="李白" OptionB="杜甫" OptionC="李清照" OptionD="王之涣" Answer="4" />
-  <Question ID="202" Content="最早芭蕾舞出现于哪里？" OptionA="杂技团" OptionB="宫廷" OptionC="学校" OptionD="戏团" Answer="2" />
-  <Question ID="203" Content="哥特式建筑的代表作是哪个？" OptionA="巴黎圣母院" OptionB="圣日维涅大教堂（巴黎万神庙）" OptionC="圣彼得大教堂" OptionD="" Answer="1" />
-  <Question ID="204" Content="小提琴有几根弦？" OptionA="2根" OptionB="3根" OptionC="4根" OptionD="6根" Answer="3" />
-  <Question ID="205" Content="路透社是哪个国家的通讯社？" OptionA="美国" OptionB="英国" OptionC="俄国" OptionD="法国" Answer="2" />
-  <Question ID="206" Content="亚洲首次举办奥运会是哪一届？" OptionA="16届" OptionB="17届" OptionC="18届" OptionD="19届" Answer="3" />
-  <Question ID="207" Content="世界上地势最低的国家是哪个？" OptionA="芬兰" OptionB="冰岛" OptionC="挪威" OptionD="荷兰" Answer="4" />
-  <Question ID="208" Content="陆地水中储量最大的水体是什么？" OptionA="地下水" OptionB="江河水" OptionC="冰川水" OptionD="湖泊水" Answer="3" />
+  <Question ID="201" Content="Bài thơ “Gió xuân không qua Ngọc Môn” của ai?" OptionA="Lý Bạch" OptionB="Đỗ Phủ" OptionC="Lý Thanh Chiêu" OptionD="Vương Chí Hoành" Answer="4" />
+  <Question ID="202" Content="Ballet xuất hiện lần đầu tiên ở đâu?" OptionA="đoàn nhào lộn" OptionB="cung điện" OptionC="trường học" OptionD="đoàn kịch" Answer="2" />
+  <Question ID="203" Content="Công trình tiêu biểu của kiến trúc Gothic là gì?" OptionA="Nhà Thờ Đức Bà Paris" OptionB="Nhà thờ Saint-Gervini (Pantheon, Paris)" OptionC="Vương cung thánh đường Thánh Phêrô" OptionD="" Answer="1" />
+  <Question ID="204" Content="Đàn violin có bao nhiêu dây?" OptionA="2 cây gậy" OptionB="3 rễ" OptionC="4 gậy" OptionD="6 gậy" Answer="3" />
+  <Question ID="205" Content="Reuters là hãng thông tấn của nước nào?" OptionA="Hoa Kỳ" OptionB="Vương quốc Anh" OptionC="Nga" OptionD="Pháp" Answer="2" />
+  <Question ID="206" Content="Thế vận hội Olympic đầu tiên được tổ chức ở châu Á vào thời gian nào?" OptionA="phiên thứ 16" OptionB="Phiên thứ 17" OptionC="phiên thứ 18" OptionD="phiên thứ 19" Answer="3" />
+  <Question ID="207" Content="Quốc gia nào thấp nhất thế giới?" OptionA="Phần Lan" OptionB="Iceland" OptionC="Na Uy" OptionD="Hà Lan" Answer="4" />
+  <Question ID="208" Content="Vùng nước nào có lượng nước lớn nhất trên đất liền?" OptionA="nước ngầm" OptionB="nước sông" OptionC="nước sông băng" OptionD="nước hồ" Answer="3" />
   <Question ID="209" Content="Nhã nhạc cung đình Huế là thể loại âm nhạc cung đình dưới triều đại phong kiến nào ở Việt Nam?" OptionA="Triều Nguyễn" OptionB="Triều Lê" OptionC="Triều Lý" OptionD="Triều Trần" Answer="1" />
-  <Question ID="210" Content="象征主义诗歌的开山鼻祖是谁？" OptionA="荷马" OptionB="莎士比亚" OptionC="福克纳" OptionD="艾略特" Answer="4" />
+  <Question ID="210" Content="Ai là người sáng lập ra thơ tượng trưng?" OptionA="Homer" OptionB="Shakespeare" OptionC="Faulkner" OptionD="Eliot" Answer="4" />
   <Question ID="211" Content="Huyện đảo Lý Sơn nổi tiếng với đặc sản tỏi thơm ngon thuộc tỉnh nào của Việt Nam?" OptionA="Quảng Ngãi" OptionB="Quảng Nam" OptionC="Bình Định" OptionD="Phú Yên" Answer="1" />
-  <Question ID="212" Content="被称为“三苏”的北宋文学家父子中的父亲是哪位？" OptionA="苏洵" OptionB="苏轼" OptionC="苏辙" OptionD="苏舜钦" Answer="1" />
-  <Question ID="213" Content="在江浙一带最流行的地方戏曲是什么？" OptionA="越剧" OptionB="黄梅戏" OptionC="京剧" OptionD="昆曲" Answer="1" />
-  <Question ID="214" Content="泥娃娃“大阿福”的老家是哪里？" OptionA="江苏无锡" OptionB="江西景德镇" OptionC="浙江杭州" OptionD="浙江龙泉" Answer="1" />
-  <Question ID="215" Content="世界最深的洼地在哪里？" OptionA="地中海" OptionB="死海" OptionC="红海" OptionD="黑海" Answer="2" />
+  <Question ID="212" Content="Cha của nhà văn Bắc Tống và con trai ông được gọi là &quot;Tam Túc&quot; là ai?" OptionA="Tô Tấn" OptionB="Tô Thị" OptionC="Tô Chế" OptionD="Tô Thuận Tần" Answer="1" />
+  <Question ID="213" Content="Vở opera địa phương nổi tiếng nhất ở Giang Tô và Chiết Giang là gì?" OptionA="Thiệu Hưng Opera" OptionB="Opera Hoàng Mai" OptionC="Kinh kịch" OptionD="Kun Opera" Answer="1" />
+  <Question ID="214" Content="Quê hương của búp bê đất sét &quot;Da Fu&quot; ở đâu?" OptionA="Vô Tích, Giang Tô" OptionB="Cảnh Đức Trấn, Giang Tây" OptionC="Hàng Châu, Chiết Giang" OptionD="Chiết Giang Long Tuyền" Answer="1" />
+  <Question ID="215" Content="Đâu là nơi trầm cảm sâu sắc nhất thế giới?" OptionA="Địa Trung Hải" OptionB="biển chết" OptionC="biển đỏ" OptionD="biển đen" Answer="2" />
   <Question ID="216" Content="Quần đảo Cát Bà với hàng trăm đảo đá vôi kỳ vĩ nằm trong vịnh Lan Hạ thuộc thành phố nào?" OptionA="Hải Phòng" OptionB="Quảng Ninh" OptionC="Hải Dương" OptionD="Thái Bình" Answer="1" />
-  <Question ID="217" Content="歌剧《茶花女》是谁的作品？" OptionA="威尔第" OptionB="普契尼" OptionC="比才" OptionD="瓦格纳" Answer="1" />
-  <Question ID="218" Content="发生在北京卢沟桥的历史事变名叫？" OptionA="华北事变" OptionB="戊戌政变" OptionC="七七事变" OptionD="皖南事变" Answer="3" />
+  <Question ID="217" Content="Ai đã viết vở opera &quot;La Traviata&quot;?" OptionA="xanh tươi" OptionB="Puccini" OptionC="Bizet" OptionD="Wagner" Answer="1" />
+  <Question ID="218" Content="Tên của sự kiện lịch sử xảy ra ở cầu Marco Polo ở Bắc Kinh là gì?" OptionA="Sự cố Bắc Trung Quốc" OptionB="Cuộc đảo chính năm 1898" OptionC="Sự cố ngày 7 tháng 7" OptionD="Sự cố Wannan" Answer="3" />
   <Question ID="219" Content="Đảo Côn Đảo - nơi ghi dấu lịch sử đấu tranh kiên cường của các chiến sĩ cách mạng thuộc tỉnh nào?" OptionA="Bà Rịa - Vũng Tàu" OptionB="Bình Thuận" OptionC="Bến Tre" OptionD="Trà Vinh" Answer="1" />
-  <Question ID="220" Content="以下哪一个是联合国安理会常任理事国之一？" OptionA="澳大利亚" OptionB="德国" OptionC="意大利" OptionD="法国" Answer="4" />
-  <Question ID="221" Content="钻石最大的产出国是哪里？" OptionA="南非" OptionB="巴西" OptionC="扎伊尔" OptionD="古巴" Answer="1" />
-  <Question ID="222" Content="在古希腊神话中，爱与美的女神叫做什么？" OptionA="缪斯" OptionB="赫拉" OptionC="雅典娜" OptionD="阿芙洛狄特" Answer="4" />
-  <Question ID="223" Content="称为近代科学之父的是谁?" OptionA="伽利略" OptionB="哥白尼" OptionC="亚里士多德" OptionD="牛顿" Answer="1" />
-  <Question ID="224" Content="甘肃、青海一带的山歌在当地叫什么？" OptionA="花儿" OptionB="信天游" OptionC="对花" OptionD="" Answer="1" />
-  <Question ID="225" Content="扑克牌是根据历法原理制成的，其中大小王分别代表什么？" OptionA="国王、王后" OptionB="白天、黑夜" OptionC="太阳、月亮" OptionD="春夏、秋冬" Answer="3" />
+  <Question ID="220" Content="Người nào sau đây là một trong những thành viên thường trực của Hội đồng Bảo an Liên hợp quốc?" OptionA="Úc" OptionB="nước Đức" OptionC="Ý" OptionD="Pháp" Answer="4" />
+  <Question ID="221" Content="Quốc gia sản xuất kim cương lớn nhất là gì?" OptionA="Nam Phi" OptionB="Brazil" OptionC="zaire" OptionD="cuba" Answer="1" />
+  <Question ID="222" Content="Trong thần thoại Hy Lạp cổ đại, nữ thần tình yêu và sắc đẹp được gọi là gì?" OptionA="nàng thơ" OptionB="Hera" OptionC="athena" OptionD="Aphrodite" Answer="4" />
+  <Question ID="223" Content="Ai được gọi là cha đẻ của khoa học hiện đại?" OptionA="Galileo" OptionB="Copernicus" OptionC="Aristote" OptionD="newton" Answer="1" />
+  <Question ID="224" Content="Các bài hát dân gian địa phương ở Cam Túc và Thanh Hải được gọi là gì?" OptionA="hoa" OptionB="xintianyou" OptionC="cặp hoa" OptionD="" Answer="1" />
+  <Question ID="225" Content="Việc đánh bài được thực hiện theo nguyên tắc lịch. Vua lớn và vua nhỏ tượng trưng cho điều gì?" OptionA="vua, hoàng hậu" OptionB="ngày và đêm" OptionC="mặt trời, mặt trăng" OptionD="Mùa xuân, mùa hè, mùa thu và mùa đông" Answer="3" />
   <Question ID="226" Content="Cây cầu dây văng đầu tiên được xây dựng tại Việt Nam bắc qua sông Tiền là cầu nào?" OptionA="Cầu Mỹ Thuận" OptionB="Cầu Cần Thơ" OptionC="Cầu Rạch Miễu" OptionD="Cầu Bãi Cháy" Answer="1" />
-  <Question ID="227" Content="战国时，“纸上谈兵”招致兵败的赵国将领是谁？" OptionA="赵奢" OptionB="赵构" OptionC="赵括" OptionD="赵盾" Answer="3" />
-  <Question ID="228" Content="“世界足球之王”贝利的球衣号为多少？" OptionA="7号" OptionB="10号" OptionC="12号" OptionD="23号" Answer="2" />
+  <Question ID="227" Content="Thời Chiến Quốc, tướng nước Triệu đã dẫn đến thất bại bằng cách “nói chiến tranh trên giấy” là ai?" OptionA="Triệu Xá" OptionB="Triệu Câu" OptionC="Triệu Quốc" OptionD="Triệu Đôn" Answer="3" />
+  <Question ID="228" Content="Số áo của &quot;Vua bóng đá thế giới&quot; Pele là bao nhiêu?" OptionA="số 7" OptionB="Số 10" OptionC="Số 12" OptionD="Số 23" Answer="2" />
   <Question ID="229" Content="Đầm phá Tam Giang - hệ thống đầm phá nước lợ lớn nhất Đông Nam Á thuộc tỉnh nào?" OptionA="Thừa Thiên Huế" OptionB="Quảng Trị" OptionC="Quảng Bình" OptionD="Đà Nẵng" Answer="1" />
-  <Question ID="230" Content="谁发现了白光是七色光组成的？" OptionA="爱因斯坦" OptionB="牛顿" OptionC="阿基米德" OptionD="爱迪生" Answer="2" />
+  <Question ID="230" Content="Ai phát hiện ra rằng ánh sáng trắng bao gồm bảy màu ánh sáng?" OptionA="Einstein" OptionB="newton" OptionC="Archimedes" OptionD="Edison" Answer="2" />
   <Question ID="231" Content="Mùa lúa chín vàng trên những thửa ruộng bậc thang kỳ vĩ ở Mù Cang Chải thuộc tỉnh nào?" OptionA="Yên Bái" OptionB="Lào Cai" OptionC="Sơn La" OptionD="Hà Giang" Answer="1" />
-  <Question ID="232" Content="世界上最深的海沟位于哪里？" OptionA="大西洋" OptionB="太平洋" OptionC="印度洋" OptionD="北冰洋" Answer="2" />
+  <Question ID="232" Content="Rãnh sâu nhất thế giới ở đâu?" OptionA="Đại Tây Dương" OptionB="Thái Bình Dương" OptionC="ấn độ dương" OptionD="Bắc Băng Dương" Answer="2" />
   <Question ID="233" Content="Chợ nổi Cái Răng - nét văn hóa mua bán trên sông nước độc đáo thuộc thành phố nào?" OptionA="Cần Thơ" OptionB="An Giang" OptionC="Tiền Giang" OptionD="Vĩnh Long" Answer="1" />
-  <Question ID="234" Content="自然界已知的最硬物质是什么？" OptionA="金刚石" OptionB="石墨" OptionC="锰" OptionD="钛" Answer="1" />
-  <Question ID="235" Content="下列三种动物中谁的颈椎数最多？" OptionA="长颈鹿" OptionB="棕熊" OptionC="狗" OptionD="一样多" Answer="4" />
+  <Question ID="234" Content="Chất cứng nhất được biết đến trong tự nhiên là gì?" OptionA="kim cương" OptionB="than chì" OptionC="Mangan" OptionD="titan" Answer="1" />
+  <Question ID="235" Content="Động vật nào sau đây có nhiều đốt sống cổ nhất?" OptionA="hươu cao cổ" OptionB="gấu nâu" OptionC="con chó" OptionD="Càng nhiều" Answer="4" />
   <Question ID="236" Content="Cánh đồng muối Sa Huỳnh nổi tiếng với hạt muối trắng trong nằm ở tỉnh nào?" OptionA="Quảng Ngãi" OptionB="Khánh Hòa" OptionC="Bình Thuận" OptionD="Ninh Thuận" Answer="1" />
-  <Question ID="237" Content="千岛湖的蜜山是以下哪个俗语故事的发生地？" OptionA="七仙女和董永" OptionB="三个和尚没水吃" OptionC="阳春白雪" OptionD="" Answer="1" />
-  <Question ID="238" Content="猕猴桃属于什么种类水果？" OptionA="仁果类" OptionB="核果类" OptionC="浆果类" OptionD="" Answer="3" />
-  <Question ID="239" Content="海明威没写过什么" OptionA="《太阳照样升起》" OptionB="《老人与海》" OptionC="《乞力马扎罗的雪》 " OptionD="《百年孤独》" Answer="4" />
-  <Question ID="240" Content="《奥赛罗》出自谁手？" OptionA="奥斯丁" OptionB="莎士比亚" OptionC="雨果" OptionD="莫泊桑" Answer="2" />
-  <Question ID="241" Content="西洋木管乐器中的“巴松”又称为什么？" OptionA="大管" OptionB="短笛" OptionC="长笛" OptionD="双簧管" Answer="1" />
-  <Question ID="242" Content="花样游泳首次作为比赛项目进入奥运会是在哪一年？" OptionA="1956年" OptionB="1958年" OptionC="1984年" OptionD="1988年" Answer="3" />
-  <Question ID="243" Content="世界上刮风最多的地方是哪里？" OptionA="日本" OptionB="美国" OptionC="印度" OptionD="南极洲" Answer="4" />
-  <Question ID="244" Content="贮存土豆时应放在哪里？" OptionA="避光处" OptionB="光照处" OptionC="任何地方" OptionD="" Answer="1" />
-  <Question ID="245" Content="印象派音乐的代表人物是谁？" OptionA="柴可夫斯基" OptionB="德彪西" OptionC="利斯特" OptionD="门德尔松" Answer="2" />
-  <Question ID="246" Content="血液占成人体重的多少？" OptionA="5-6% " OptionB="7-8% " OptionC="9-10%" OptionD="11-12%" Answer="2" />
-  <Question ID="247" Content="香水中含有什么物质对人体的皮肤有害？" OptionA="铁" OptionB="锌" OptionC="硅" OptionD="铜" Answer="4" />
-  <Question ID="248" Content="被称为“乐圣”的外国音乐家是哪位？" OptionA="巴赫" OptionB="莫木扎特" OptionC="海顿" OptionD="贝多芬" Answer="4" />
-  <Question ID="249" Content="《藤王阁序》的作者是谁？" OptionA="卢照邻" OptionB="骆宾王" OptionC="杨炯" OptionD="王勃" Answer="4" />
-  <Question ID="250" Content="“碧云天，黄叶地，北雁南飞”语出哪里？" OptionA="《墙头马上》" OptionB="《窦娥冤》" OptionC="《西厢记》" OptionD="《牡丹亭》" Answer="3" />
-  <Question ID="251" Content="以下哪一位曾被称为“药王”？" OptionA="孙思邈" OptionB="张仲景" OptionC="李时珍" OptionD="扁鹊" Answer="1" />
-  <Question ID="252" Content="《阿里山的姑娘》是哪个少数民族的歌曲？" OptionA="苗族" OptionB="彝族" OptionC="高山族" OptionD="黎族" Answer="3" />
-  <Question ID="253" Content="欧洲第一个使用印刷机的民族是哪个？" OptionA="爱尔兰人" OptionB="冰岛人" OptionC="丹麦人" OptionD="意大利人" Answer="2" />
-  <Question ID="254" Content="国际奥林匹克集邮联合会在哪一国家成立？" OptionA="瑞士" OptionB="希腊" OptionC="西班牙" OptionD="美国" Answer="1" />
-  <Question ID="255" Content="蝴蝶靠什么发现花蜜？" OptionA="眼看" OptionB="前足沾" OptionC="嗅觉闻" OptionD="嘴尝" Answer="2" />
-  <Question ID="256" Content="正规围棋比赛的棋盘大小是多少？" OptionA="13乘13" OptionB="15乘15" OptionC="19乘19" OptionD="21乘21" Answer="3" />
-  <Question ID="257" Content="《春秋》是按什么记事的？" OptionA="国" OptionB="事件" OptionC="人物" OptionD="年" Answer="4" />
-  <Question ID="258" Content="西游记中去西天取经的“唐三藏”的真名是什么？" OptionA="玄慈" OptionB="玄明" OptionC="唐僧" OptionD="玄奘" Answer="4" />
-  <Question ID="259" Content="举重比赛中，最重的杠铃片是什么颜色的？" OptionA="蓝色" OptionB="绿色" OptionC="红色" OptionD="黄色" Answer="2" />
+  <Question ID="237" Content="Núi Mật ở hồ Thiên Đảo là nơi diễn ra câu chuyện tục ngữ nào sau đây?" OptionA="Bảy nàng tiên và Dong Yong" OptionB="Ba nhà sư không có nước để ăn" OptionC="Mùa xuân và tuyết" OptionD="" Answer="1" />
+  <Question ID="238" Content="Kiwi thuộc loại quả nào?" OptionA="Quả lựu" OptionB="Quả đá" OptionC="Quả mọng" OptionD="" Answer="3" />
+  <Question ID="239" Content="Hemingway không viết gì cả" OptionA="&quot;Mặt trời cũng mọc&quot;" OptionB="&quot;Ông già và biển cả&quot;" OptionC="&quot;Tuyết ở Kilimanjaro&quot;" OptionD="&quot;Trăm năm cô đơn&quot;" Answer="4" />
+  <Question ID="240" Content="Ai đã viết &quot;Othello&quot;?" OptionA="Austin" OptionB="Shakespeare" OptionC="Hugo" OptionD="Maupassant" Answer="2" />
+  <Question ID="241" Content="“bassoon” trong nhạc cụ hơi gỗ phương Tây còn được gọi là gì?" OptionA="Ông chủ" OptionB="piccolo" OptionC="sáo" OptionD="kèn ô-boa" Answer="1" />
+  <Question ID="242" Content="Bơi đồng bộ lần đầu tiên được đưa vào Thế vận hội như một sự kiện vào năm nào?" OptionA="1956" OptionB="1958" OptionC="1984" OptionD="1988" Answer="3" />
+  <Question ID="243" Content="Nơi nào nhiều gió nhất trên thế giới?" OptionA="Nhật Bản" OptionB="Hoa Kỳ" OptionC="Ấn Độ" OptionD="Nam Cực" Answer="4" />
+  <Question ID="244" Content="Nên đặt khoai tây ở đâu khi bảo quản?" OptionA="Nơi tối tăm" OptionB="Nơi có ánh sáng" OptionC="bất cứ nơi nào" OptionD="" Answer="1" />
+  <Question ID="245" Content="Ai là nhân vật tiêu biểu của dòng nhạc Ấn tượng?" OptionA="Tchaikovsky" OptionB="Debussy" OptionC="Người nghe" OptionD="Mendelssohn" Answer="2" />
+  <Question ID="246" Content="Máu chiếm bao nhiêu trọng lượng cơ thể của người trưởng thành?" OptionA="5-6% " OptionB="7-8% " OptionC="9-10%" OptionD="11-12%" Answer="2" />
+  <Question ID="247" Content="Những chất nào trong nước hoa có hại cho da người?" OptionA="Sắt" OptionB="kẽm" OptionC="Silicon" OptionD="đồng" Answer="4" />
+  <Question ID="248" Content="Nhạc sĩ nước ngoài được mệnh danh là “Thánh âm nhạc” là ai?" OptionA="Bạch" OptionB="momuzat" OptionC="Haydn" OptionD="Beethoven" Answer="4" />
+  <Question ID="249" Content="Tác giả cuốn &quot;Lời nói đầu của Tengwang Pavilion&quot; là ai?" OptionA="Lục Triệu Lâm" OptionB="Vua La Bân" OptionC="Yang Jiong" OptionD="Vương Bá" Answer="4" />
+  <Question ID="250" Content="Câu nói “trời xanh, lá vàng dưới đất, đàn ngỗng bay từ bắc vào nam” bắt nguồn từ đâu?" OptionA="&quot;Ngay trên tường&quot;" OptionB="&quot;Sự bất công của Dou E&quot;" OptionC="&quot;Phòng Tây&quot;" OptionD="&quot;Gian hoa mẫu đơn&quot;" Answer="3" />
+  <Question ID="251" Content="Vị nào sau đây từng được mệnh danh là “Vua Y Học”?" OptionA="Tôn Tư Miêu" OptionB="Trương Trung Kính" OptionC="Lý Thời Trân" OptionD="Biển Quế" Answer="1" />
+  <Question ID="252" Content="&quot;Cô gái đến từ Alishan&quot; là bài hát của dân tộc thiểu số nào?" OptionA="Miêu" OptionB="Quốc tịch Yi" OptionC="Bộ tộc Cao Sơn" OptionD="quốc tịch Lý" Answer="3" />
+  <Question ID="253" Content="Quốc gia nào đầu tiên ở Châu Âu sử dụng máy in?" OptionA="người Ailen" OptionB="người Iceland" OptionC="tiếng Đan Mạch" OptionD="người Ý" Answer="2" />
+  <Question ID="254" Content="Liên đoàn tem Olympic quốc tế được thành lập ở nước nào?" OptionA="Thụy Sĩ" OptionB="Hy Lạp" OptionC="Tây Ban Nha" OptionD="Hoa Kỳ" Answer="1" />
+  <Question ID="255" Content="Bướm tìm mật hoa bằng cách nào?" OptionA="nhìn thấy" OptionB="Nhúng bàn chân trước" OptionC="mùi mùi" OptionD="nếm trong miệng" Answer="2" />
+  <Question ID="256" Content="Kích thước bàn cờ của một trò chơi cờ vây thông thường là bao nhiêu?" OptionA="13 nhân 13" OptionB="15 nhân 15" OptionC="19 nhân 19" OptionD="21 nhân 21" Answer="3" />
+  <Question ID="257" Content="“Xuân Thu” ghi lại sự kiện như thế nào?" OptionA="đất nước" OptionB="sự kiện" OptionC="nhân vật" OptionD="năm" Answer="4" />
+  <Question ID="258" Content="Tên thật của &quot;Tang Sanzang&quot; sang Tây học kinh Phật trong Tây Du Ký là gì?" OptionA="xuanci" OptionB="Xuân Minh" OptionC="Đường Tăng" OptionD="Huyền Trang" Answer="4" />
+  <Question ID="259" Content="Quả tạ nặng nhất trong một cuộc thi cử tạ có màu gì?" OptionA="màu xanh" OptionB="màu xanh lá cây" OptionC="màu đỏ" OptionD="màu vàng" Answer="2" />
   <Question ID="260" Content="Nơi nào trên Trái Đất từng ghi nhận nhiệt độ tự nhiên cao kỷ lục lên tới 56.7°C?" OptionA="Thung lũng Chết (Death Valley, Mỹ)" OptionB="Sa mạc Sahara" OptionC="Cao nguyên Tây Tạng" OptionD="Rừng rậm nhiệt đới Amazon" Answer="1" />
-  <Question ID="261" Content="苏伊士运河属于哪个国家？" OptionA="以色列" OptionB="巴勒斯坦" OptionC="约旦" OptionD="埃及" Answer="4" />
-  <Question ID="262" Content="《本草纲目》的作者是谁？" OptionA="孙思邈" OptionB="李时珍" OptionC="" OptionD="" Answer="2" />
-  <Question ID="263" Content="热带鱼一般生活在哪里？" OptionA="咸水中" OptionB="淡水中" OptionC="" OptionD="" Answer="2" />
-  <Question ID="264" Content="世界上最长的山脉是哪个？" OptionA="比利牛斯山" OptionB="喜马拉雅山" OptionC="安第斯山" OptionD="乞力马扎罗山" Answer="3" />
-  <Question ID="265" Content="有记录的世界上飞翔距离最远的是什么鸟？" OptionA="印度天鹅" OptionB="波罗的海鱼鸥" OptionC="北极燕鸥" OptionD="" Answer="3" />
-  <Question ID="266" Content="“六一居士”是谁的别号？" OptionA="唐伯虎" OptionB="欧阳修" OptionC="辛弃疾" OptionD="柳亚子" Answer="2" />
-  <Question ID="267" Content="蒙古首都乌兰巴托的意思是什么？" OptionA="繁荣的城市" OptionB="没有水的城市" OptionC="红色英雄" OptionD="时尚之都" Answer="3" />
-  <Question ID="268" Content="生长发育最快的时期是什么时候？" OptionA="新生儿期" OptionB="婴儿期" OptionC="幼儿期" OptionD="青少年期" Answer="2" />
+  <Question ID="261" Content="Kênh đào Suez thuộc về nước nào?" OptionA="Israel" OptionB="xứ Palestin" OptionC="Jordan" OptionD="Ai Cập" Answer="4" />
+  <Question ID="262" Content="Ai là tác giả cuốn &quot;Bản tóm tắt dược liệu&quot;?" OptionA="Tôn Tư Miêu" OptionB="Lý Thời Trân" OptionC="" OptionD="" Answer="2" />
+  <Question ID="263" Content="Cá nhiệt đới thường sống ở đâu?" OptionA="trong nước muối" OptionB="trong nước ngọt" OptionC="" OptionD="" Answer="2" />
+  <Question ID="264" Content="Dãy núi dài nhất thế giới là gì?" OptionA="pyrenees" OptionB="dãy Himalaya" OptionC="Andes" OptionD="Kilimanjaro" Answer="3" />
+  <Question ID="265" Content="Loài chim nào có chuyến bay dài nhất được ghi nhận trên thế giới?" OptionA="thiên nga Ấn Độ" OptionB="Mòng biển cá Baltic" OptionC="nhạn Bắc Cực" OptionD="" Answer="3" />
+  <Question ID="266" Content="Biệt danh của ai là &quot;Jiushi Liuyi&quot;?" OptionA="Đường Bá Hổ" OptionB="Âu Dương Tú" OptionC="Xin Qiji" OptionD="Lưu Nha Tử" Answer="2" />
+  <Question ID="267" Content="Ulaanbaatar, thủ đô của Mông Cổ, có ý nghĩa gì?" OptionA="thành phố thịnh vượng" OptionB="thành phố không có nước" OptionC="anh hùng đỏ" OptionD="kinh đô thời trang" Answer="3" />
+  <Question ID="268" Content="Thời kỳ tăng trưởng và phát triển nhanh nhất là khi nào?" OptionA="thời kỳ sơ sinh" OptionB="thời thơ ấu" OptionC="Tuổi thơ ấu thơ" OptionD="tuổi thiếu niên" Answer="2" />
   <Question ID="269" Content="Hồ Ba Hầm, Động Thiên Cung, Hang Đầu Gỗ là những điểm tham quan nổi tiếng tại thắng cảnh nào?" OptionA="Vịnh Hạ Long" OptionB="Tràng An" OptionC="Phong Nha - Kẻ Bàng" OptionD="Ba Bể" Answer="1" />
-  <Question ID="270" Content="《义勇军进行曲》是哪一位作曲家所作的抗日歌曲？" OptionA="冼星海" OptionB="贺绿汀" OptionC="聂耳" OptionD="麦新" Answer="3" />
-  <Question ID="271" Content="反映波兰作曲家肖邦生平的美国影片是哪部？" OptionA="《翠堤春晓》" OptionB="《一曲难忘》" OptionC="《音乐之声》" OptionD="《雨中曲》" Answer="2" />
-  <Question ID="272" Content="下面哪一种熨烫衣服的方法是不正确的？" OptionA="熨之前在衣服上喷一些水" OptionB="尽可能长时间地熨" OptionC="掌握合适的温度" OptionD="在衣服和熨斗之间垫一块湿布" Answer="2" />
-  <Question ID="273" Content="你知道钨丝在加热的时候表面温度可以达到多少吗？" OptionA="180" OptionB="200" OptionC="500" OptionD="2000" Answer="4" />
-  <Question ID="274" Content="你知道玻璃杯一般是用什么制成的吗？" OptionA="石英砂" OptionB="聚丙烯" OptionC="聚乙烯" OptionD="" Answer="1" />
-  <Question ID="275" Content="火车票不仅是上车的凭证，也是一张什么单？" OptionA="税" OptionB="汇款" OptionC="保险" OptionD="发票" Answer="3" />
-  <Question ID="276" Content="刹车时人往前倾是因为什么的作用？" OptionA="重力" OptionB="惯性" OptionC="吸引力" OptionD="浮力" Answer="2" />
-  <Question ID="277" Content="地球对周围的物体产生强大的什么力？" OptionA="吸引力" OptionB="重力" OptionC="浮力" OptionD="压力" Answer="1" />
-  <Question ID="278" Content="18世纪首先探询新航路的是西班牙和哪个国家？" OptionA="葡萄牙" OptionB="土耳其" OptionC="菲律宾" OptionD="法国" Answer="1" />
+  <Question ID="270" Content="“Hành khúc tình nguyện” là một bài hát chống Nhật của nhạc sĩ nào?" OptionA="Tây An Tinh Hải" OptionB="Anh Luting" OptionC="Nhiếp Nhi" OptionD="Maixin" Answer="3" />
+  <Question ID="271" Content="Bộ phim Mỹ hay nhất về cuộc đời của nhà soạn nhạc người Ba Lan Chopin là gì?" OptionA="“Bình minh mùa xuân trên bờ kè xanh”" OptionB="&quot;Một bài hát khó quên&quot;" OptionC="&quot;Âm thanh của âm nhạc&quot;" OptionD="&quot;Hát trong mưa&quot;" Answer="2" />
+  <Question ID="272" Content="Cách ủi quần áo nào sau đây là sai?" OptionA="Xịt một ít nước lên quần áo trước khi ủi" OptionB="sắt càng lâu càng tốt" OptionC="Nhận nhiệt độ phù hợp" OptionD="Đặt một miếng vải ẩm giữa quần áo và bàn ủi" Answer="2" />
+  <Question ID="273" Content="Bạn có biết nhiệt độ bề mặt của dây vonfram có thể đạt tới bao nhiêu khi được nung nóng không?" OptionA="180" OptionB="200" OptionC="500" OptionD="2000" Answer="4" />
+  <Question ID="274" Content="Bạn có biết kính thường được làm bằng gì không?" OptionA="cát thạch anh" OptionB="polypropylen" OptionC="polyetylen" OptionD="" Answer="1" />
+  <Question ID="275" Content="Vé tàu không chỉ là voucher lên tàu mà còn là loại vé gì?" OptionA="thuế" OptionB="chuyển tiền" OptionC="bảo hiểm" OptionD="hóa đơn" Answer="3" />
+  <Question ID="276" Content="Tại sao một người nghiêng về phía trước khi phanh?" OptionA="Trọng lực" OptionB="quán tính" OptionC="sự hấp dẫn" OptionD="sức nổi" Answer="2" />
+  <Question ID="277" Content="Trái đất tác dụng lực nào lên các vật xung quanh?" OptionA="sự hấp dẫn" OptionB="Trọng lực" OptionC="sức nổi" OptionD="áp lực" Answer="1" />
+  <Question ID="278" Content="Tây Ban Nha và quốc gia nào đầu tiên khám phá các tuyến đường vận chuyển mới vào thế kỷ 18?" OptionA="Bồ Đào Nha" OptionB="gà tây" OptionC="Philippin" OptionD="Pháp" Answer="1" />
   <Question ID="279" Content="Vua Đinh Tiên Hoàng (Đinh Bộ Lĩnh) thời niên thiếu gắn liền với trò chơi dân gian nổi tiếng nào cùng lũ trẻ chăn trâu?" OptionA="Cờ tướng" OptionB="Tập trận cờ lau" OptionC="Kéo co" OptionD="Đá cầu" Answer="2" />
-  <Question ID="280" Content="是谁首先发现太阳是太阳系的中心？" OptionA="哥伦布" OptionB="哥白尼" OptionC="伽利略" OptionD="马克思" Answer="3" />
-  <Question ID="281" Content="下列哪个国家属于内陆国？" OptionA="法国" OptionB="英国" OptionC="瑞士" OptionD="印度" Answer="3" />
-  <Question ID="282" Content="地跨寒温热三带的大洲是哪个" OptionA="大洋洲" OptionB="南美洲" OptionC="亚洲" OptionD="南极洲" Answer="3" />
-  <Question ID="283" Content="香港作家金庸的《笑傲江湖》是什么类型的小说？" OptionA="武侠" OptionB="言情" OptionC="神魔" OptionD="科幻" Answer="1" />
-  <Question ID="284" Content="从生活的时间来看，李白是一位什么时期的诗人呢？" OptionA="初唐" OptionB="盛唐" OptionC="晚唐" OptionD="" Answer="2" />
-  <Question ID="285" Content="你知道谁是希腊的“喜剧之父”吗？" OptionA="阿里斯托芬" OptionB="埃斯库罗斯" OptionC="亚里士多德" OptionD="柏拉图" Answer="1" />
-  <Question ID="286" Content="唐代有一句诗“大珠小珠落玉盘”，描写的乐器是哪个呢？" OptionA="古筝" OptionB="琵琶" OptionC="二胡" OptionD="竖笛" Answer="2" />
-  <Question ID="287" Content="汽车在爬坡的时候开得很慢，是因为受到什么的影响呢？" OptionA="重力" OptionB="浮力" OptionC="压力" OptionD="地球引力" Answer="4" />
-  <Question ID="288" Content="高空中空气的流动速度是怎样？" OptionA="特别快" OptionB="特别慢" OptionC="和低处一样快" OptionD="不流动" Answer="1" />
-  <Question ID="289" Content="火车进站以后，检车工叔叔拿着锤子在车下敲打，是为什么？" OptionA="从声音中判断哪儿有毛病" OptionB="偷东西" OptionC="检查锤子的质量" OptionD="" Answer="1" />
-  <Question ID="290" Content="“人有悲欢离合，月有阴晴圆缺”这句古诗中包含的是什么天文知识呢？" OptionA="天狗吃月亮" OptionB="潮汐现象" OptionC="月相的变化" OptionD="" Answer="3" />
-  <Question ID="291" Content="我们看到太阳东升西落原因是地球在自转，你知道地球自转的方向吗？" OptionA="自东向西" OptionB="自西向东" OptionC="自北向南" OptionD="自南向北" Answer="2" />
-  <Question ID="292" Content="阴雨天气时，我们看不到太阳，原因是什么呢？" OptionA="云层挡住了太阳" OptionB="大气层挡住了太阳" OptionC="月亮挡住了太阳" OptionD="" Answer="1" />
+  <Question ID="280" Content="Ai là người đầu tiên phát hiện ra rằng mặt trời là trung tâm của hệ mặt trời?" OptionA="columbus" OptionB="Copernicus" OptionC="Galileo" OptionD="Marx" Answer="3" />
+  <Question ID="281" Content="Quốc gia nào sau đây không có biển?" OptionA="Pháp" OptionB="Vương quốc Anh" OptionC="Thụy Sĩ" OptionD="Ấn Độ" Answer="3" />
+  <Question ID="282" Content="Châu lục nào trải dài ba vùng lạnh và ấm?" OptionA="Châu Đại Dương" OptionB="Nam Mỹ" OptionC="Châu Á" OptionD="Nam Cực" Answer="3" />
+  <Question ID="283" Content="Cuốn tiểu thuyết &quot;The Swordsman&quot; của nhà văn Hồng Kông Jin Yong là thể loại tiểu thuyết gì?" OptionA="võ thuật" OptionB="lãng mạn" OptionC="thần và ác quỷ" OptionD="khoa học viễn tưởng" Answer="1" />
+  <Question ID="284" Content="Xét từ thời điểm ông sống, Lý Bạch là nhà thơ vào thời kỳ nào?" OptionA="Đầu thời nhà Đường" OptionB="nhà Đường thịnh vượng" OptionC="Hậu Đường" OptionD="" Answer="2" />
+  <Question ID="285" Content="Bạn có biết &quot;Cha đẻ của hài kịch&quot; Hy Lạp là ai không?" OptionA="Aristophanes" OptionB="Aeschylus" OptionC="Aristote" OptionD="Plato" Answer="1" />
+  <Question ID="286" Content="Có một bài thơ từ thời nhà Đường: “Hạt lớn và hạt nhỏ rơi trên đĩa ngọc”. Nhạc cụ nào được miêu tả?" OptionA="đàn tranh" OptionB="Pipa" OptionC="đàn nhị" OptionD="máy ghi âm" Answer="2" />
+  <Question ID="287" Content="Xe chạy rất chậm khi leo dốc. Ảnh hưởng là gì?" OptionA="Trọng lực" OptionB="sức nổi" OptionC="áp lực" OptionD="Lực hấp dẫn của trái đất" Answer="4" />
+  <Question ID="288" Content="Tốc độ của không khí bay cao trên bầu trời là bao nhiêu?" OptionA="Rất nhanh" OptionB="Cực kỳ chậm" OptionC="nhanh như thấp" OptionD="Không chảy" Answer="1" />
+  <Question ID="289" Content="Sau khi tàu vào ga, chú kiểm tra tàu đã dùng búa đập vào gầm tàu. Tại sao?" OptionA="Xác định vấn đề với âm thanh" OptionB="ăn trộm cái gì đó" OptionC="Kiểm tra chất lượng của búa" OptionD="" Answer="1" />
+  <Question ID="290" Content="Những kiến ​​thức thiên văn nào hàm chứa trong bài thơ cổ này: “Con người có niềm vui nỗi buồn, trăng khuyết”." OptionA="Tengu ăn mặt trăng" OptionB="hiện tượng thủy triều" OptionC="những thay đổi trong giai đoạn mặt trăng" OptionD="" Answer="3" />
+  <Question ID="291" Content="Chúng ta thấy mặt trời mọc ở hướng Đông và lặn ở hướng Tây vì trái đất đang quay. Bạn có biết chiều quay của trái đất không?" OptionA="từ đông sang tây" OptionB="từ tây sang đông" OptionC="từ bắc tới nam" OptionD="từ nam ra bắc" Answer="2" />
+  <Question ID="292" Content="Trong thời tiết mưa, chúng ta không thể nhìn thấy mặt trời. Lý do là gì?" OptionA="Mây che khuất mặt trời" OptionB="Khí quyển che khuất mặt trời" OptionC="Mặt trăng che khuất mặt trời" OptionD="" Answer="1" />
   <Question ID="293" Content="Quốc kỳ của nước Cộng hòa Xã hội Chủ nghĩa Việt Nam có hình dáng và màu sắc như thế nào?" OptionA="Nền đỏ, ở giữa có ngôi sao vàng năm cánh" OptionB="Nền xanh, ở giữa có ngôi sao trắng" OptionC="Nền đỏ, ba ngôi sao vàng" OptionD="Nền vàng, sọc đỏ" Answer="1" />
   <Question ID="294" Content="Quốc ca của nước Việt Nam là bài hát nào do nhạc sĩ Văn Cao sáng tác?" OptionA="Tiến quân ca" OptionB="Giai điệu Tổ quốc" OptionC="Lên đàng" OptionD="Hát vang lý tưởng thanh niên" Answer="1" />
   <Question ID="295" Content="Bác Hồ đọc bản Tuyên ngôn Độc lập khai sinh nước Việt Nam Dân chủ Cộng hòa vào ngày tháng năm nào?" OptionA="Ngày 2 tháng 9 năm 1945" OptionB="Ngày 19 tháng 8 năm 1945" OptionC="Ngày 30 tháng 4 năm 1975" OptionD="Ngày 1 tháng 1 năm 1945" Answer="1" />
-  <Question ID="296" Content="天亮时，东方地平线上有时会看到启明星，它是哪一颗呢？" OptionA="水星" OptionB="金星" OptionC="土星" OptionD="木星" Answer="2" />
-  <Question ID="297" Content="在晴朗的夜晚，有一颗星星永远会出现在北方的天空，这颗星是？" OptionA="北极星" OptionB="北斗星" OptionC="牛郎星" OptionD="织女星" Answer="1" />
-  <Question ID="298" Content="“床前明月光，疑是地上霜。举头望明月，低头思故乡。” 这首诗是谁写的？" OptionA="白居易" OptionB="杜甫" OptionC="辛弃疾" OptionD="李白" Answer="4" />
+  <Question ID="296" Content="Vào lúc bình minh, đôi khi người ta nhìn thấy sao mai ở đường chân trời phía đông. Đó là ngôi sao nào?" OptionA="Thủy ngân" OptionB="Sao Kim" OptionC="sao Thổ" OptionD="Sao Mộc" Answer="2" />
+  <Question ID="297" Content="Vào những đêm quang đãng, có một ngôi sao luôn xuất hiện trên bầu trời phía Bắc. Ngôi sao này là ai?" OptionA="sao bắc cực" OptionB="Bắc Đẩu" OptionC="bàn thờ" OptionD="Vega" Answer="1" />
+  <Question ID="298" Content="“Trước giường có ánh trăng sáng, nghi ngờ trên mặt đất có sương giá, ngẩng đầu nhìn trăng sáng cúi đầu nghĩ về quê hương.” Ai đã viết bài thơ này?" OptionA="Bạch Cư Dị" OptionB="Đỗ Phủ" OptionC="Xin Qiji" OptionD="Lý Bạch" Answer="4" />
   <Question ID="299" Content="Ngày Giải phóng hoàn toàn miền Nam, thống nhất non sông đất nước là ngày nào?" OptionA="Ngày 30 tháng 4 năm 1975" OptionB="Ngày 1 tháng 5 năm 1975" OptionC="Ngày 2 tháng 9 năm 1975" OptionD="Ngày 19 tháng 5 năm 1975" Answer="1" />
   <Question ID="300" Content="Cuộc khởi nghĩa Lam Sơn kéo dài 10 năm gian khổ đánh đuổi quân Minh xâm lược do vị anh hùng nào lãnh đạo?" OptionA="Lê Lợi" OptionB="Nguyễn Trãi" OptionC="Lê Lai" OptionD="Trần Nguyên Hãn" Answer="1" />
-  <Question ID="301" Content="下面哪些颜色也是绿色？" OptionA="翠" OptionB="赤" OptionC="墨" OptionD="" Answer="1" />
-  <Question ID="302" Content="一匹小马嘴巴里长了4颗牙，他的年龄是几岁？" OptionA="3岁" OptionB="4岁" OptionC="5岁" OptionD="" Answer="2" />
+  <Question ID="301" Content="Màu nào sau đây cũng có màu xanh lá cây?" OptionA="màu xanh lá cây" OptionB="màu đỏ" OptionC="mực" OptionD="" Answer="1" />
+  <Question ID="302" Content="Một con ngựa có 4 chiếc răng trong miệng. Anh ấy bao nhiêu tuổi?" OptionA="3 tuổi" OptionB="4 tuổi" OptionC="5 tuổi" OptionD="" Answer="2" />
   <Question ID="303" Content="Ngày Nhà giáo Việt Nam nhằm tôn vinh các thầy cô giáo được tổ chức vào ngày nào hàng năm?" OptionA="Ngày 20 tháng 11" OptionB="Ngày 20 tháng 10" OptionC="Ngày 8 tháng 3" OptionD="Ngày 15 tháng 10" Answer="1" />
-  <Question ID="304" Content="被称为“凝固的音乐”艺术形式是什么？" OptionA="雕塑" OptionB="油画" OptionC="建筑" OptionD="" Answer="3" />
+  <Question ID="304" Content="Loại hình nghệ thuật nào được gọi là &quot;âm nhạc đông lạnh&quot;?" OptionA="điêu khắc" OptionB="tranh sơn dầu" OptionC="kiến trúc" OptionD="" Answer="3" />
   <Question ID="305" Content="Ngày thành lập Quân đội Nhân dân Việt Nam và Ngày hội Quốc phòng toàn dân là ngày nào?" OptionA="Ngày 22 tháng 12" OptionB="Ngày 19 tháng 8" OptionC="Ngày 27 tháng 7" OptionD="Ngày 3 tháng 2" Answer="1" />
-  <Question ID="306" Content="蒲公英主要生长在哪里？" OptionA="热带" OptionB="亚热带" OptionC="温带" OptionD="寒带" Answer="3" />
-  <Question ID="307" Content="什么颜色的花在自然界中最多？" OptionA="黄" OptionB="粉红" OptionC="白" OptionD="" Answer="3" />
-  <Question ID="308" Content="引起海洋潮汐现象的原因是什么？" OptionA="月球、太阳对地球的引力" OptionB="海啸" OptionC="地震" OptionD="火山喷发" Answer="1" />
+  <Question ID="306" Content="Bồ công anh chủ yếu mọc ở đâu?" OptionA="nhiệt đới" OptionB="cận nhiệt đới" OptionC="vùng ôn đới" OptionD="vùng lạnh" Answer="3" />
+  <Question ID="307" Content="Màu sắc hoa nào phổ biến nhất trong tự nhiên?" OptionA="màu vàng" OptionB="màu hồng" OptionC="trắng" OptionD="" Answer="3" />
+  <Question ID="308" Content="Nguyên nhân gây ra thủy triều đại dương?" OptionA="Lực hấp dẫn của mặt trăng và mặt trời lên trái đất" OptionB="sóng thần" OptionC="trận động đất" OptionD="phun trào núi lửa" Answer="1" />
   <Question ID="309" Content="Ngày Giỗ Tổ Hùng Vương được tổ chức trang trọng vào ngày nào theo âm lịch hàng năm?" OptionA="Mùng 10 tháng 3 âm lịch" OptionB="Mùng 1 tháng Giêng" OptionC="Rằm tháng Giêng" OptionD="Mùng 5 tháng 5 âm lịch" Answer="1" />
-  <Question ID="310" Content="寓言故事中，保护狼，躲过猎人追击的是谁？" OptionA="东郭先生" OptionB="南郭先生" OptionC="" OptionD="" Answer="1" />
-  <Question ID="311" Content="青蛙能辨别几种颜色？" OptionA="2种" OptionB="4种" OptionC="6种" OptionD="8种" Answer="1" />
-  <Question ID="312" Content="戛纳电影节在哪国举办？" OptionA="法国" OptionB="意大利" OptionC="英国" OptionD="德国" Answer="1" />
+  <Question ID="310" Content="Trong truyện ngụ ngôn, ai bảo vệ con sói khỏi thợ săn?" OptionA="Ông Đông Quách" OptionB="Ông Nam Quốc" OptionC="" OptionD="" Answer="1" />
+  <Question ID="311" Content="Một con ếch có thể phân biệt được bao nhiêu màu sắc?" OptionA="2 loại" OptionB="4 loại" OptionC="6 loại" OptionD="8 loại" Answer="1" />
+  <Question ID="312" Content="Liên hoan phim Cannes được tổ chức ở nước nào?" OptionA="Pháp" OptionB="Ý" OptionC="Vương quốc Anh" OptionD="nước Đức" Answer="1" />
   <Question ID="313" Content="Trường đại học đầu tiên của Việt Nam được xây dựng dưới thời vua Lý Thánh Tông là trường nào?" OptionA="Quốc Tử Giám (Hà Nội)" OptionB="Trường Thi Hương" OptionC="Quốc Học Huế" OptionD="Trường Bưởi" Answer="1" />
-  <Question ID="314" Content="最早制造香水瓶所用的原料是什么？" OptionA="东陶" OptionB="玻璃" OptionC="白金" OptionD="" Answer="2" />
-  <Question ID="315" Content="鸵鸟遇到惊吓或敌害时可能会怎样？" OptionA="把头埋进沙子里" OptionB="将脖子平贴地面" OptionC="把全身都埋进沙子里" OptionD="" Answer="2" />
-  <Question ID="316" Content="非洲国家边界按什么划分的最多？" OptionA="直线或曲线的几何方法" OptionB="经线或纬线" OptionC="河流、山脉等自然地貌" OptionD="" Answer="2" />
-  <Question ID="317" Content="举重时运动员为什么搓白粉？" OptionA="使手变的粗糙" OptionB="吸取手上的汗" OptionC="刺激肌肉" OptionD="保护皮肤" Answer="2" />
-  <Question ID="318" Content="“文房四宝”中的毛笔是谁发明的？" OptionA="乐毅" OptionB="闻仲" OptionC="蒙恬" OptionD="刘伯温" Answer="3" />
-  <Question ID="319" Content="被称为酿酒行业的祖师是谁？" OptionA="孔子" OptionB="鲁班" OptionC="柳永" OptionD="杜康" Answer="4" />
+  <Question ID="314" Content="Nguyên liệu thô đầu tiên được sử dụng để làm chai nước hoa là gì?" OptionA="Đông Tảo" OptionB="kính" OptionC="bạch kim" OptionD="" Answer="2" />
+  <Question ID="315" Content="Đà điểu có thể làm gì khi nó sợ hãi hoặc bị đe dọa?" OptionA="Hãy vùi đầu vào cát" OptionB="Giữ cổ của bạn phẳng trên mặt đất" OptionC="Vùi cả thân mình vào cát" OptionD="" Answer="2" />
+  <Question ID="316" Content="Biên giới chung nhất giữa các nước châu Phi là gì?" OptionA="Các phương pháp hình học đường thẳng hoặc đường cong" OptionB="kinh độ hoặc vĩ độ" OptionC="Địa hình tự nhiên như sông, núi" OptionD="" Answer="2" />
+  <Question ID="317" Content="Tại sao vận động viên lại bôi bột trắng khi tập tạ?" OptionA="làm cho bàn tay thô ráp" OptionB="Thấm mồ hôi từ bàn tay của bạn" OptionC="kích thích cơ bắp" OptionD="bảo vệ da" Answer="2" />
+  <Question ID="318" Content="Ai đã phát minh ra bút viết trong “Tứ Bảo Học Tập”?" OptionA="Lê Nghị" OptionB="Văn Trung" OptionC="Mạnh Thiên" OptionD="Lưu Bá Văn" Answer="3" />
+  <Question ID="319" Content="Ai được mệnh danh là cha đẻ của ngành sản xuất bia?" OptionA="Khổng Tử" OptionB="Luban" OptionC="Lưu Diên" OptionD="Du Kang" Answer="4" />
   <Question ID="320" Content="Vị anh hùng áo vải cờ đào đánh tan 29 vạn quân Thanh xâm lược trong trận đại thắng Ngọc Hồi - Đống Đa mùa xuân 1789 là ai?" OptionA="Quang Trung (Nguyễn Huệ)" OptionB="Nguyễn Nhạc" OptionC="Nguyễn Lữ" OptionD="Lê Chiêu Thống" Answer="1" />
-  <Question ID="321" Content="有“世界船王”之称的海外炎黄子孙是指谁？" OptionA="王安" OptionB="王贞治" OptionC="杨小燕" OptionD="包玉刚" Answer="4" />
-  <Question ID="322" Content="美国第一任总统是谁？" OptionA="林肯" OptionB="华盛顿" OptionC="罗斯福" OptionD="杜鲁门" Answer="2" />
+  <Question ID="321" Content="Ai là hậu duệ ở nước ngoài của Yan và Huang, những người được mệnh danh là &quot;Vua vận chuyển thế giới&quot;?" OptionA="Vương An" OptionB="Vương Chấn Chi" OptionC="Dương Tiểu Yến" OptionD="Bao Yugang" Answer="4" />
+  <Question ID="322" Content="Tổng thống đầu tiên của Hoa Kỳ là ai?" OptionA="Lincoln" OptionB="Washington" OptionC="nhung nhung" OptionD="Truman" Answer="2" />
   <Question ID="323" Content="Con gì hai mắt tròn xoe, thích bắt chuột nhắt và leo trèo rất giỏi?" OptionA="Con mèo" OptionB="Con cún" OptionC="Con lợn" OptionD="Con thỏ" Answer="1" />
   <Question ID="324" Content="Bác Hồ kính yêu sinh ngày tháng năm nào tại làng Sen, Nam Đàn, Nghệ An?" OptionA="19 tháng 5 năm 1890" OptionB="2 tháng 9 năm 1890" OptionC="1 tháng 1 năm 1890" OptionD="3 tháng 2 năm 1890" Answer="1" />
-  <Question ID="325" Content="比喻变被动为主动是“三十六计”中的哪一计？" OptionA="声东击西" OptionB="李代桃僵" OptionC="欲擒故纵" OptionD="反客为主" Answer="4" />
+  <Question ID="325" Content="Chiến lược nào trong số “Ba mươi sáu chiến lược” được sử dụng để chuyển thụ động thành chủ động một cách ẩn dụ?" OptionA="Gây tiếng vang ở phía đông và tấn công ở phía tây" OptionB="Lý Đại Đào Giang" OptionC="Chơi hết mình để có được" OptionD="Chủ yếu là chống khách hàng" Answer="4" />
   <Question ID="326" Content="Việt Nam hiện có bao nhiêu dân tộc anh em cùng chung sống đoàn kết trên dải đất hình chữ S?" OptionA="54 dân tộc" OptionB="50 dân tộc" OptionC="56 dân tộc" OptionD="60 dân tộc" Answer="1" />
   <Question ID="327" Content="Bộ luật đầu tiên bằng văn bản thành văn của nhà nước phong kiến Đại Việt thời Lý có tên là gì?" OptionA="Hình thư" OptionB="Quốc triều hình luật" OptionC="Hoàng Việt luật lệ" OptionD="Luật Hồng Đức" Answer="1" />
   <Question ID="328" Content="Ai là người thầy thuốc lỗi lạc được tôn vinh là 'Đại danh y' với bộ sách 'Nam dược trị Nam nhân'?" OptionA="Tuệ Tĩnh" OptionB="Hải Thượng Lãn Ông" OptionC="Lê Hữu Trác" OptionD="Hoa Đà" Answer="1" />
   <Question ID="329" Content="Tác giả cuốn bách khoa toàn thư y học cổ truyền 'Hải Thượng y tông tâm lĩnh' là danh y nào?" OptionA="Lê Hữu Trác (Hải Thượng Lãn Ông)" OptionB="Tuệ Tĩnh" OptionC="Chu Văn An" OptionD="Nguyễn Du" Answer="1" />
-  <Question ID="330" Content="下列著名建筑物哪个不属于法国？" OptionA="凯旋门" OptionB="比萨斜塔" OptionC="埃菲尔铁塔" OptionD="卢浮宫" Answer="2" />
-  <Question ID="331" Content="美国“自由女神”座落在哪个城市？" OptionA="纽约" OptionB="华盛顿" OptionC="洛杉机" OptionD="旧金山" Answer="1" />
-  <Question ID="332" Content="下列名关哪一座被称为“天下第一关”？" OptionA="居庸关" OptionB="娘子关" OptionC="潼门关" OptionD="山海关" Answer="4" />
+  <Question ID="330" Content="Công trình nổi tiếng nào sau đây không thuộc về nước Pháp?" OptionA="Khải Hoàn Môn" OptionB="tháp nghiêng pisa" OptionC="tháp eiffel" OptionD="bảo tàng Louvre" Answer="2" />
+  <Question ID="331" Content="Tượng Nữ thần Tự do của Mỹ nằm ở thành phố nào?" OptionA="New York" OptionB="Washington" OptionC="Los Angeles" OptionD="san francisco" Answer="1" />
+  <Question ID="332" Content="Con đèo nổi tiếng nào sau đây được mệnh danh là “con đèo đầu tiên trên thế giới”?" OptionA="cư dung quan" OptionB="Nương Tử quan" OptionC="đồng môn quan" OptionD="Sơn Hải quan" Answer="4" />
   <Question ID="333" Content="Tác phẩm văn học kiệt tác 'Truyện Kiều' (Đoạn trường tân thanh) là sáng tác của đại thi hào nào?" OptionA="Nguyễn Du" OptionB="Nguyễn Trãi" OptionC="Hồ Xuân Hương" OptionD="Bà Huyện Thanh Quan" Answer="1" />
   <Question ID="334" Content="Áng văn 'Bình Ngô đại cáo' được coi là bản Tuyên ngôn Độc lập thứ hai của nước ta do ai chấp bút?" OptionA="Nguyễn Trãi" OptionB="Lê Lợi" OptionC="Trần Hưng Đạo" OptionD="Lý Thường Kiệt" Answer="1" />
   <Question ID="335" Content="Người đội viên thiếu niên dũng cảm lấy thân mình lấp lỗ châu mai trong chiến dịch Điện Biên Phủ là ai?" OptionA="Phan Đình Giót" OptionB="Bế Văn Đàn" OptionC="Tô Vĩnh Diện" OptionD="La Văn Cầu" Answer="1" />
-  <Question ID="336" Content="下列哪一座寺院位于南京市？" OptionA="龙岩寺" OptionB="国清寺" OptionC="玉泉寺" OptionD="栖霞寺" Answer="4" />
-  <Question ID="337" Content="世界上现存最大的佛教艺术宝库是？" OptionA="敦煌石窟" OptionB="云冈石窟" OptionC="龙门石窟" OptionD="大足石窟" Answer="1" />
+  <Question ID="336" Content="Ngôi chùa nào sau đây nằm ở Nam Kinh?" OptionA="Chùa Long Nham" OptionB="Đền Quốc Khánh" OptionC="Đền Ngọc Tuyền" OptionD="Đền Tề Hà" Answer="4" />
+  <Question ID="337" Content="Kho tàng nghệ thuật Phật giáo lớn nhất thế giới hiện nay là gì?" OptionA="Hang động Đôn Hoàng" OptionB="Hang động Vân Cương" OptionC="Hang Long Môn" OptionD="Hang động Đại Túc" Answer="1" />
   <Question ID="338" Content="Người chiến sĩ anh dũng lấy thân mình làm giá súng trong chiến dịch Điện Biên Phủ là ai?" OptionA="Bế Văn Đàn" OptionB="Phan Đình Giót" OptionC="Tô Vĩnh Diện" OptionD="Võ Thị Sáu" Answer="1" />
   <Question ID="339" Content="Anh hùng thiếu niên dũng cảm lấy thân mình chèn bánh pháo trong chiến dịch Điện Biên Phủ là ai?" OptionA="Tô Vĩnh Diện" OptionB="Bế Văn Đàn" OptionC="Phan Đình Giót" OptionD="Kim Đồng" Answer="1" />
-  <Question ID="340" Content="下列五岳中哪座称“中丘”？" OptionA="泰山" OptionB="嵩山" OptionC="华山" OptionD="桓山" Answer="2" />
-  <Question ID="341" Content="下列著名宫殿哪个位于英国？" OptionA="故宫" OptionB="凡尔赛宫" OptionC="白金汉宫" OptionD="克里姆林宫" Answer="3" />
+  <Question ID="340" Content="Ngọn núi nào trong năm ngọn núi sau đây có tên là &quot;Trung Khâu&quot;?" OptionA="Núi Tài" OptionB="song sơn" OptionC="Hoa Sơn" OptionD="Hoàn Sơn" Answer="2" />
+  <Question ID="341" Content="Cung điện nổi tiếng nào sau đây nằm ở nước Anh?" OptionA="Tử Cấm Thành" OptionB="Versailles" OptionC="cung điện Buckingham" OptionD="Điện Kremlin" Answer="3" />
   <Question ID="342" Content="Người đội trưởng đầu tiên của Đội Thiếu niên Tiền phong Hồ Chí Minh là ai?" OptionA="Kim Đồng (Nông Văn Dền)" OptionB="Lê Văn Tám" OptionC="Vừ A Dính" OptionD="Kpa Klơng" Answer="1" />
-  <Question ID="343" Content="世界石油储量最多是哪一个国家？" OptionA="伊拉克" OptionB="伊朗" OptionC="科威特" OptionD="沙特阿拉伯" Answer="4" />
-  <Question ID="344" Content="世界国土面积最小的国家是？" OptionA="梵蒂冈" OptionB="摩纳哥" OptionC="瑙鲁" OptionD="图瓦卢" Answer="1" />
-  <Question ID="345" Content="下列哪个国家被称为“袋鼠之国”？" OptionA="索马里" OptionB="新西兰" OptionC="澳大利亚" OptionD="肯尼亚" Answer="3" />
-  <Question ID="346" Content="下列河流哪一条是世界流程最长？" OptionA="尼罗河" OptionB="长江" OptionC="亚马孙河" OptionD="密西西比河" Answer="1" />
-  <Question ID="347" Content="世界部分首都是以人名命名的，下列哪个不是？" OptionA="华盛顿" OptionB="莫斯科" OptionC="巴黎" OptionD="科伦坡" Answer="2" />
+  <Question ID="343" Content="Quốc gia nào có trữ lượng dầu mỏ lớn nhất thế giới?" OptionA="Irắc" OptionB="Iran" OptionC="Cô-oét" OptionD="Ả Rập Saudi" Answer="4" />
+  <Question ID="344" Content="Quốc gia nhỏ nhất trên thế giới theo diện tích là gì?" OptionA="Vatican" OptionB="Monaco" OptionC="Nauru" OptionD="tuvalu" Answer="1" />
+  <Question ID="345" Content="Quốc gia nào sau đây được mệnh danh là &quot;Xứ sở Kangaroo&quot;?" OptionA="Somali" OptionB="New Zealand" OptionC="Úc" OptionD="Kenya" Answer="3" />
+  <Question ID="346" Content="Con sông nào sau đây có dòng chảy dài nhất thế giới?" OptionA="sông nile" OptionB="sông Dương Tử" OptionC="sông amazon" OptionD="sông Mississippi" Answer="1" />
+  <Question ID="347" Content="Một số thủ đô trên thế giới được đặt theo tên của người dân. Điều nào sau đây không?" OptionA="Washington" OptionB="Mátxcơva" OptionC="Paris" OptionD="Colombo" Answer="2" />
   <Question ID="348" Content="Nữ anh hùng trẻ tuổi quê ở Đất Đỏ kiên cường trước mũi súng quân thù là ai?" OptionA="Chị Võ Thị Sáu" OptionB="Chị Nguyễn Thị Minh Khai" OptionC="Chị Út Tịch" OptionD="Chị Đặng Thùy Trâm" Answer="1" />
   <Question ID="349" Content="Anh hùng liệt sĩ thiếu niên dân tộc H'Mông dũng cảm hy sinh khi làm nhiệm vụ liên lạc là ai?" OptionA="Vừ A Dính" OptionB="Kim Đồng" OptionC="Kpa Klơng" OptionD="Bế Văn Đàn" Answer="1" />
-  <Question ID="350" Content="吉林省抚松县被人们称为是哪种药材之乡？" OptionA="当归" OptionB="枸杞" OptionC="人参" OptionD="田七" Answer="3" />
+  <Question ID="350" Content="Huyện Fusong, tỉnh Cát Lâm được gọi là loại dược liệu gì?" OptionA="Angelica sinensis" OptionB="dâu tây" OptionC="nhân sâm" OptionD="Thiên Kỳ" Answer="3" />
   <Question ID="351" Content="Phong trào 'Kế hoạch nhỏ' của thiếu nhi Việt Nam nhằm gom phế liệu gây quỹ được khởi xướng từ năm nào?" OptionA="Năm 1958" OptionB="Năm 1968" OptionC="Năm 1975" OptionD="Năm 1985" Answer="1" />
   <Question ID="352" Content="Năm điều Bác Hồ dạy thiếu niên, nhi đồng mở đầu bằng điều gì?" OptionA="Yêu Tổ quốc, yêu đồng bào" OptionB="Học tập tốt, lao động tốt" OptionC="Đoàn kết tốt, kỷ luật tốt" OptionD="Giữ gìn vệ sinh thật tốt" Answer="1" />
-  <Question ID="353" Content="世界上海拔最高的山峰是哪一座？" OptionA="乔戈里峰" OptionB="珠穆朗玛峰" OptionC="干城章嘉峰" OptionD="公格尔山峰" Answer="2" />
-  <Question ID="354" Content="世界四大洋中面积最小的是？" OptionA="太平洋" OptionB="大西洋" OptionC="印度洋" OptionD="北冰洋" Answer="4" />
+  <Question ID="353" Content="Ngọn núi nào cao nhất thế giới?" OptionA="k2" OptionB="Everest" OptionC="Kanchenjunga" OptionD="Đỉnh Gonger" Answer="2" />
+  <Question ID="354" Content="Đại dương nào nhỏ nhất trong bốn đại dương trên thế giới?" OptionA="Thái Bình Dương" OptionB="Đại Tây Dương" OptionC="ấn độ dương" OptionD="Bắc Băng Dương" Answer="4" />
   <Question ID="355" Content="Chiếc khăn quàng đỏ của Đội viên Đội Thiếu niên Tiền phong Hồ Chí Minh có ý nghĩa tượng trưng cho điều gì?" OptionA="Một phần của lá cờ Tổ quốc và màu máu của các anh hùng liệt sĩ" OptionB="Màu của hoa phượng vĩ" OptionC="Màu của ánh mặt trời buổi sớm" OptionD="Màu sắc thời trang" Answer="1" />
   <Question ID="356" Content="Món bánh cổ truyền tượng trưng cho Đất tròn Trời vuông trong ngày Tết Nguyên Đán của người Việt là bánh gì?" OptionA="Bánh chưng và bánh giầy" OptionB="Bánh gai và bánh cốm" OptionC="Bánh phu thê và bánh dẻo" OptionD="Bánh tét và bánh ú" Answer="1" />
-  <Question ID="357" Content="武汉长江第一大桥是跨武汉的那两个地区？" OptionA="汉口和汉阳" OptionB="武昌和汉口" OptionC="汉阳和武昌" OptionD="武昌和江夏" Answer="3" />
-  <Question ID="358" Content="是哪场战争奠定了三国鼎立的局面？" OptionA="祖逖北伐" OptionB="官渡之战" OptionC="赤壁之战" OptionD="八王之乱" Answer="3" />
+  <Question ID="357" Content="Hai khu vực nào của Vũ Hán là những cây cầu đầu tiên bắc qua sông Dương Tử ở Vũ Hán?" OptionA="Hán Khẩu và Hán Dương" OptionB="Vũ Xương và Hán Khẩu" OptionC="Hàn Dương và Vũ Xương" OptionD="Vũ Xương và Giang Hạ" Answer="3" />
+  <Question ID="358" Content="Cuộc chiến tranh nào đã hình thành nên thế cục Tam Quốc?" OptionA="Cuộc thám hiểm phương Bắc của Zu Ti" OptionB="Trận Quan Độ" OptionC="Trận chiến vách đá đỏ" OptionD="Cuộc nổi dậy của tám vị vua" Answer="3" />
   <Question ID="359" Content="Loài hoa đặc trưng cho mùa xuân và ngày Tết Nguyên đán ở miền Bắc Việt Nam là hoa gì?" OptionA="Hoa đào" OptionB="Hoa mai" OptionC="Hoa cúc" OptionD="Hoa lan" Answer="1" />
-  <Question ID="360" Content="“天生我材必有用，千金散尽还复来”是出自哪里？" OptionA="《将进酒》" OptionB="《梦游天姥吟留别》" OptionC="《蜀道难》" OptionD="《叨叨令》" Answer="1" />
+  <Question ID="360" Content="Câu &quot;Tôi sinh ra đã có tài năng hữu ích và tất cả số tiền tôi đã bỏ ra sẽ quay trở lại với tôi&quot; đến từ đâu?" OptionA="“Rượu sẽ được nhập”" OptionB="&quot;Thiên Mục Mộng Du tạm biệt&quot;" OptionC="“Đường vào Thục khó khăn”" OptionD="&quot;Lệnh Taotao&quot;" Answer="1" />
   <Question ID="361" Content="Loài hoa vàng rực rỡ đặc trưng cho không khí Tết Nguyên đán ở miền Nam Việt Nam là hoa gì?" OptionA="Hoa mai vàng" OptionB="Hoa đào" OptionC="Hoa hướng dương" OptionD="Hoa cúc vạn thọ" Answer="1" />
-  <Question ID="362" Content="世界上有两部同名小说《狂人日记》，它们的作者分别是鲁迅和谁？" OptionA="巴尔扎克" OptionB="莫泊桑" OptionC="屠格涅夫" OptionD="果戈理" Answer="4" />
-  <Question ID="363" Content="什么人是最早到纽约定居的欧洲人民？" OptionA="英国人" OptionB="法国人" OptionC="荷兰人" OptionD="西班牙人" Answer="3" />
-  <Question ID="364" Content="1869年3月，谁正式公布了元素周期律？" OptionA="巴斯特" OptionB="康特尔" OptionC="门捷列夫" OptionD="居里夫人" Answer="3" />
+  <Question ID="362" Content="Trên thế giới có hai cuốn tiểu thuyết cùng tên &quot;Nhật ký người điên&quot;. Tác giả của họ tương ứng là ai, Lỗ Tấn và ai?" OptionA="Balzac" OptionB="Maupassant" OptionC="Turgenev" OptionD="Gogol" Answer="4" />
+  <Question ID="363" Content="Ai là người châu Âu đầu tiên định cư ở New York?" OptionA="người Anh" OptionB="người pháp" OptionC="tiếng Hà Lan" OptionD="người Tây Ban Nha" Answer="3" />
+  <Question ID="364" Content="Tháng 3 năm 1869, ai chính thức công bố định luật tuần hoàn của các nguyên tố?" OptionA="Buster" OptionB="Contor" OptionC="Mendeleev" OptionD="Marie Curie" Answer="3" />
   <Question ID="365" Content="Ngày Tết Trung thu dành cho thiếu nhi diễn ra vào ngày nào âm lịch hàng năm?" OptionA="Rằm tháng 8 (15/8 âm lịch)" OptionB="Rằm tháng 7" OptionC="Mùng 5 tháng 5" OptionD="Mùng 1 tháng Giêng" Answer="1" />
   <Question ID="366" Content="Nhân vật quen thuộc trong cổ tích Việt Nam thường gắn liền với cung trăng và cây đa là ai?" OptionA="Chú Cuội và Chị Hằng" OptionB="Thạch Sanh" OptionC="Sọ Dừa" OptionD="Mai An Tiêm" Answer="1" />
-  <Question ID="367" Content="琵琶曲《十面埋伏》描述的是什么情景？" OptionA="淝水之战" OptionB="赤壁之战" OptionC="巨鹿之战" OptionD="垓下之战" Answer="4" />
-  <Question ID="368" Content="泰勒斯认为万物之源是什么？" OptionA="水" OptionB="火" OptionC="风" OptionD="原子" Answer="1" />
-  <Question ID="369" Content="“我爱吾师，我更爱智慧。”是下列哪位哲学家说的？" OptionA="苏格拉底" OptionB="亚历士多德" OptionC="尼采" OptionD="阿纳克萨格拉" Answer="1" />
-  <Question ID="370" Content="成年人身上有多少块骨骼？" OptionA="205" OptionB="206" OptionC="207" OptionD="208" Answer="2" />
-  <Question ID="371" Content="世界上迄今为止保存的最完整的最早的一部成文法典是什么？" OptionA="《汉莫拉比法典》" OptionB="《摩奴法典》" OptionC="《十二铜表法》" OptionD="《国法大全》" Answer="1" />
-  <Question ID="372" Content="下列酒中最宜在吃海鲜时饮用的是哪种？" OptionA="啤酒" OptionB="干白葡萄酒" OptionC="白酒" OptionD="红葡萄酒" Answer="2" />
-  <Question ID="373" Content="四大名茶之一的龙井茶产地是哪里？" OptionA="福建安溪" OptionB="云南普洱" OptionC="河南信阳" OptionD="浙江杭州" Answer="4" />
-  <Question ID="374" Content="“碧云天，黄叶地，北雁南飞”语出哪里？" OptionA="《木兰诗》" OptionB="《西厢记》" OptionC="《孔雀东南飞》" OptionD="《陌上桑》" Answer="2" />
-  <Question ID="375" Content="“如果冬天来了，春天还会远吗？”这句名言出自哪位作家？" OptionA="雨果" OptionB="拜论" OptionC="雪莱" OptionD="普斯金" Answer="3" />
-  <Question ID="376" Content="老舍的戏剧作品有哪个？" OptionA="《龙须沟》" OptionB="《日出》" OptionC="《四世同堂》" OptionD="《子夜》" Answer="1" />
-  <Question ID="377" Content="“君子之交淡若水，小人之交甘若醴”出自下列哪部作品？" OptionA="《老子》" OptionB="《庄子》" OptionC="《论语》" OptionD="《史记》" Answer="2" />
-  <Question ID="378" Content="“战国四公子”中齐国的孟尝君名为哪位？" OptionA="魏无忌" OptionB="赵胜" OptionC="田文" OptionD="黄歇" Answer="3" />
-  <Question ID="379" Content="“文章本无成，妙手偶得之”出自谁之口？" OptionA="杜甫" OptionB="李白" OptionC="陶渊明" OptionD="" Answer="1" />
-  <Question ID="380" Content="“天生我材必有用，千金散尽还复来”出自哪首诗？" OptionA="《饮中八仙歌》" OptionB="《将进酒》" OptionC="《致酒行》" OptionD="" Answer="2" />
-  <Question ID="381" Content="“人有悲欢离合，月有阴晴圆缺”出是哪个时代的作品？" OptionA="南宋 " OptionB="晚唐" OptionC="北宋" OptionD="" Answer="3" />
+  <Question ID="367" Content="Bài hát đàn tỳ bà “Phục kích từ dao găm” miêu tả cảnh nào?" OptionA="Trận Phi Thủy" OptionB="Trận chiến vách đá đỏ" OptionC="Trận chiến hươu khổng lồ" OptionD="Trận Gaixia" Answer="4" />
+  <Question ID="368" Content="Thales tin rằng điều gì là nguồn gốc của vạn vật?" OptionA="nước" OptionB="ngọn lửa" OptionC="gió" OptionD="nguyên tử" Answer="1" />
+  <Question ID="369" Content="“Tôi yêu thầy tôi và tôi càng yêu trí tuệ hơn”. Nhà triết học nào sau đây đã nói điều này?" OptionA="Socrates" OptionB="alextotle" OptionC="Nietzsche" OptionD="Anaxagra" Answer="1" />
+  <Question ID="370" Content="Có bao nhiêu xương trong cơ thể người trưởng thành?" OptionA="205" OptionB="206" OptionC="207" OptionD="208" Answer="2" />
+  <Question ID="371" Content="Mã văn bản đầy đủ nhất và sớm nhất được bảo tồn trên thế giới cho đến nay là gì?" OptionA="Bộ luật Hammurabi" OptionB="Mã Manu" OptionC="Luật Mười Hai Bàn" OptionD="&quot;Bách khoa toàn thư về luật quốc gia&quot;" Answer="1" />
+  <Question ID="372" Content="Loại rượu nào sau đây tốt nhất nên uống khi ăn hải sản?" OptionA="bia" OptionB="rượu vang trắng khô" OptionC="rượu" OptionD="rượu vang đỏ" Answer="2" />
+  <Question ID="373" Content="Trà Long Tỉnh, một trong tứ đại trà nổi tiếng, được sản xuất ở đâu?" OptionA="An Tây, Phúc Kiến" OptionB="Phổ Nhĩ Vân Nam" OptionC="Tín Dương, Hà Nam" OptionD="Hàng Châu, Chiết Giang" Answer="4" />
+  <Question ID="374" Content="Câu nói “trời xanh, lá vàng dưới đất, đàn ngỗng bay từ bắc vào nam” bắt nguồn từ đâu?" OptionA="&quot;Thơ Mộc Lan&quot;" OptionB="&quot;Phòng Tây&quot;" OptionC="&quot;Chim bay về hướng Đông Nam&quot;" OptionD="&quot;Mạc Thương Mộc Lãng&quot;" Answer="2" />
+  <Question ID="375" Content="“Nếu mùa đông đến, liệu mùa xuân có thể lùi xa được không?” Nhà văn nào đến từ câu nói nổi tiếng này?" OptionA="Hugo" OptionB="thảo luận thờ phượng" OptionC="vỏ sò" OptionD="Puskin" Answer="3" />
+  <Question ID="376" Content="Tác phẩm kịch nào của Lão Xá?" OptionA="&quot;Longxugou&quot;" OptionB="&quot;Bình minh&quot;" OptionC="&quot;Bốn thế hệ dưới một mái nhà&quot;" OptionD="&quot;Nửa đêm&quot;" Answer="1" />
+  <Question ID="377" Content="“Tình bạn quân tử nhẹ như nước, tình bạn gian ác ngọt như rượu ngọt” xuất phát từ tác phẩm nào sau đây?" OptionA="&quot;Lão Tử&quot;" OptionB="&quot;Trang Tử&quot;" OptionC="&quot;Luận Ngữ&quot;" OptionD="“Những ghi chép lịch sử”" Answer="2" />
+  <Question ID="378" Content="Trong “Tứ thiếu gia thời Chiến Quốc”, ai được mệnh danh là Mạnh Xương nước Tề?" OptionA="Ngụy Vô Kỵ" OptionB="Triệu Thịnh" OptionC="Thiên Văn" OptionD="Hoàng Hiệp" Answer="3" />
+  <Question ID="379" Content="Ai bảo “Bài viết vốn không thành công nhưng vô tình có bàn tay khéo léo tìm ra”?" OptionA="Đỗ Phủ" OptionB="Lý Bạch" OptionC="Đào Uyên Minh" OptionD="" Answer="1" />
+  <Question ID="380" Content="“Tôi sinh ra đã có tài rồi sẽ có ích, bao nhiêu tiền tôi bỏ ra sẽ quay trở lại” xuất phát từ bài thơ nào?" OptionA="&quot;Bài hát uống rượu của tám vị bất tử&quot;" OptionB="“Rượu sẽ được nhập”" OptionC="&quot;Tour uống rượu&quot;" OptionD="" Answer="2" />
+  <Question ID="381" Content="“Con người có vui có buồn, có chia ly có đoàn tụ, trăng khuyết” được viết vào thời đại nào?" OptionA="Nam Tống" OptionB="Hậu Đường" OptionC="Triều đại Bắc Tống" OptionD="" Answer="3" />
   <Question ID="382" Content="Truyền thuyết nào giải thích nguồn gốc của quả dưa hấu ruột đỏ ngọt lịm ngoài đảo xa?" OptionA="Sự tích Mai An Tiêm" OptionB="Sự tích Quả bầu mẹ" OptionC="Sự tích Trầu cau" OptionD="Sự tích Cây khế" Answer="1" />
-  <Question ID="383" Content="道教首创之地是哪里？" OptionA="齐云山" OptionB="武当山" OptionC="龙虎山" OptionD="鹤鸣山" Answer="4" />
-  <Question ID="384" Content="长江三峡闻名世界，其中的巫峡以什么闻名？" OptionA="雄伟险峡" OptionB="幽深彩丽" OptionC="滩多水急" OptionD="石林秀水" Answer="2" />
-  <Question ID="385" Content="美丽奇特的“海市蜃楼”是光的折射产生的一种现象，它通常发生在什么时候？" OptionA="春天" OptionB="夏天" OptionC="秋天" OptionD="冬天" Answer="2" />
-  <Question ID="386" Content=" 世界水日是哪一天?" OptionA="3月23日" OptionB="4月23日" OptionC="5月23日" OptionD="6月23日" Answer="1" />
-  <Question ID="387" Content="人体最可能肥胖的部位是哪里？" OptionA="背部" OptionB="肚子" OptionC="上臂" OptionD="手臂" Answer="2" />
-  <Question ID="388" Content="被称为“命运交响曲”的是贝多芬的哪一个交响曲？" OptionA="第三交响曲" OptionB="第五交响曲" OptionC="第九交响曲" OptionD="第六交响曲" Answer="2" />
-  <Question ID="389" Content="“孤帆远影碧空尽”的下一句是什么？" OptionA="万里黄河绕黑山" OptionB="惟见长江天际流" OptionC="春风不度玉门关" OptionD="白云千载空悠悠" Answer="2" />
+  <Question ID="383" Content="Đạo giáo được thành lập đầu tiên ở đâu?" OptionA="Tề Vân Sơn" OptionB="Núi Võ Đang" OptionC="Núi Long Hồ" OptionD="núi Heming" Answer="4" />
+  <Question ID="384" Content="Tam Hiệp của sông Dương Tử nổi tiếng thế giới. Hẻm núi Wu nổi tiếng vì điều gì?" OptionA="Hẻm núi hùng vĩ và nguy hiểm" OptionB="Sâu sắc và đầy màu sắc" OptionC="Rất nhiều bãi biển và nước chặt" OptionD="Sĩ Lâm Tú Thủy" Answer="2" />
+  <Question ID="385" Content="“Ảo ảnh” đẹp và lạ là hiện tượng do sự khúc xạ ánh sáng gây ra. Nó thường xảy ra khi nào?" OptionA="mùa xuân" OptionB="mùa hè" OptionC="mùa thu" OptionD="mùa đông" Answer="2" />
+  <Question ID="386" Content="Ngày Nước Thế giới là khi nào?" OptionA="ngày 23 tháng 3" OptionB="ngày 23 tháng 4" OptionC="ngày 23 tháng 5" OptionD="ngày 23 tháng 6" Answer="1" />
+  <Question ID="387" Content="Đâu là bộ phận dễ bị béo phì nhất trên cơ thể?" OptionA="trở lại" OptionB="bụng" OptionC="cánh tay trên" OptionD="cánh tay" Answer="2" />
+  <Question ID="388" Content="Bản giao hưởng nào của Beethoven được gọi là &quot;Bản giao hưởng số phận&quot;?" OptionA="Bản giao hưởng số 3" OptionB="Bản giao hưởng số 5" OptionC="Bản giao hưởng số 9" OptionD="Bản giao hưởng số 6" Answer="2" />
+  <Question ID="389" Content="Câu tiếp theo của câu “Cánh buồm cô đơn xa vắng bóng người khuất trong trời xanh” là gì?" OptionA="Ngàn dặm sông Hoàng Hà vòng quanh dãy núi Đen" OptionB="Chỉ có sông Dương Tử chảy ngang bầu trời" OptionC="Gió xuân không qua đèo Ngọc Môn" OptionD="Mây trắng trống trải ngàn năm" Answer="2" />
   <Question ID="390" Content="Chiếc áo dài truyền thống duyên dáng được coi là quốc phục của quốc gia nào?" OptionA="Việt Nam" OptionB="Hàn Quốc" OptionC="Nhật Bản" OptionD="Thái Lan" Answer="1" />
-  <Question ID="391" Content="举办过夏季奥运会次数最多的国家是那一个国家？" OptionA="英国" OptionB="希腊" OptionC="美国" OptionD="意大利" Answer="3" />
-  <Question ID="392" Content="《钢铁是怎样炼成的》作者是谁？" OptionA="马雅可夫斯基" OptionB="奥斯特洛夫斯基" OptionC="" OptionD="" Answer="2" />
-  <Question ID="393" Content="下列属于哺乳动物的是?" OptionA="恐龙" OptionB="蝙蝠" OptionC="文昌鱼" OptionD="麻雀" Answer="2" />
-  <Question ID="394" Content="《思想者》是谁的雕塑作品？" OptionA="罗丹" OptionB="罗素" OptionC="拉斐尔" OptionD="米开朗基罗" Answer="1" />
+  <Question ID="391" Content="Quốc gia nào tổ chức nhiều Thế vận hội Mùa hè nhất?" OptionA="Vương quốc Anh" OptionB="Hy Lạp" OptionC="Hoa Kỳ" OptionD="Ý" Answer="3" />
+  <Question ID="392" Content="Ai là tác giả cuốn &quot;Thép được tôi luyện như thế nào&quot;?" OptionA="Mayakovsky" OptionB="Ostrovsky" OptionC="" OptionD="" Answer="2" />
+  <Question ID="393" Content="Động vật nào sau đây là động vật có vú?" OptionA="khủng long" OptionB="dơi" OptionC="amphioxus" OptionD="chim sẻ" Answer="2" />
+  <Question ID="394" Content="Tác phẩm điêu khắc &quot;Người suy nghĩ&quot; là của ai?" OptionA="Rodin" OptionB="Russell" OptionC="Raphael" OptionD="Michelangelo" Answer="1" />
   <Question ID="395" Content="Hai vị nữ anh hùng đầu tiên trong lịch sử dân tộc cưỡi voi phất cờ khởi nghĩa đánh đuổi Thái thú Tô Định năm 40 là ai?" OptionA="Hai Bà Trưng (Trưng Trắc, Trưng Nhị)" OptionB="Bà Triệu" OptionC="Bùi Thị Xuân" OptionD="Lê Chân" Answer="1" />
   <Question ID="396" Content="Món phở truyền thống thơm ngon đậm đà là tinh hoa ẩm thực nổi tiếng thế giới của đất nước nào?" OptionA="Việt Nam" OptionB="Thái Lan" OptionC="Lào" OptionD="Campuchia" Answer="1" />
-  <Question ID="397" Content="图书馆着火了，应该用什么灭火器灭火？" OptionA="干粉" OptionB="二氧化碳" OptionC="1211" OptionD="" Answer="2" />
-  <Question ID="398" Content="太阳能可以使冷水变怎样？" OptionA="热" OptionB="冷" OptionC="干净" OptionD="" Answer="1" />
-  <Question ID="399" Content="吸尘器最大的好处是节省了什么？" OptionA="电能" OptionB="水" OptionC="人力" OptionD="" Answer="3" />
-  <Question ID="400" Content="一边看书一边吃饭，不利于什么？" OptionA="消化" OptionB="呼吸" OptionC="运动" OptionD="" Answer="1" />
-	<Question ID="401" Content="古时被人尊奉为“火神”的是谁？" OptionA="祝融" OptionB="司" OptionC="司火亘" OptionD="" Answer="1" />
+  <Question ID="397" Content="Có một đám cháy trong thư viện. Nên dùng bình chữa cháy nào để dập lửa?" OptionA="bột khô" OptionB="carbon dioxide" OptionC="1211" OptionD="" Answer="2" />
+  <Question ID="398" Content="Năng lượng mặt trời có thể làm gì với nước lạnh?" OptionA="nóng bức" OptionB="lạnh" OptionC="sạch sẽ" OptionD="" Answer="1" />
+  <Question ID="399" Content="Lợi ích lớn nhất của việc sử dụng máy hút bụi là gì?" OptionA="Năng lượng điện" OptionB="nước" OptionC="nhân lực" OptionD="" Answer="3" />
+  <Question ID="400" Content="Có gì không tốt khi vừa đọc vừa ăn?" OptionA="tiêu hóa" OptionB="thở" OptionC="các môn thể thao" OptionD="" Answer="1" />
+	<Question ID="401" Content="Ai được tôn thờ là &quot;Thần lửa&quot; vào thời cổ đại?" OptionA="Chu Dung" OptionB="Phân chia" OptionC="Sĩ Huyền" OptionD="" Answer="1" />
 	<Question ID="402" Content="Chiếc nón lá truyền thống che mưa che nắng được làm chủ yếu từ lá cây gì?" OptionA="Lá nón (lá cọ, lá thốt nốt)" OptionB="Lá chuối" OptionC="Lá dừa nước" OptionD="Lá sen" Answer="1" />
-	<Question ID="403" Content="你知道原始人远在几万年前就已开始使用火了吗？" OptionA="150万年" OptionB="160万年" OptionC="170万年" OptionD="" Answer="3" />
+	<Question ID="403" Content="Bạn có biết rằng người nguyên thủy đã bắt đầu sử dụng lửa từ hàng chục ngàn năm trước?" OptionA="1,5 triệu năm" OptionB="1,6 triệu năm" OptionC="1,7 triệu năm" OptionD="" Answer="3" />
 	<Question ID="404" Content="Lễ hội đền Hùng diễn ra hàng năm trên đỉnh núi Nghĩa Lĩnh thuộc tỉnh nào?" OptionA="Phú Thọ" OptionB="Vĩnh Phúc" OptionC="Bắc Ninh" OptionD="Thái Nguyên" Answer="1" />
 	<Question ID="405" Content="Hình ảnh chim Lạc bay liệng được chạm khắc tinh xảo trên bảo vật lịch sử nào của nền văn minh Đông Sơn?" OptionA="Trống đồng Đông Sơn" OptionB="Thạp đồng Đào Thịnh" OptionC="Kiếm đồng" OptionD="Chuông đồng" Answer="1" />
 	<Question ID="406" Content="Cây đàn bầu của Việt Nam là nhạc cụ độc đáo chỉ có mấy dây nhưng phát ra âm thanh du dương?" OptionA="1 dây duy nhất" OptionB="2 dây" OptionC="3 dây" OptionD="4 dây" Answer="1" />
 	<Question ID="407" Content="Rối nước là môn nghệ thuật biểu diễn dân gian độc đáo ra đời từ nền văn minh lúa nước của vùng nào?" OptionA="Đồng bằng Bắc Bộ" OptionB="Đồng bằng Nam Bộ" OptionC="Duyên hải miền Trung" OptionD="Tây Nguyên" Answer="1" />
 	<Question ID="408" Content="Vị Trạng nguyên nhỏ tuổi nhất trong lịch sử khoa cử Việt Nam (đỗ Trạng nguyên năm 13 tuổi) là ai?" OptionA="Nguyễn Hiền" OptionB="Lương Thế Vinh" OptionC="Lê Văn Hưu" OptionD="Nguyễn Bỉnh Khiêm" Answer="1" />
-	<Question ID="409" Content="请问，世界上第一根灭火水管出现在哪个国家？" OptionA="美国" OptionB="英国" OptionC="法国" OptionD="荷兰" Answer="4" />
-	<Question ID="410" Content="世界上的第一支近代专业消防队是在哪个国家成立的？" OptionA="美国" OptionB="英国" OptionC="法国" OptionD="德国" Answer="1" />
-	<Question ID="411" Content="揭开雷电之谜的科学家是谁？" OptionA="富兰克林" OptionB="哥白尼" OptionC="伽利略" OptionD="" Answer="1" />
-	<Question ID="412" Content="你知道消防车从接到出警指令到驶出车库需要多长时间吗？" OptionA="白天30秒，夜晚45秒" OptionB="白天45秒，夜晚60秒" OptionC="白天60秒，夜晚90秒" OptionD="白天60秒，夜晚70秒" Answer="2" />
+	<Question ID="409" Content="Xin lỗi, vòi chữa cháy đầu tiên trên thế giới xuất hiện ở quốc gia nào?" OptionA="Hoa Kỳ" OptionB="Vương quốc Anh" OptionC="Pháp" OptionD="Hà Lan" Answer="4" />
+	<Question ID="410" Content="Đội cứu hỏa chuyên nghiệp hiện đại đầu tiên trên thế giới được thành lập ở quốc gia nào?" OptionA="Hoa Kỳ" OptionB="Vương quốc Anh" OptionC="Pháp" OptionD="nước Đức" Answer="1" />
+	<Question ID="411" Content="Nhà khoa học khám phá bí ẩn về sấm sét là ai?" OptionA="Franklin" OptionB="Copernicus" OptionC="Galileo" OptionD="" Answer="1" />
+	<Question ID="412" Content="Bạn có biết phải mất bao lâu để xe cứu hỏa lái ra khỏi gara sau khi nhận được cuộc gọi không?" OptionA="30 giây vào ban ngày và 45 giây vào ban đêm" OptionB="45 giây vào ban ngày và 60 giây vào ban đêm" OptionC="60 giây vào ban ngày và 90 giây vào ban đêm" OptionD="60 giây vào ban ngày và 70 giây vào ban đêm" Answer="2" />
 	<Question ID="413" Content="Tại Việt Nam, hành vi cố ý gọi điện báo cháy giả tới tổng đài 114 sẽ bị xử lý như thế nào?" OptionA="Không bị xử lý" OptionB="Bị xử phạt vi phạm hành chính nặng và xử lý nghiêm theo pháp luật" OptionC="Chỉ bị nhắc nhở" OptionD="Được hoan nghênh" Answer="2" />
-	<Question ID="414" Content="消防监督检查的特点是什么？" OptionA="强制性" OptionB="严格性" OptionC="特权性" OptionD="严肃性" Answer="1" />
-	<Question ID="415" Content="请问金属在常温下能够燃烧吗？" OptionA="能" OptionB="不能" OptionC="" OptionD="" Answer="1" />
-	<Question ID="416" Content="可燃物开始持续燃烧所需要的最低温度叫什么？" OptionA="燃点" OptionB="着火源" OptionC="" OptionD="" Answer="1" />
-	<Question ID="417" Content="影响初期火灾发展的最主要因素是什么？" OptionA="热传导" OptionB="热对流" OptionC="热辐射" OptionD="" Answer="2" />
-	<Question ID="418" Content="什么是热量传导的动力？" OptionA="温差" OptionB="热能差" OptionC="风速" OptionD="" Answer="1" />
-	<Question ID="419" Content="划分可燃液体火灾危险等级的依据是什么？" OptionA="闪点" OptionB="燃点" OptionC="自燃点" OptionD="" Answer="1" />
-	<Question ID="420" Content="燃放礼花时以下哪种行为是正确的？" OptionA="捂耳靠近点火" OptionB="在空旷处支撑牢固再点燃" OptionC="点着后注意观察" OptionD="以上都对" Answer="4" />
-	<Question ID="421" Content="被称作居民消防安全“四件宝”的是哪些？" OptionA="灭火器、逃生绳、水桶、毛巾" OptionB="灭火器、逃生绳、手电筒、毛巾" OptionC="灭火器、逃生绳、风扇、毛巾" OptionD="" Answer="2" />
-	<Question ID="422" Content="在床底下或阁楼上寻找东西，应该用什么？" OptionA="手电筒" OptionB="打火机" OptionC="蜡烛" OptionD="火柴" Answer="1" />
+	<Question ID="414" Content="Các đặc điểm của giám sát và kiểm tra hỏa hoạn là gì?" OptionA="bắt buộc" OptionB="sự nghiêm khắc" OptionC="đặc quyền" OptionD="sự nghiêm túc" Answer="1" />
+	<Question ID="415" Content="Kim loại có thể cháy ở nhiệt độ phòng?" OptionA="có thể" OptionB="không thể" OptionC="" OptionD="" Answer="1" />
+	<Question ID="416" Content="Bộ phận nào tạo ra ánh sáng khi được cấp điện?" OptionA="Bóng đèn" OptionB="Công tắc" OptionC="" OptionD="" Answer="1" />
+	<Question ID="417" Content="Các yếu tố quan trọng nhất ảnh hưởng đến sự phát triển của đám cháy ban đầu là gì?" OptionA="dẫn nhiệt" OptionB="đối lưu nhiệt" OptionC="bức xạ nhiệt" OptionD="" Answer="2" />
+	<Question ID="418" Content="Động lực dẫn nhiệt là gì?" OptionA="chênh lệch nhiệt độ" OptionB="chênh lệch năng lượng nhiệt" OptionC="tốc độ gió" OptionD="" Answer="1" />
+	<Question ID="419" Content="Căn cứ nào để phân loại cấp nguy hiểm cháy chất lỏng dễ cháy?" OptionA="điểm chớp cháy" OptionB="Randian" OptionC="điểm tự bốc cháy" OptionD="" Answer="1" />
+	<Question ID="420" Content="Hành vi nào sau đây là đúng khi đốt pháo hoa?" OptionA="Bịt tai lại và đến gần đống lửa" OptionB="Hỗ trợ nó chắc chắn trong một không gian mở trước khi thắp sáng" OptionC="Chú ý sau khi chiếu sáng" OptionD="Tất cả những điều trên đều đúng" Answer="4" />
+	<Question ID="421" Content="Cái gọi là “tứ bảo” cho an toàn cháy nổ của cư dân là gì?" OptionA="Bình chữa cháy, dây thoát hiểm, xô, khăn" OptionB="Bình chữa cháy, dây thoát hiểm, đèn pin, khăn" OptionC="Bình chữa cháy, dây thoát hiểm, quạt, khăn" OptionD="" Answer="2" />
+	<Question ID="422" Content="Bạn nên sử dụng gì để tìm thứ gì đó dưới gầm giường hoặc trên gác mái?" OptionA="đèn pin" OptionB="nhẹ hơn" OptionC="nến" OptionD="trận đấu" Answer="1" />
 	<Question ID="423" Content="Khi gọi điện khẩn cấp báo cháy tới 114, thông tin quan trọng hàng đầu cần cung cấp chính xác là gì?" OptionA="Sở thích cá nhân" OptionB="Địa chỉ cụ thể nơi xảy ra cháy, chất cháy và có người mắc kẹt hay không" OptionC="Thời tiết hôm nay" OptionD="Tên bạn bè" Answer="2" />
-	<Question ID="424" Content="防止烟气危害最简单的方法是什么？" OptionA="低姿、弯腰，必要时匍匐前进" OptionB="用毛巾、衣服、织物等捂住口鼻" OptionC="佩戴防烟面具" OptionD="上述都对" Answer="4" />
-	<Question ID="425" Content="油锅起火，应该使用什么方法灭火？" OptionA="用水浇灭" OptionB="盖上锅盖" OptionC="把锅搬离炉灶" OptionD="" Answer="2" />
-	<Question ID="426" Content="家用电器发生火灾，在没有灭火器的情况下应该先怎样？" OptionA="用水扑救" OptionB="用毛毯包裹" OptionC="切断电源" OptionD="" Answer="3" />
-	<Question ID="427" Content="家用电器或线路着火时，要先切断电源，再用干粉或什么灭火器灭火？" OptionA="二氧化碳灭火器" OptionB="泡沫灭火器" OptionC="清水灭火器" OptionD="" Answer="1" />
-	<Question ID="428" Content="当打开房门闻到燃气气味时，应该怎么做可以防止引起火灾？" OptionA="打开燃气灶具查找漏气部位" OptionB="打开灯查找漏气部位" OptionC="打开门窗通风" OptionD="" Answer="3" />
-	<Question ID="429" Content="泡沫不能用于扑救什么引起的火灾？" OptionA="塑料" OptionB="汽油" OptionC="煤油" OptionD="金属钠" Answer="4" />
-	<Question ID="430" Content="家中的电视机着火了，直冒浓烟，这时你应该怎么办？" OptionA="把水泼向电视机进行灭火" OptionB="用家中的棉被裹住电视机进行灭火" OptionC="先切断电源再灭火" OptionD="" Answer="3" />
-	<Question ID="431" Content="当电视机着火时，你应该从电视机的哪一侧上去灭火？" OptionA="正面" OptionB="侧面" OptionC="" OptionD="" Answer="2" />
-	<Question ID="432" Content="人在烟雾中逃生应该用湿毛巾等物捂住口鼻怎么样的快速通过呢？" OptionA="跑步" OptionB="弯腰" OptionC="" OptionD="" Answer="2" />
-	<Question ID="433" Content="火灾中，烟雾沿着楼梯上升的速度是多少？" OptionA="每秒1-3米" OptionB="每秒3-5米" OptionC="每秒5-8米" OptionD="" Answer="2" />
-	<Question ID="434" Content="高层建筑中发生火灾时，我们应该怎样尽快逃离火场？" OptionA="乘坐电梯逃生" OptionB="沿着楼梯逃生" OptionC="" OptionD="" Answer="2" />
-	<Question ID="435" Content="火灾中，万一身上着了火，你应该怎么做？" OptionA="快速奔跑" OptionB="用力拍打" OptionC="就地打滚" OptionD="" Answer="3" />
-	<Question ID="436" Content="当你被大火困在屋内，又无法迅速逃生时，哪一个房间相对安全？" OptionA="卫生间" OptionB="厨房间" OptionC="卧室" OptionD="客厅" Answer="1" />
-	<Question ID="437" Content="如果经常长时间使用电脑，会造成视力减退吗？" OptionA="会" OptionB="不会" OptionC="" OptionD="" Answer="1" />
+	<Question ID="424" Content="Cách dễ nhất để ngăn chặn nguy cơ khói thuốc là gì?" OptionA="Tư thế thấp, khom lưng, bò khi cần thiết" OptionB="Che miệng và mũi bằng khăn, quần áo, vải, v.v." OptionC="Đeo mặt nạ khói" OptionD="Tất cả những điều trên đều đúng" Answer="4" />
+	<Question ID="425" Content="Nếu chảo bốc cháy thì phải dùng phương pháp nào để dập lửa?" OptionA="dập tắt bằng nước" OptionB="Đậy nắp nồi" OptionC="Nhấc nồi ra khỏi bếp" OptionD="" Answer="2" />
+	<Question ID="426" Content="Nếu xảy ra hỏa hoạn ở thiết bị gia dụng, nếu không có bình cứu hỏa bạn phải làm gì?" OptionA="Chiến đấu với nước" OptionB="quấn trong chăn" OptionC="cắt điện" OptionD="" Answer="3" />
+	<Question ID="427" Content="Khi các thiết bị gia dụng hoặc mạch điện bắt lửa, trước tiên bạn nên cắt nguồn điện, sau đó dùng bột khô hoặc loại bình chữa cháy nào để dập lửa?" OptionA="bình chữa cháy carbon dioxide" OptionB="bình chữa cháy bọt" OptionC="bình chữa cháy bằng nước" OptionD="" Answer="1" />
+	<Question ID="428" Content="Khi mở cửa và ngửi thấy mùi gas, bạn nên làm gì để đề phòng cháy nổ?" OptionA="Mở bếp gas và tìm chỗ rò rỉ" OptionB="Bật đèn và tìm chỗ rò rỉ" OptionC="Mở cửa ra vào và cửa sổ để thông gió" OptionD="" Answer="3" />
+	<Question ID="429" Content="Những đám cháy nào không thể dùng bọt để chữa cháy?" OptionA="nhựa" OptionB="xăng" OptionC="dầu hỏa" OptionD="natri kim loại" Answer="4" />
+	<Question ID="430" Content="Chiếc TV ở nhà bốc cháy và khói bốc lên. Bạn nên làm gì?" OptionA="Đổ nước vào tivi để dập lửa" OptionB="Dùng mền ở nhà bọc tivi để dập lửa" OptionC="Trước tiên hãy cắt điện rồi dập lửa" OptionD="" Answer="3" />
+	<Question ID="431" Content="Khi TV bốc cháy, bạn nên đến gần phía nào của TV để dập lửa?" OptionA="phía trước" OptionB="bên" OptionC="" OptionD="" Answer="2" />
+	<Question ID="432" Content="Khi thoát khỏi khói, mọi người nên che miệng và mũi bằng khăn ướt hoặc các vật dụng khác. Làm thế nào họ có thể vượt qua nhanh chóng?" OptionA="đang chạy" OptionB="cúi xuống" OptionC="" OptionD="" Answer="2" />
+	<Question ID="433" Content="Khói bốc lên cầu thang trong đám cháy nhanh như thế nào?" OptionA="1-3 mét mỗi giây" OptionB="3-5 mét mỗi giây" OptionC="5-8 mét mỗi giây" OptionD="" Answer="2" />
+	<Question ID="434" Content="Khi xảy ra hỏa hoạn ở nhà cao tầng, chúng ta phải làm cách nào để thoát khỏi đám cháy càng nhanh càng tốt?" OptionA="Đi thang máy để trốn thoát" OptionB="Thoát hiểm dọc theo cầu thang" OptionC="" OptionD="" Answer="2" />
+	<Question ID="435" Content="Trong đám cháy, nếu bị cháy bạn phải làm gì?" OptionA="chạy nhanh" OptionB="tát mạnh" OptionC="Lăn tại chỗ" OptionD="" Answer="3" />
+	<Question ID="436" Content="Khi bạn bị mắc kẹt trong một ngôi nhà bị cháy và không thể thoát ra ngoài nhanh chóng, căn phòng nào tương đối an toàn?" OptionA="phòng tắm" OptionB="Phòng bếp" OptionC="phòng ngủ" OptionD="phòng khách" Answer="1" />
+	<Question ID="437" Content="Sử dụng máy tính trong thời gian dài có gây giảm thị lực không?" OptionA="Sẽ" OptionB="Không" OptionC="" OptionD="" Answer="1" />
 	<Question ID="438" Content="Các đầu số gọi khẩn cấp quốc gia tại Việt Nam (113, 114, 115) từ điện thoại di động có mất cước phí không?" OptionA="Rất đắt tiền" OptionB="Hoàn toàn miễn phí cước và gọi được ngay cả khi tài khoản 0 đồng" OptionC="Phải nạp thẻ trước" OptionD="Phải đăng ký 4G" Answer="2" />
-	<Question ID="439" Content="什么时候最容易发生火灾？" OptionA="凌晨2点左右" OptionB="清晨6点左右" OptionC="中午12点左右" OptionD="晚上10点左右" Answer="1" />
-	<Question ID="440" Content="在一年四季中，哪个季节最容易发生火灾？" OptionA="春季" OptionB="夏季" OptionC="秋季" OptionD="冬季" Answer="4" />
-	<Question ID="441" Content="当你白天被火围困时，应该怎样向人呼救？" OptionA="挥动色彩鲜艳的衣衫" OptionB="挥动白色的衣衫" OptionC="挥动双手" OptionD="" Answer="1" />
-	<Question ID="442" Content="下面哪种形态的物品燃烧速度最快？" OptionA="胶体" OptionB="气体" OptionC="固体" OptionD="液体" Answer="2" />
-	<Question ID="443" Content="卤代烷灭火器主要靠什么灭火？" OptionA="降低温度" OptionB="降低氧浓度" OptionC="稀释可燃物" OptionD="抑制链式反应" Answer="4" />
-	<Question ID="444" Content="下列哪种物品主要是靠冷却作用灭火？" OptionA="水" OptionB="干粉灭火剂" OptionC="砂土" OptionD="卤化烷灭火剂" Answer="1" />
-	<Question ID="445" Content="在时间或空间上失去控制的燃烧所造成的灾害就是火灾，对吗？" OptionA="对" OptionB="不对" OptionC="" OptionD="" Answer="1" />
-	<Question ID="446" Content="氧气是助燃气体吗？" OptionA="是" OptionB="不是" OptionC="" OptionD="" Answer="1" />
+	<Question ID="439" Content="Khi nào hỏa hoạn dễ xảy ra nhất?" OptionA="khoảng 2 giờ sáng" OptionB="Khoảng 6 giờ sáng" OptionC="Khoảng 12 giờ trưa" OptionD="Khoảng 10 giờ tối." Answer="1" />
+	<Question ID="440" Content="Mùa nào trong năm dễ xảy ra hỏa hoạn nhất?" OptionA="mùa xuân" OptionB="mùa hè" OptionC="mùa thu" OptionD="mùa đông" Answer="4" />
+	<Question ID="441" Content="Làm thế nào để kêu cứu khi bị lửa bao vây vào ban ngày?" OptionA="Quần áo tung bay đầy màu sắc" OptionB="vẫy áo trắng" OptionC="vẫy tay" OptionD="" Answer="1" />
+	<Question ID="442" Content="Dạng vật phẩm nào sau đây cháy nhanh nhất?" OptionA="chất keo" OptionB="khí đốt" OptionC="chất rắn" OptionD="chất lỏng" Answer="2" />
+	<Question ID="443" Content="Bình chữa cháy haloalkane chủ yếu dựa vào yếu tố gì để dập tắt đám cháy?" OptionA="nhiệt độ thấp hơn" OptionB="Giảm nồng độ oxy" OptionC="pha loãng chất dễ cháy" OptionD="ức chế phản ứng dây chuyền" Answer="4" />
+	<Question ID="444" Content="Vật dụng nào sau đây chủ yếu dựa vào việc làm mát để dập tắt đám cháy?" OptionA="nước" OptionB="Chất chữa cháy bột khô" OptionC="đất cát" OptionD="Chất chữa cháy halogen hóa" Answer="1" />
+	<Question ID="445" Content="Thảm họa do đốt cháy mất kiểm soát về thời gian và không gian chính là hỏa hoạn phải không?" OptionA="Có" OptionB="sai" OptionC="" OptionD="" Answer="1" />
+	<Question ID="446" Content="Oxy có phải là khí đốt không?" OptionA="Có" OptionB="Không" OptionC="" OptionD="" Answer="1" />
 	<Question ID="447" Content="Vị Trạng nguyên tài ba được mệnh danh là 'Trạng Lường' nhờ tài đo lường và tính toán toán học xuất chúng là ai?" OptionA="Lương Thế Vinh" OptionB="Nguyễn Hiền" OptionC="Phùng Khắc Khoan" OptionD="Lê Quý Đôn" Answer="1" />
-	<Question ID="448" Content="电加热设备必须有专人负责使用和监督，离开时要切断电源。对吗？" OptionA="对" OptionB="不对" OptionC="" OptionD="" Answer="1" />
-	<Question ID="449" Content="小学生每天睡眠时间应不少于多少？" OptionA="8小时" OptionB="9小时" OptionC="10小时" OptionD="" Answer="3" />
-	<Question ID="450" Content="灭火器的灭火级别应由数字和字母组成，数字的含义表示灭火级别的大小。对吗。" OptionA="对" OptionB="不对" OptionC="" OptionD="" Answer="1" />
+	<Question ID="448" Content="Thiết bị sưởi ấm bằng điện phải có người chuyên trách sử dụng và giám sát, khi rời đi phải cắt điện. Có đúng không?" OptionA="Có" OptionB="sai" OptionC="" OptionD="" Answer="1" />
+	<Question ID="449" Content="Học sinh tiểu học nên ngủ bao nhiêu mỗi ngày?" OptionA="8 giờ" OptionB="9 giờ" OptionC="10 giờ" OptionD="" Answer="3" />
+	<Question ID="450" Content="Mức độ chữa cháy của bình chữa cháy phải bao gồm số và chữ. Ý nghĩa của các con số cho biết mức độ chữa cháy. Có đúng không?" OptionA="Có" OptionB="sai" OptionC="" OptionD="" Answer="1" />
 	<Question ID="451" Content="Tập thơ 'Nhật ký trong tù' (Ngục trung nhật ký) bằng chữ Hán là sáng tác của ai?" OptionA="Chủ tịch Hồ Chí Minh" OptionB="Phan Bội Châu" OptionC="Phan Châu Trinh" OptionD="Tố Hữu" Answer="1" />
 	<Question ID="452" Content="Hành tinh nào trong Hệ Mặt Trời nằm gần Mặt Trời nhất?" OptionA="Sao Thủy (Mercury)" OptionB="Sao Kim" OptionC="Trái Đất" OptionD="Sao Hỏa" Answer="1" />
-	<Question ID="453" Content="家用液化气钢瓶不能倒立使用，请问可以卧放使用吗？" OptionA="可以" OptionB="不可以" OptionC="" OptionD="" Answer="2" />
+	<Question ID="453" Content="Bình chứa khí hóa lỏng gia dụng không thể được sử dụng lộn ngược. Chúng có thể được sử dụng khi nằm không?" OptionA="được rồi" OptionB="Không" OptionC="" OptionD="" Answer="2" />
 	<Question ID="454" Content="Hành tinh nào lớn nhất trong toàn bộ Hệ Mặt Trời của chúng ta?" OptionA="Sao Mộc (Jupiter)" OptionB="Sao Thổ" OptionC="Sao Hải Vương" OptionD="Sao Thiên Vương" Answer="1" />
-	<Question ID="455" Content="ABC干粉灭火器”的意思是能灭A类、B类和C类火灾。对吗？" OptionA="对" OptionB="不对" OptionC="" OptionD="" Answer="1" />
-	<Question ID="456" Content="是否可以携带易燃易爆危险物品进入公共场所或者乘坐公共交通工具？" OptionA="不可以" OptionB="可以" OptionC="" OptionD="" Answer="1" />
+	<Question ID="455" Content="Bình chữa cháy bột khô ABC&quot; nghĩa là nó có thể dập tắt các đám cháy loại A, loại B và loại C. Đúng không?" OptionA="Có" OptionB="sai" OptionC="" OptionD="" Answer="1" />
+	<Question ID="456" Content="Tôi có thể mang hàng nguy hiểm dễ cháy nổ vào nơi công cộng hoặc đi phương tiện công cộng không?" OptionA="Không" OptionB="được rồi" OptionC="" OptionD="" Answer="1" />
 	<Question ID="457" Content="Khí nào chiếm tỉ lệ thể tích lớn nhất trong bầu khí quyển của Trái Đất (khoảng 78%)?" OptionA="Khí Nitơ" OptionB="Khí Oxy" OptionC="Khí Cacbonic" OptionD="Khí Hiđrô" Answer="1" />
-	<Question ID="458" Content="什么气体是火灾中致死的主要燃烧产物之一？" OptionA="氧气" OptionB="一氧化碳" OptionC="二氧化碳" OptionD="" Answer="2" />
+	<Question ID="458" Content="Khí nào là một trong những sản phẩm cháy chính gây tử vong trong các vụ cháy?" OptionA="ôxy" OptionB="cacbon monoxit" OptionC="carbon dioxide" OptionD="" Answer="2" />
 	<Question ID="459" Content="Đại dương nào có diện tích lớn nhất trên hành tinh Trái Đất?" OptionA="Đại Tây Dương" OptionB="Ấn Độ Dương" OptionC="Thái Bình Dương" OptionD="Bắc Băng Dương" Answer="3" />
 	<Question ID="460" Content="Chất diệp lục trong lá cây giúp cây thực hiện quá trình quang hợp có màu gì?" OptionA="Màu xanh lục" OptionB="Màu vàng" OptionC="Màu đỏ" OptionD="Màu tím" Answer="1" />
-	<Question ID="461" Content="面粉在空气中飞扬并达到一定的浓度，遇到明火后会发生爆炸吗？" OptionA="不会" OptionB="会" OptionC="" OptionD="" Answer="2" />
-	<Question ID="462" Content="香港的首任特别行政长官是谁？" OptionA="何厚铧" OptionB="董建华" OptionC="" OptionD="" Answer="2" />
-	<Question ID="463" Content="发胶是可燃物吗？" OptionA="是" OptionB="不是" OptionC="" OptionD="" Answer="1" />
+	<Question ID="461" Content="Nếu bột bay trong không khí và đạt đến nồng độ nhất định, liệu nó có phát nổ khi tiếp xúc với ngọn lửa không?" OptionA="Không" OptionB="Sẽ" OptionC="" OptionD="" Answer="2" />
+	<Question ID="462" Content="Đặc khu trưởng đầu tiên của Hồng Kông là ai?" OptionA="Hồ Hậu Wah" OptionB="Đổng Chí Hoa" OptionC="" OptionD="" Answer="2" />
+	<Question ID="463" Content="Keo xịt tóc có dễ cháy không?" OptionA="Có" OptionB="Không" OptionC="" OptionD="" Answer="1" />
 	<Question ID="464" Content="Trong cơ thể người, cơ quan nào hoạt động như một chiếc máy bơm liên tục bơm máu đi khắp cơ thể?" OptionA="Trái tim" OptionB="Lá phổi" OptionC="Bộ não" OptionD="Dạ dày" Answer="1" />
 	<Question ID="465" Content="Loài động vật có vú nào to lớn nhất từng tồn tại trên Trái Đất đang sinh sống dưới đại dương?" OptionA="Cá voi xanh" OptionB="Cá voi sát thủ" OptionC="Cá mập voi" OptionD="Voi châu Phi" Answer="1" />
-	<Question ID="466" Content="可以用塑料桶来盛装汽油等可燃液体吗？" OptionA="不可以" OptionB="可以" OptionC="" OptionD="" Answer="1" />
-	<Question ID="467" Content="万里长城至今有多少年历史？" OptionA="500多年" OptionB="1000多年" OptionC="1500多年" OptionD="2000多年" Answer="4" />
-	<Question ID="468" Content="山海关位于哪个省？" OptionA="河北" OptionB="河南" OptionC="湖北" OptionD="湖南" Answer="1" />
-	<Question ID="469" Content="为了装饰，可以用窗帘遮挡空调进气口吗？" OptionA="可以" OptionB="不可以" OptionC="" OptionD="" Answer="2" />
-	<Question ID="470" Content="紫禁城是指什么地方？" OptionA="布达拉宫" OptionB="故宫" OptionC="卢浮宫" OptionD="白宫" Answer="2" />
+	<Question ID="466" Content="Xô nhựa có thể dùng để đựng chất lỏng dễ cháy như xăng được không?" OptionA="Không" OptionB="được rồi" OptionC="" OptionD="" Answer="1" />
+	<Question ID="467" Content="Vạn Lý Trường Thành bao nhiêu tuổi?" OptionA="Hơn 500 năm" OptionB="Hơn 1.000 năm" OptionC="Hơn 1.500 năm" OptionD="Hơn 2000 năm" Answer="4" />
+	<Question ID="468" Content="Sơn Hải Quan nằm ở tỉnh nào?" OptionA="Hà Bắc" OptionB="Hà Nam" OptionC="hồ bắc" OptionD="Hồ Nam" Answer="1" />
+	<Question ID="469" Content="Dùng rèm che cửa hút gió điều hòa để trang trí có được không?" OptionA="được rồi" OptionB="Không" OptionC="" OptionD="" Answer="2" />
+	<Question ID="470" Content="Tử Cấm Thành là gì?" OptionA="Cung điện Potala" OptionB="Tử Cấm Thành" OptionC="bảo tàng Louvre" OptionD="nhà trắng" Answer="2" />
 	<Question ID="471" Content="Tại Việt Nam, số điện thoại khẩn cấp 113 phục vụ cho lực lượng chức năng nào?" OptionA="Cứu hỏa PCCC" OptionB="Cảnh sát phản ứng nhanh giữ gìn an ninh trật tự" OptionC="Cấp cứu y tế" OptionD="Điện lực" Answer="2" />
-	<Question ID="472" Content="长城最著名的两个关口是？" OptionA="玉门关、白虎关" OptionB="山海关、嘉峪关" OptionC="玉门关、嘉峪关" OptionD="山海关、白虎关" Answer="2" />
+	<Question ID="472" Content="Hai con đèo nổi tiếng nhất trên Vạn Lý Trường Thành là gì?" OptionA="Đèo Yumen, đèo Baihu" OptionB="Sơn Hải Quan, Gia Dục Quan" OptionC="Đèo Ngọc Môn, Đèo Gia Dục Quan" OptionD="Sơn Hải Quan, Bạch Hồ Quan" Answer="2" />
 	<Question ID="473" Content="Người thầy mẫu mực được người đời suy tôn là 'Vạn thế sư biểu' thời nhà Trần của nền giáo dục Việt Nam là ai?" OptionA="Thầy Chu Văn An" OptionB="Nguyễn Bỉnh Khiêm" OptionC="Lê Quý Đôn" OptionD="Lương Thế Vinh" Answer="1" />
 	<Question ID="474" Content="Khi phát hiện người bị tai nạn nguy kịch hoặc đột quỵ cần cấp cứu y tế khẩn cấp, cần gọi tới số nào?" OptionA="114" OptionB="113" OptionC="115" OptionD="119" Answer="3" />
 	<Question ID="475" Content="Loại vitamin nào được cơ thể người tự tổng hợp dưới da khi tiếp xúc với ánh nắng mặt trời sáng sớm?" OptionA="Vitamin D" OptionB="Vitamin A" OptionC="Vitamin C" OptionD="Vitamin B" Answer="1" />
-	<Question ID="476" Content="你知道《中华人民共和国消防法》实施的日期吗？" OptionA="1998年9月1日" OptionB="1998年4月29日" OptionC="1999年9月1日" OptionD="1999年4月29日" Answer="1" />
-	<Question ID="477" Content="地球仪能围绕一个固定轴转动，这个轴的名字是什么？" OptionA="地心" OptionB="地轴" OptionC="赤道" OptionD="" Answer="2" />
-	<Question ID="478" Content="人们根据一年中地球获得热量的多少，把地球表面分为几个带？" OptionA="3个带" OptionB="4个带" OptionC="5个带" OptionD="6个带" Answer="3" />
-	<Question ID="479" Content="公安消防队救火需要收费吗？" OptionA="只收救火成本费" OptionB="收取所有费用" OptionC="不收任何费用" OptionD="" Answer="3" />
-	<Question ID="480" Content="地轴的两端是什么？" OptionA="南极、北极" OptionB="东极、西极" OptionC="" OptionD="" Answer="1" />
+	<Question ID="476" Content="Bạn có biết ngày thi hành Luật Phòng cháy chữa cháy của Cộng hòa Nhân dân Trung Hoa không?" OptionA="Ngày 1 tháng 9 năm 1998" OptionB="Ngày 29 tháng 4 năm 1998" OptionC="Ngày 1 tháng 9 năm 1999" OptionD="Ngày 29 tháng 4 năm 1999" Answer="1" />
+	<Question ID="477" Content="Quả địa cầu có thể quay quanh một trục cố định. Tên của trục này là gì?" OptionA="trung tâm trái đất" OptionB="trục trái đất" OptionC="đường xích đạo" OptionD="" Answer="2" />
+	<Question ID="478" Content="Người ta chia bề mặt trái đất thành bao nhiêu khu vực dựa trên lượng nhiệt mà trái đất nhận được trong một năm?" OptionA="3 thắt lưng" OptionB="4 thắt lưng" OptionC="5 thắt lưng" OptionD="6 thắt lưng" Answer="3" />
+	<Question ID="479" Content="Đội cứu hỏa công an có cần trả tiền chữa cháy không?" OptionA="Chỉ tính chi phí chữa cháy" OptionB="thu mọi khoản phí" OptionC="Không có phí" OptionD="" Answer="3" />
+	<Question ID="480" Content="Các đầu của trục Trái đất là gì?" OptionA="Nam Cực, Bắc Cực" OptionB="Cực Đông, Cực Tây" OptionC="" OptionD="" Answer="1" />
 	<Question ID="481" Content="Nước tinh khiết bắt đầu đóng băng thành thể rắn ở nhiệt độ bao nhiêu độ C?" OptionA="0 độ C" OptionB="-10 độ C" OptionC="4 độ C" OptionD="100 độ C" Answer="1" />
-	<Question ID="482" Content="学生外出郊游应注意什么？" OptionA="听从老师的安排，注意防火安全" OptionB="护林防火期间，也可以到山林野炊" OptionC="可以在树林中焚烧枯枝败叶" OptionD="" Answer="1" />
-	<Question ID="483" Content="地球仪上有许多纵横交错的线，连接南北两极的线叫什么？" OptionA="纬线" OptionB="经线" OptionC="横线" OptionD="竖线" Answer="2" />
-	<Question ID="484" Content="在地球上海洋面积大还是陆地面积大？" OptionA="当然是海洋面积大啦" OptionB="应该是陆地面积大" OptionC="" OptionD="" Answer="1" />
-	<Question ID="485" Content="火灾分为哪几类？" OptionA="1、2、3、4四类" OptionB="甲、乙、丙、丁四类" OptionC="A、B、C、D四类" OptionD="" Answer="3" />
-	<Question ID="486" Content="什么线把地球分成南北两个半球？" OptionA="经线" OptionB="纬线" OptionC="赤道" OptionD="本初子午线" Answer="3" />
-	<Question ID="487" Content="人类历史上，第一个环球旅行的宇航员是谁？" OptionA="杨利伟" OptionB="加加林" OptionC="" OptionD="" Answer="2" />
-	<Question ID="488" Content="A类火灾是指哪类火灾？" OptionA="固体物质火灾" OptionB="液体火灾和可熔化的固体物质火灾" OptionC="气体火灾" OptionD="金属火灾" Answer="1" />
-	<Question ID="489" Content="人们把地球上的陆地分为几个大洲？" OptionA="5个" OptionB="6个" OptionC="7个" OptionD="8个" Answer="3" />
-	<Question ID="490" Content="国画《愚公移山》的作者是谁？" OptionA="吴道子" OptionB="张大千" OptionC="徐悲鸿" OptionD="" Answer="3" />
-	<Question ID="491" Content="下列哪项不是燃烧的充分条件？" OptionA="一定的可燃物浓度" OptionB="一定的氧气含量" OptionC="一定的点火能量" OptionD="一定的爆炸物品" Answer="4" />
-	<Question ID="492" Content="你知道Internet最初作用在什么方面吗？" OptionA="家园" OptionB="民用" OptionC="军事工业" OptionD="" Answer="3" />
-	<Question ID="493" Content="你知道最清洁的能源是什么吗？" OptionA="石油" OptionB="天然气" OptionC="沼气" OptionD="太阳能" Answer="4" />
-	<Question ID="494" Content="下列哪项不属于灭火器的组成部件？" OptionA="筒体" OptionB="器头" OptionC="喷嘴" OptionD="水管" Answer="4" />
-	<Question ID="495" Content="你知道人体的解毒器官是哪里吗？" OptionA="心脏" OptionB="肺部" OptionC="肝脏" OptionD="肾脏" Answer="3" />
-	<Question ID="496" Content="世界三大男高音中多明戈是哪里人？" OptionA="葡萄牙人" OptionB="意大利人" OptionC="西班牙人" OptionD="加拿大人" Answer="3" />
-	<Question ID="497" Content="下列哪项不属于消火栓的组成部件？" OptionA="阀门" OptionB="出水口" OptionC="壳体" OptionD="水井" Answer="4" />
-	<Question ID="498" Content="什么花很快就不见了？" OptionA="火花" OptionB="茉莉花" OptionC="荷花" OptionD="" Answer="1" />
-	<Question ID="499" Content="什么东西装玻璃，爱把鼻子当马骑？" OptionA="玻璃杯" OptionB="眼镜" OptionC="水壶" OptionD="" Answer="2" />
-	<Question ID="500" Content="下列哪项不属于水灭火的基本原理？" OptionA="冷却" OptionB="窒息" OptionC="化学作用" OptionD="" Answer="3" />
-	<Question ID="501" Content="什么东西放在火中不会燃，放在水中不会沉？" OptionA="木炭" OptionB="柴火" OptionC="冰块" OptionD="" Answer="3" />
-	<Question ID="502" Content="做什么事会身不由己？" OptionA="做作业" OptionB="做家务" OptionC="做梦" OptionD="" Answer="3" />
+	<Question ID="482" Content="Sinh viên cần chú ý điều gì khi đi dã ngoại?" OptionA="Tuân theo sự hướng dẫn của giáo viên và chú ý đến an toàn cháy nổ" OptionB="Trong thời gian bảo vệ rừng và phòng chống cháy nổ, bạn còn có thể tổ chức dã ngoại trong rừng." OptionC="Có thể đốt cành, lá chết trong rừng" OptionD="" Answer="1" />
+	<Question ID="483" Content="Có rất nhiều đường chéo trên toàn cầu. Đường nối hai cực Bắc và Nam được gọi là gì?" OptionA="vĩ độ" OptionB="kinh độ" OptionC="đường ngang" OptionD="đường thẳng đứng" Answer="2" />
+	<Question ID="484" Content="Diện tích đại dương lớn hơn hay diện tích đất liền trên Trái đất lớn hơn?" OptionA="Tất nhiên là đại dương rất lớn" OptionB="Đáng lẽ diện tích đất phải lớn" OptionC="" OptionD="" Answer="1" />
+	<Question ID="485" Content="Các lựa chọn trong một câu hỏi của trò chơi được đánh dấu bằng gì?" OptionA="Các số từ 1 đến 4" OptionB="Các chữ Giáp, Ất, Bính, Đinh" OptionC="Các chữ A, B, C, D" OptionD="" Answer="3" />
+	<Question ID="486" Content="Đường nào chia trái đất thành bán cầu bắc và bán cầu nam?" OptionA="kinh độ" OptionB="vĩ độ" OptionC="đường xích đạo" OptionD="kinh tuyến gốc" Answer="3" />
+	<Question ID="487" Content="Ai là phi hành gia đầu tiên du hành vòng quanh thế giới trong lịch sử loài người?" OptionA="Dương Lợi Vi" OptionB="Gagarin" OptionC="" OptionD="" Answer="2" />
+	<Question ID="488" Content="Đám cháy loại A thuộc loại đám cháy nào?" OptionA="Cháy vật liệu rắn" OptionB="Cháy chất lỏng và cháy vật liệu rắn nóng chảy" OptionC="cháy gas" OptionD="lửa kim loại" Answer="1" />
+	<Question ID="489" Content="Người ta chia đất trên trái đất thành mấy châu lục?" OptionA="5" OptionB="6" OptionC="7" OptionD="8" Answer="3" />
+	<Question ID="490" Content="Ai là tác giả của bức tranh Trung Quốc “Ông già ngu ngốc chuyển núi”?" OptionA="Ngô Đạo Tử" OptionB="Trương Đại Thiên" OptionC="Từ Bắc Hồng" OptionD="" Answer="3" />
+	<Question ID="491" Content="Điều kiện nào sau đây không đủ điều kiện để cháy?" OptionA="nồng độ nhất định của chất dễ cháy" OptionB="hàm lượng oxy nhất định" OptionC="Một lượng năng lượng đánh lửa nhất định" OptionD="Một số vật phẩm dễ nổ" Answer="4" />
+	<Question ID="492" Content="Bạn có biết ban đầu Internet được sử dụng để làm gì không?" OptionA="nhà" OptionB="dân sự" OptionC="công nghiệp quân sự" OptionD="" Answer="3" />
+	<Question ID="493" Content="Bạn có biết năng lượng sạch nhất là gì không?" OptionA="dầu" OptionB="khí tự nhiên" OptionC="khí sinh học" OptionD="năng lượng mặt trời" Answer="4" />
+	<Question ID="494" Content="Bộ phận nào sau đây không phải là bộ phận của bình chữa cháy?" OptionA="xi lanh" OptionB="cái đầu" OptionC="vòi phun" OptionD="ống nước" Answer="4" />
+	<Question ID="495" Content="Bạn có biết cơ quan giải độc của cơ thể con người nằm ở đâu không?" OptionA="trái tim" OptionB="phổi" OptionC="Gan" OptionD="thận" Answer="3" />
+	<Question ID="496" Content="Domingo, một trong ba giọng nam cao vĩ đại nhất thế giới, đến từ đâu?" OptionA="người Bồ Đào Nha" OptionB="người Ý" OptionC="người Tây Ban Nha" OptionD="người Canada" Answer="3" />
+	<Question ID="497" Content="Bộ phận nào sau đây không phải là bộ phận của vòi chữa cháy?" OptionA="van" OptionB="Cửa xả nước" OptionC="vỏ" OptionD="à" Answer="4" />
+	<Question ID="498" Content="Hoa gì biến mất nhanh chóng?" OptionA="tia lửa" OptionB="hoa nhài" OptionC="hoa sen" OptionD="" Answer="1" />
+	<Question ID="499" Content="Thứ gì chứa đầy thủy tinh và thích cưỡi mũi như ngựa?" OptionA="cốc thủy tinh" OptionB="kính" OptionC="ấm đun nước" OptionD="" Answer="2" />
+	<Question ID="500" Content="Nguyên tắc nào sau đây không phải là nguyên tắc cơ bản của việc chữa cháy bằng nước?" OptionA="làm mát" OptionB="làm ngạt thở" OptionC="hành động hóa học" OptionD="" Answer="3" />
+	<Question ID="501" Content="Cái gì không cháy trong lửa và không chìm trong nước?" OptionA="than củi" OptionB="củi" OptionC="đá viên" OptionD="" Answer="3" />
+	<Question ID="502" Content="Bạn có thể làm gì mà bạn không thể tự giúp mình?" OptionA="làm bài tập về nhà" OptionB="làm việc nhà" OptionC="đang mơ" OptionD="" Answer="3" />
 	<Question ID="503" Content="Khi phát hiện đám cháy trong nhà, việc đầu tiên cần làm là gì?" OptionA="Quay video đăng mạng xã hội" OptionB="Hô hoán báo động, nhanh chóng thoát hiểm và gọi ngay 114" OptionC="Vào gầm giường trốn" OptionD="Tìm đồ chơi mang theo" Answer="2" />
-	<Question ID="504" Content="四个人搬木头，猜一个字。" OptionA="森" OptionB="李" OptionC="杰" OptionD="" Answer="3" />
-	<Question ID="505" Content="元旦是几月几日？" OptionA="2月1日" OptionB="1月1日" OptionC="1月2日" OptionD="12月30日" Answer="2" />
-	<Question ID="506" Content="牙膏的泡沫是越多越好吗？" OptionA="是" OptionB="不是" OptionC="" OptionD="" Answer="2" />
-	<Question ID="507" Content="一人一张口，口下长只手，猜一个字。" OptionA="好" OptionB="盒" OptionC="拿" OptionD="" Answer="3" />
-	<Question ID="508" Content="根据闪点将可燃液体分为几类？" OptionA="1类" OptionB="2类" OptionC="3类" OptionD="4类" Answer="3" />
-	<Question ID="509" Content="谁的脚常年走路不穿鞋？" OptionA="医生" OptionB="囚犯" OptionC="动物" OptionD="" Answer="3" />
-	<Question ID="510" Content="一大二小，猜一个字。" OptionA="好" OptionB="奈" OptionC="茶" OptionD="" Answer="2" />
-	<Question ID="511" Content="按照火灾大小标准划分，火灾共分为哪几类？" OptionA="特别重大火灾、重大火灾、较大火灾、一般火灾" OptionB="特别重大火灾、重大火灾、较大火灾" OptionC="重大火灾、较大火灾、一般火灾" OptionD="特别重大火灾、较大火灾、一般火灾" Answer="1" />
-	<Question ID="512" Content="视而不见，听而不闻，打一个字。" OptionA="见" OptionB="欣" OptionC="祈" OptionD="" Answer="3" />
-	<Question ID="513" Content="内蒙古自治区是哪天成立的？" OptionA="3月1日" OptionB="4月1日" OptionC="5月1日" OptionD="6月1日" Answer="3" />
-	<Question ID="514" Content="歇后语“按下葫芦浮起瓢”，后面是什么？" OptionA="顾此失彼" OptionB="丢三落四" OptionC="各显神通" OptionD="突如其来" Answer="1" />
-	<Question ID="515" Content="澳门由哪几个岛组成？" OptionA="砀甾岛" OptionB="澳门半岛" OptionC="陆环岛" OptionD="以上都是" Answer="4" />
-	<Question ID="516" Content="巴拿马运河建造于哪一年？" OptionA="1992年" OptionB="1962年" OptionC="1932年" OptionD="1912年" Answer="4" />
-	<Question ID="517" Content="第一个诺贝尔奖是颁给哪国人的？" OptionA="美国" OptionB="法国" OptionC="德国" OptionD="英国" Answer="3" />
-	<Question ID="518" Content="一斗米，猜一个字。" OptionA="科" OptionB="抖" OptionC="料" OptionD="" Answer="3" />
-	<Question ID="519" Content="电视机是哪国人发明的？" OptionA="苏格兰人" OptionB="美国人" OptionC="法国人" OptionD="" Answer="1" />
-	<Question ID="520" Content="第一台计算机在什么时候诞生？" OptionA="1944" OptionB="1945" OptionC="1946" OptionD="1947" Answer="3" />
-	<Question ID="521" Content="一人在内，猜一个字。" OptionA="合" OptionB="两" OptionC="肉" OptionD="" Answer="3" />
+	<Question ID="504" Content="Bộ phận nào giúp rô-bốt nhận biết vật cản phía trước?" OptionA="Bánh xe" OptionB="Động cơ" OptionC="Cảm biến khoảng cách" OptionD="" Answer="3" />
+	<Question ID="505" Content="Ngày đầu năm mới là khi nào?" OptionA="ngày 1 tháng 2" OptionB="ngày 1 tháng 1" OptionC="ngày 2 tháng 1" OptionD="ngày 30 tháng 12" Answer="2" />
+	<Question ID="506" Content="Kem đánh răng càng nhiều bọt thì càng tốt?" OptionA="Có" OptionB="Không" OptionC="" OptionD="" Answer="2" />
+	<Question ID="507" Content="Muốn hai bánh răng truyền chuyển động cho nhau, chúng cần làm gì?" OptionA="Đặt cách xa nhau" OptionB="Sơn cùng màu" OptionC="Ăn khớp răng" OptionD="" Answer="3" />
+	<Question ID="508" Content="Chất lỏng dễ cháy được phân loại theo điểm chớp cháy của chúng như thế nào?" OptionA="Loại 1" OptionB="Loại 2" OptionC="Loại 3" OptionD="Loại 4" Answer="3" />
+	<Question ID="509" Content="Ai đi bộ mà không mang giày quanh năm?" OptionA="bác sĩ" OptionB="tù nhân" OptionC="động vật" OptionD="" Answer="3" />
+	<Question ID="510" Content="Trong mạch điện đơn giản, bộ phận nào cấp năng lượng?" OptionA="Công tắc" OptionB="Pin" OptionC="Bóng đèn" OptionD="" Answer="2" />
+	<Question ID="511" Content="Theo tiêu chuẩn quy mô đám cháy, các đám cháy được chia thành những loại nào?" OptionA="Cháy cực kỳ nghiêm trọng, cháy lớn, cháy lớn, cháy chung" OptionB="Hỏa hoạn cực kỳ nghiêm trọng, cháy lớn, cháy lớn" OptionC="Cháy lớn, cháy lớn, cháy chung" OptionD="Cháy cực kỳ nghiêm trọng, cháy lớn, cháy chung" Answer="1" />
+	<Question ID="512" Content="Nhắm mắt làm ngơ, nghe mà không nghe, gõ một chữ." OptionA="xem" OptionB="hạnh phúc" OptionC="cầu nguyện" OptionD="" Answer="3" />
+	<Question ID="513" Content="Khu tự trị Nội Mông được thành lập khi nào?" OptionA="ngày 1 tháng 3" OptionB="ngày 1 tháng 4" OptionC="ngày 1 tháng 5" OptionD="ngày 1 tháng 6" Answer="3" />
+	<Question ID="514" Content="Câu nói “Bấm bầu thì muôi sẽ nổi” là như thế nào?" OptionA="Tập trung vào cái này và đánh mất cái kia" OptionB="Mất tất cả mọi thứ" OptionC="Mỗi người đều thể hiện sức mạnh đặc biệt của mình" OptionD="đột nhiên" Answer="1" />
+	<Question ID="515" Content="Ma Cao bao gồm bao nhiêu hòn đảo?" OptionA="Đảo nguy hiểm" OptionB="bán đảo Ma Cao" OptionC="Lục Hoàn Đạo" OptionD="Tất cả những điều trên" Answer="4" />
+	<Question ID="516" Content="Kênh đào Panama được xây dựng vào năm nào?" OptionA="1992" OptionB="1962" OptionC="1932" OptionD="1912" Answer="4" />
+	<Question ID="517" Content="Giải Nobel đầu tiên được trao cho quốc gia nào?" OptionA="Hoa Kỳ" OptionB="Pháp" OptionC="nước Đức" OptionD="Vương quốc Anh" Answer="3" />
+	<Question ID="518" Content="Vật liệu nào bị nam châm hút mạnh?" OptionA="Gỗ" OptionB="Nhựa" OptionC="Sắt" OptionD="" Answer="3" />
+	<Question ID="519" Content="Nước nào phát minh ra tivi?" OptionA="người Scotland" OptionB="người mỹ" OptionC="người pháp" OptionD="" Answer="1" />
+	<Question ID="520" Content="Chiếc máy tính đầu tiên ra đời khi nào?" OptionA="1944" OptionB="1945" OptionC="1946" OptionD="1947" Answer="3" />
+	<Question ID="521" Content="Thiết bị nào chuyển dữ liệu giữa các mạng máy tính?" OptionA="Bàn phím" OptionB="Loa" OptionC="Bộ định tuyến" OptionD="" Answer="3" />
 	<Question ID="522" Content="Nước nguyên chất bắt đầu sôi và chuyển thành thể khí ở điều kiện tiêu chuẩn tại bao nhiêu độ C?" OptionA="100 độ C" OptionB="80 độ C" OptionC="90 độ C" OptionD="120 độ C" Answer="1" />
-	<Question ID="523" Content="“为中华之崛起而读书。”这句名言出自谁之口？" OptionA="毛泽东" OptionB="朱德" OptionC="周恩来" OptionD="孙中山" Answer="3" />
-	<Question ID="524" Content="一口吃掉牛尾巴，猜一个字。" OptionA="号" OptionB="高" OptionC="告" OptionD="" Answer="3" />
+	<Question ID="523" Content="“Hãy đọc vì sự trỗi dậy của Trung Quốc.” Ai đã nói câu nói nổi tiếng này?" OptionA="Mao Trạch Đông" OptionB="Chu Đức" OptionC="Chu Ân Lai" OptionD="Tôn Trung Sơn" Answer="3" />
+	<Question ID="524" Content="Muốn đo nhiệt độ môi trường, ta dùng loại cảm biến nào?" OptionA="Cảm biến âm thanh" OptionB="Cảm biến ánh sáng" OptionC="Cảm biến nhiệt độ" OptionD="" Answer="3" />
 	<Question ID="525" Content="Vận tốc ánh sáng truyền trong môi trường chân không xấp xỉ đạt bao nhiêu km mỗi giây?" OptionA="Khoảng 300.000 km/s" OptionB="Khoảng 3.000 km/s" OptionC="Khoảng 30.000 km/s" OptionD="Khoảng 1.000.000 km/s" Answer="1" />
-	<Question ID="526" Content="电灯是由谁发明的？" OptionA="爱迪生" OptionB="诺贝尔" OptionC="哥白尼" OptionD="" Answer="1" />
-	<Question ID="527" Content="《沁园春 雪》的作者是谁？" OptionA="李白" OptionB="李清照" OptionC="毛泽东" OptionD="白居易" Answer="3" />
-	<Question ID="528" Content="一口咬定，猜一个字。" OptionA="交" OptionB="饺" OptionC="娇" OptionD="" Answer="1" />
-	<Question ID="529" Content="“书籍是人类进步的阶梯”这句话是谁说的？" OptionA="高尔基" OptionB="牛顿" OptionC="鲁迅" OptionD="马克思" Answer="1" />
+	<Question ID="526" Content="Ai đã phát minh ra đèn điện?" OptionA="Edison" OptionB="Nobel" OptionC="Copernicus" OptionD="" Answer="1" />
+	<Question ID="527" Content="Tác giả cuốn “Tuyết xuân ở Tần Nguyên” là ai?" OptionA="Lý Bạch" OptionB="Lý Thanh Chiêu" OptionC="Mao Trạch Đông" OptionD="Bạch Cư Dị" Answer="3" />
+	<Question ID="528" Content="Đèn giao thông màu đỏ báo người đi đường làm gì?" OptionA="Dừng lại" OptionB="Đi nhanh hơn" OptionC="Rẽ phải ngay" OptionD="" Answer="1" />
+	<Question ID="529" Content="Ai đã nói “Sách là nấc thang tiến bộ của con người”?" OptionA="Gorky" OptionB="newton" OptionC="Lỗ Tấn" OptionD="Marx" Answer="1" />
 	<Question ID="530" Content="Loài cây nào có khả năng sinh sống tốt trong môi trường sa mạc khô hạn nhờ thân mọng nước và lá biến thành gai?" OptionA="Cây xương rồng" OptionB="Cây dương xỉ" OptionC="Cây thông" OptionD="Cây bèo tây" Answer="1" />
-	<Question ID="531" Content="哪种水果可以止咳？" OptionA="苹果" OptionB="梨子" OptionC="香蕉" OptionD="桃子" Answer="2" />
-	<Question ID="532" Content="一月七日，猜一个字。" OptionA="指" OptionB="旨" OptionC="脂" OptionD="" Answer="3" />
-	<Question ID="533" Content="马是怎么睡觉的？" OptionA="站着睡" OptionB="躺着睡" OptionC="站着，躺着都可睡" OptionD="" Answer="1" />
-	<Question ID="534" Content="《梦溪笔谈》的作者是谁？" OptionA="沈括" OptionB="苏颂" OptionC="毕升" OptionD="" Answer="1" />
+	<Question ID="531" Content="Loại trái cây nào có thể giảm ho?" OptionA="táo" OptionB="Lê" OptionC="chuối" OptionD="đào" Answer="2" />
+	<Question ID="532" Content="Đậu Đậu thường bắt đầu lớn lên ở đâu?" OptionA="Trong túi đồ" OptionB="Trong xe máy" OptionC="Trong chậu nuôi" OptionD="" Answer="3" />
+	<Question ID="533" Content="Ngựa ngủ như thế nào?" OptionA="ngủ đứng" OptionB="nằm xuống ngủ" OptionC="Bạn có thể ngủ đứng hoặc nằm" OptionD="" Answer="1" />
+	<Question ID="534" Content="Tác giả cuốn “Mạnh Tây Bi Đàm” là ai?" OptionA="Thẩm Quốc" OptionB="Tô Song" OptionC="Bi Sheng" OptionD="" Answer="1" />
 	<Question ID="535" Content="Côn trùng nào được coi là 'kiến trúc sư tự nhiên' chăm chỉ hút mật hoa và thụ phấn cho cây trồng?" OptionA="Con ong mật" OptionB="Con bướm" OptionC="Con ruồi" OptionD="Con chuồn chuồn" Answer="1" />
-	<Question ID="536" Content="一加一，猜一个字。" OptionA="十" OptionB="王" OptionC="干" OptionD="" Answer="2" />
-	<Question ID="537" Content="有田园诗人之称的是谁？" OptionA="杜甫" OptionB="李贺" OptionC="孟浩然" OptionD="陶渊明" Answer="4" />
-	<Question ID="538" Content="月亮围绕什么东西转？" OptionA="太阳" OptionB="地球" OptionC="水星" OptionD="木星" Answer="2" />
-	<Question ID="539" Content="地球被什么包围着？" OptionA="星空" OptionB="没有被子" OptionC="海水" OptionD="大气层" Answer="4" />
-	<Question ID="540" Content="一家十一口，猜一个字。" OptionA="吉" OptionB="合" OptionC="古" OptionD="" Answer="1" />
-	<Question ID="541" Content="下列哪项不是春节的习俗？" OptionA="吃粽子" OptionB="贴春联" OptionC="吃年夜饭" OptionD="包饺子" Answer="1" />
+	<Question ID="536" Content="Một ngày có bao nhiêu giờ?" OptionA="12" OptionB="24" OptionC="30" OptionD="" Answer="2" />
+	<Question ID="537" Content="Ai được mệnh danh là nhà thơ đồng quê?" OptionA="Đỗ Phủ" OptionB="Lý Hà" OptionC="Mạnh Hạo Nhiên" OptionD="Đào Uyên Minh" Answer="4" />
+	<Question ID="538" Content="Mặt trăng quay quanh cái gì?" OptionA="mặt trời" OptionB="trái đất" OptionC="Thủy ngân" OptionD="Sao Mộc" Answer="2" />
+	<Question ID="539" Content="Trái đất được bao quanh bởi gì?" OptionA="bầu trời đầy sao" OptionB="không có chăn" OptionC="nước biển" OptionD="bầu không khí" Answer="4" />
+	<Question ID="540" Content="Nước ở thể rắn được gọi là gì?" OptionA="Băng" OptionB="Hơi nước" OptionC="Sương" OptionD="" Answer="1" />
+	<Question ID="541" Content="Phong tục nào sau đây không phải là phong tục trong dịp Tết?" OptionA="Ăn bánh bao" OptionB="Dán câu đối lễ hội mùa xuân" OptionC="Ăn tối đêm giao thừa" OptionD="làm bánh bao" Answer="1" />
 	<Question ID="542" Content="Đơn vị nhỏ nhất cấu tạo nên mọi vật chất sống trong tự nhiên là gì?" OptionA="Tế bào" OptionB="Nguyên tử" OptionC="Phân tử" OptionD="Mô" Answer="1" />
-	<Question ID="543" Content="电池的发明人是谁？" OptionA="哥白尼" OptionB="爱迪生" OptionC="伏特" OptionD="富兰克林" Answer="3" />
-	<Question ID="544" Content="一只狗四个口，猜一个字。" OptionA="器" OptionB="拳" OptionC="品" OptionD="" Answer="1" />
-	<Question ID="545" Content="泰山在哪个省？" OptionA="山东" OptionB="河北" OptionC="陕西" OptionD="安徽" Answer="1" />
-	<Question ID="546" Content="法国的首都在哪里？" OptionA="伦敦" OptionB="巴黎" OptionC="纽约" OptionD="罗马" Answer="2" />
-	<Question ID="547" Content="最大的两栖动物是什么？" OptionA="娃娃鱼" OptionB="鳄鱼" OptionC="海龟" OptionD="水母" Answer="1" />
-	<Question ID="548" Content="一箭穿心，猜一个字。" OptionA="蕊" OptionB="必" OptionC="芯" OptionD="" Answer="2" />
-	<Question ID="549" Content="英国的首都在哪里？" OptionA="伦敦" OptionB="巴黎" OptionC="罗马" OptionD="华盛顿" Answer="1" />
-	<Question ID="550" Content="最早的农作物是什么？" OptionA="水稻" OptionB="大豆" OptionC="玉米" OptionD="小麦" Answer="4" />
-	<Question ID="551" Content="远视力表检查视力时，检查距离为多少？" OptionA="2米" OptionB="3米" OptionC="4米" OptionD="5米" Answer="4" />
-	<Question ID="552" Content="一边是水，一边是山，猜一个字。" OptionA="衫" OptionB="杉" OptionC="汕" OptionD="" Answer="3" />
-	<Question ID="553" Content="美国的首都在哪里？" OptionA="纽约" OptionB="芝加哥" OptionC="旧金山" OptionD="华盛顿" Answer="4" />
-	<Question ID="554" Content="郁金香是什么国家的国花？" OptionA="法国" OptionB="瑞士" OptionC="冰岛" OptionD="荷兰" Answer="4" />
-	<Question ID="555" Content="什么花最大?" OptionA="喇叭花" OptionB="鸡冠花" OptionC="大王花" OptionD="向日葵" Answer="3" />
-	<Question ID="556" Content="九只鸟，猜一个字。" OptionA="鸠" OptionB="旭" OptionC="轨" OptionD="" Answer="1" />
-	<Question ID="557" Content="谁发明了麻醉术？" OptionA="华佗" OptionB="扁鹊" OptionC="李时珍" OptionD="孙思邈" Answer="1" />
-	<Question ID="558" Content="橡皮是谁发明的？" OptionA="钱学森" OptionB="爱迪生" OptionC="伏特" OptionD="" Answer="2" />
-	<Question ID="559" Content="什么动物是被人类最早驯养的？" OptionA="鸡" OptionB="鸭" OptionC="鹅" OptionD="鱼" Answer="1" />
-	<Question ID="560" Content="九号，猜一个字。" OptionA="旭" OptionB="丸" OptionC="轨" OptionD="" Answer="1" />
-	<Question ID="561" Content="最高的哺乳动物是什么？" OptionA="大象" OptionB="长颈鹿" OptionC="野牛" OptionD="恐龙" Answer="2" />
-	<Question ID="562" Content="代表着和平的植物是什么？" OptionA="樟树" OptionB="柳条" OptionC="橄榄枝" OptionD="" Answer="3" />
-	<Question ID="563" Content="UFO是什么的标志？" OptionA="恒星" OptionB="外星人" OptionC="飞碟" OptionD="" Answer="3" />
-	<Question ID="564" Content="人不在其位，猜一个字。" OptionA="粒" OptionB="立" OptionC="笠" OptionD="" Answer="2" />
-	<Question ID="565" Content="不给仙人掌浇水，最多能活几年？" OptionA="1年" OptionB="3年" OptionC="6年" OptionD="8年" Answer="3" />
-	<Question ID="566" Content="飞机是谁发明的？" OptionA="莱特兄弟" OptionB="爱迪生" OptionC="伏特" OptionD="瓦特" Answer="1" />
-	<Question ID="567" Content="最古老的文学体是什么？" OptionA="小说" OptionB="诗歌" OptionC="散文" OptionD="" Answer="2" />
-	<Question ID="568" Content="弱视的危害有哪些？" OptionA="视力低下" OptionB="影响立体视觉发育" OptionC="以上都是" OptionD="" Answer="3" />
-	<Question ID="569" Content="八十八，猜一个字。" OptionA="众" OptionB="米" OptionC="茶" OptionD="" Answer="2" />
+	<Question ID="543" Content="Ai là người phát minh ra pin?" OptionA="Copernicus" OptionB="Edison" OptionC="vôn" OptionD="Franklin" Answer="3" />
+	<Question ID="544" Content="Bộ phận nào của cây hút nước từ đất?" OptionA="Rễ" OptionB="Lá" OptionC="Hoa" OptionD="" Answer="1" />
+	<Question ID="545" Content="Núi Tài ở tỉnh nào?" OptionA="Sơn Đông" OptionB="Hà Bắc" OptionC="Thiểm Tây" OptionD="An Huy" Answer="1" />
+	<Question ID="546" Content="Thủ đô của Pháp ở đâu?" OptionA="Luân Đôn" OptionB="Paris" OptionC="New York" OptionD="Rome" Answer="2" />
+	<Question ID="547" Content="Động vật lưỡng cư lớn nhất là gì?" OptionA="kỳ nhông khổng lồ" OptionB="cá sấu" OptionC="rùa biển" OptionD="sứa" Answer="1" />
+	<Question ID="548" Content="Rô-bốt hết điện thì nên làm gì để tiếp tục hoạt động?" OptionA="Sơn vỏ mới" OptionB="Sạc pin" OptionC="Đổi còi" OptionD="" Answer="2" />
+	<Question ID="549" Content="Thủ đô của nước Anh ở đâu?" OptionA="Luân Đôn" OptionB="Paris" OptionC="Rome" OptionD="Washington" Answer="1" />
+	<Question ID="550" Content="Các loại cây trồng sớm nhất là gì?" OptionA="cơm" OptionB="đậu nành" OptionC="ngô" OptionD="lúa mì" Answer="4" />
+	<Question ID="551" Content="Khi sử dụng biểu đồ khoảng cách để kiểm tra thị lực, khoảng cách cần kiểm tra là bao nhiêu?" OptionA="2 mét" OptionB="3 mét" OptionC="4 mét" OptionD="5 mét" Answer="4" />
+	<Question ID="552" Content="Con người đang sống trên hành tinh nào?" OptionA="Sao Hỏa" OptionB="Sao Kim" OptionC="Trái Đất" OptionD="" Answer="3" />
+	<Question ID="553" Content="Thủ đô của Hoa Kỳ ở đâu?" OptionA="New York" OptionB="Chicago" OptionC="san francisco" OptionD="Washington" Answer="4" />
+	<Question ID="554" Content="Hoa tulip là quốc hoa của nước nào?" OptionA="Pháp" OptionB="Thụy Sĩ" OptionC="Iceland" OptionD="Hà Lan" Answer="4" />
+	<Question ID="555" Content="Bông hoa nào lớn nhất?" OptionA="vinh quang buổi sáng" OptionB="tổ ong" OptionC="Rafflesia" OptionD="hoa hướng dương" Answer="3" />
+	<Question ID="556" Content="Dụng cụ nào giúp quan sát vật rất nhỏ?" OptionA="Kính hiển vi" OptionB="Kính râm" OptionC="Ống nhòm" OptionD="" Answer="1" />
+	<Question ID="557" Content="Ai đã phát minh ra thuốc mê?" OptionA="Hoa Đà" OptionB="Biển Quế" OptionC="Lý Thời Trân" OptionD="Tôn Tư Miêu" Answer="1" />
+	<Question ID="558" Content="Ai đã phát minh ra cao su?" OptionA="Tiền Tuyết Sâm" OptionB="Edison" OptionC="vôn" OptionD="" Answer="2" />
+	<Question ID="559" Content="Con vật nào được con người thuần hóa đầu tiên?" OptionA="gà" OptionB="con vịt" OptionC="ngỗng" OptionD="cá" Answer="1" />
+	<Question ID="560" Content="Môi trường nào sau đây truyền được âm thanh?" OptionA="Không khí" OptionB="Chân không" OptionC="Bóng tối" OptionD="" Answer="1" />
+	<Question ID="561" Content="Động vật có vú cao nhất là gì?" OptionA="con voi" OptionB="hươu cao cổ" OptionC="bò rừng bizon" OptionD="khủng long" Answer="2" />
+	<Question ID="562" Content="Cây gì tượng trưng cho hòa bình?" OptionA="cây long não" OptionB="liễu gai" OptionC="cành ô liu" OptionD="" Answer="3" />
+	<Question ID="563" Content="Dấu hiệu của UFO là gì?" OptionA="ngôi sao" OptionB="người ngoài hành tinh" OptionC="đĩa bay" OptionD="" Answer="3" />
+	<Question ID="564" Content="Đèn giao thông màu xanh báo điều gì?" OptionA="Phải dừng" OptionB="Được đi" OptionC="Chờ đèn đỏ" OptionD="" Answer="2" />
+	<Question ID="565" Content="Cây xương rồng có thể sống được bao nhiêu năm mà không cần tưới nước?" OptionA="1 năm" OptionB="3 năm" OptionC="6 năm" OptionD="8 năm" Answer="3" />
+	<Question ID="566" Content="Ai đã phát minh ra máy bay?" OptionA="anh em nhà wright" OptionB="Edison" OptionC="vôn" OptionD="Watt" Answer="1" />
+	<Question ID="567" Content="Cơ thể lâu đời nhất của văn học là gì?" OptionA="tiểu thuyết" OptionB="thơ ca" OptionC="văn xuôi" OptionD="" Answer="2" />
+	<Question ID="568" Content="Sự nguy hiểm của nhược thị là gì?" OptionA="thị lực kém" OptionB="Ảnh hưởng đến sự phát triển của tầm nhìn lập thể" OptionC="Tất cả những điều trên" OptionD="" Answer="3" />
+	<Question ID="569" Content="Mặt Trăng quay quanh hành tinh nào?" OptionA="Sao Hỏa" OptionB="Trái Đất" OptionC="Sao Mộc" OptionD="" Answer="2" />
 	<Question ID="570" Content="Loại khí nào cần thiết cho quá trình hô hấp của con người và hầu hết các sinh vật hiếu khí trên Trái Đất?" OptionA="Khí Oxy" OptionB="Khí Cacbonic" OptionC="Khí Mêtan" OptionD="Khí Nitơ" Answer="1" />
-	<Question ID="571" Content="世界上第一个两次获得若贝尔奖的人是谁？" OptionA="居里夫人" OptionB="爱迪生" OptionC="爱因斯坦" OptionD="" Answer="1" />
-	<Question ID="572" Content="厨师帽是哪国人发明的？" OptionA="美国" OptionB="英国" OptionC="法国" OptionD="德国" Answer="3" />
+	<Question ID="571" Content="Dụng cụ nào giúp quan sát tế bào?" OptionA="Kính hiển vi" OptionB="Kính râm" OptionC="Ống nhòm" OptionD="" Answer="1" />
+	<Question ID="572" Content="Nước nào phát minh ra mũ đầu bếp?" OptionA="Hoa Kỳ" OptionB="Vương quốc Anh" OptionC="Pháp" OptionD="nước Đức" Answer="3" />
 	<Question ID="573" Content="Nguồn năng lượng tự nhiên vô tận chiếu sáng và sưởi ấm toàn bộ Trái Đất đến từ đâu?" OptionA="Mặt Trời" OptionB="Mặt Trăng" OptionC="Sao Kim" OptionD="Các vì sao xa" Answer="1" />
-	<Question ID="574" Content="十月十日，武昌起义，猜一个字。" OptionA="林" OptionB="朝" OptionC="汁" OptionD="" Answer="2" />
-	<Question ID="575" Content="长期大量饮酒对人体的哪个脏器损害最严重？ " OptionA="心脏" OptionB="肝脏" OptionC="肾脏" OptionD="" Answer="2" />
-	<Question ID="576" Content="预防接种是为了什么？" OptionA="预防癌症" OptionB="预防传染病" OptionC="预防中毒" OptionD="" Answer="2" />
-	<Question ID="577" Content="如果不吃早餐，血液里缺少什么，大脑功能就会受到影响？" OptionA="脂肪" OptionB="维生素" OptionC="葡萄糖" OptionD="" Answer="3" />
-	<Question ID="578" Content="夏季在烈日下剧烈运动出汗过多时，为预防中暑应多喝什么？" OptionA="糖水" OptionB="淡盐水" OptionC="白开水" OptionD="茶叶水" Answer="2" />
-	<Question ID="579" Content="下列说法中正确的是？" OptionA="夏天趴在桌上睡午觉很舒服" OptionB="晚上睡得晚点没关系，早上多睡一会儿补回来" OptionC="正常人的睡姿应取右侧卧位" OptionD="" Answer="3" />
+	<Question ID="574" Content="Pin lắp sai chiều trong đồ chơi thì nên làm gì?" OptionA="Đập mạnh đồ chơi" OptionB="Lắp lại đúng cực" OptionC="Đổ nước vào" OptionD="" Answer="2" />
+	<Question ID="575" Content="Cơ quan nào của cơ thể con người bị tổn hại nhiều nhất khi uống rượu nhiều trong thời gian dài?" OptionA="trái tim" OptionB="Gan" OptionC="thận" OptionD="" Answer="2" />
+	<Question ID="576" Content="Tiêm chủng để làm gì?" OptionA="ngăn ngừa ung thư" OptionB="Ngăn ngừa các bệnh truyền nhiễm" OptionC="Ngăn ngừa ngộ độc" OptionD="" Answer="2" />
+	<Question ID="577" Content="Nếu không ăn sáng, máu thiếu chất gì sẽ ảnh hưởng tới chức năng não?" OptionA="béo" OptionB="vitamin" OptionC="Glucose" OptionD="" Answer="3" />
+	<Question ID="578" Content="Khi đổ mồ hôi quá nhiều khi tập luyện vất vả dưới cái nắng như thiêu đốt vào mùa hè, nên uống gì để chống say nắng?" OptionA="Nước đường" OptionB="Nước muối nhẹ" OptionC="nước đun sôi" OptionD="nước trà" Answer="2" />
+	<Question ID="579" Content="Phát biểu nào sau đây là đúng?" OptionA="Thật thoải mái khi nằm xuống bàn và chợp mắt vào mùa hè" OptionB="Không có vấn đề gì nếu bạn đi ngủ muộn vào ban đêm, chỉ cần bù đắp bằng cách ngủ lâu hơn một chút vào buổi sáng." OptionC="Tư thế ngủ của người bình thường nên nằm nghiêng bên phải" OptionD="" Answer="3" />
 	<Question ID="580" Content="Nếu phát hiện có người bị điện giật, bước quan trọng đầu tiên cần làm ngay là gì?" OptionA="Dùng tay không kéo nạn nhân ra" OptionB="Nhanh chóng ngắt cầu dao/nguồn điện an toàn" OptionC="Đổ nước vào người nạn nhân" OptionD="Đứng yên quan sát" Answer="2" />
-	<Question ID="581" Content="不在街边小铺吃未经严格消毒的食品，有利于预防什么疾病？" OptionA="甲型肝炎" OptionB="乙型肝炎" OptionC="肾炎" OptionD="" Answer="1" />
-	<Question ID="582" Content="发生龋齿的主要原因是什么？" OptionA="牙发育畸形" OptionB="偏食营养不良" OptionC="口腔不洁有细菌存在" OptionD="" Answer="3" />
-	<Question ID="583" Content="以下哪种食物富含微量元素碘？" OptionA="苹果" OptionB="胡萝卜" OptionC="海带" OptionD="" Answer="3" />
-	<Question ID="584" Content="当你心情不好或碰到自己难以解决的问题时，应该怎么做？" OptionA="不上课，痛痛快快出去玩" OptionB="一个人默默忍受，生闷气" OptionC="去和老师、父母、同学说，请求帮助" OptionD="" Answer="3" />
-	<Question ID="585" Content="世界爱眼日是每年的哪一天？" OptionA="9月20日" OptionB="6月6日" OptionC="4月25日" OptionD="" Answer="2" />
-	<Question ID="586" Content="人的眼睛为了看清远近物体，起调节作用的是什么？" OptionA="房水" OptionB="晶状体" OptionC="玻璃体" OptionD="" Answer="2" />
-	<Question ID="587" Content="儿童随着年龄的增长，眼轴的长度会怎样变化？" OptionA="增长" OptionB="缩短" OptionC="不变" OptionD="" Answer="1" />
-	<Question ID="588" Content="连续看电视最好不要超过多长时间？" OptionA="1小时" OptionB="2小时" OptionC="3小时" OptionD="" Answer="1" />
-	<Question ID="589" Content="下列哪种颜色可以抗眼疲劳？" OptionA="白色" OptionB="绿色" OptionC="红色" OptionD="黑色" Answer="2" />
+	<Question ID="581" Content="Có thể phòng ngừa những bệnh gì nếu không ăn thực phẩm chưa được tiệt trùng mua ngoài đường?" OptionA="Viêm gan A" OptionB="Viêm gan B" OptionC="Viêm thận" OptionD="" Answer="1" />
+	<Question ID="582" Content="Nguyên nhân chính gây sâu răng là gì?" OptionA="Răng phát triển bất thường" OptionB="Nhật thực một phần và suy dinh dưỡng" OptionC="Miệng bẩn chứa vi khuẩn" OptionD="" Answer="3" />
+	<Question ID="583" Content="Loại thực phẩm nào sau đây giàu nguyên tố vi lượng iốt?" OptionA="táo" OptionB="cà rốt" OptionC="tảo bẹ" OptionD="" Answer="3" />
+	<Question ID="584" Content="Bạn nên làm gì khi tâm trạng không tốt hoặc gặp phải vấn đề không thể giải quyết?" OptionA="Không có lớp học, chỉ cần ra ngoài chơi" OptionB="Một người âm thầm chịu đựng và hờn dỗi" OptionC="Hãy nói chuyện với giáo viên, phụ huynh và bạn học của bạn và yêu cầu giúp đỡ." OptionD="" Answer="3" />
+	<Question ID="585" Content="Ngày Chăm sóc Mắt Thế giới hàng năm diễn ra vào ngày nào?" OptionA="ngày 20 tháng 9" OptionB="ngày 6 tháng 6" OptionC="ngày 25 tháng 4" OptionD="" Answer="2" />
+	<Question ID="586" Content="Chức năng điều chỉnh của mắt người để nhìn rõ các vật ở xa và gần là gì?" OptionA="Nước hài hước" OptionB="ống kính" OptionC="Thể thuỷ tinh" OptionD="" Answer="2" />
+	<Question ID="587" Content="Chiều dài trục mắt của trẻ thay đổi như thế nào khi lớn lên?" OptionA="tăng trưởng" OptionB="rút ngắn" OptionC="không thay đổi" OptionD="" Answer="1" />
+	<Question ID="588" Content="Không nên xem TV liên tục trong bao lâu?" OptionA="1 giờ" OptionB="2 giờ" OptionC="3 giờ" OptionD="" Answer="1" />
+	<Question ID="589" Content="Which of the following colors can combat eye fatigue?" OptionA="trắng" OptionB="màu xanh lá cây" OptionC="màu đỏ" OptionD="màu đen" Answer="2" />
 	<Question ID="590" Content="Con gì đầu đội hai sừng, bốn chân guốc sắt kéo cày đồng sâu?" OptionA="Con trâu" OptionB="Con ngựa" OptionC="Con hươu" OptionD="Con dê" Answer="1" />
 	<Question ID="591" Content="Con gì cõng ngôi nhà trên lưng, đi đâu cũng bò chậm chạp từng bước?" OptionA="Con ốc sên (hoặc con rùa)" OptionB="Con cua" OptionC="Con tôm" OptionD="Con cá chép" Answer="1" />
-	<Question ID="592" Content="为了预防近视，下列措施中哪项是错误的？" OptionA="不要在光线太暗或直射阳光下看书" OptionB="不要在走路乘车时看书" OptionC="连续长时间看书" OptionD="" Answer="3" />
-	<Question ID="593" Content="上下难分，猜一个字。" OptionA="卡" OptionB="肯" OptionC="吓" OptionD="" Answer="1" />
+	<Question ID="592" Content="Để phòng tránh cận thị, biện pháp nào sau đây là sai?" OptionA="Không đọc ở nơi có ánh sáng quá mờ hoặc dưới ánh nắng trực tiếp" OptionB="Đừng đọc khi đang đi bộ hoặc đang ngồi trên ô tô" OptionC="Đọc liên tục trong thời gian dài" OptionD="" Answer="3" />
+	<Question ID="593" Content="Một hình tam giác có mấy cạnh?" OptionA="3" OptionB="4" OptionC="5" OptionD="" Answer="1" />
 	<Question ID="594" Content="Vệ tinh tự nhiên duy nhất quay quanh hành tinh Trái Đất của chúng ta là gì?" OptionA="Mặt Trăng" OptionB="Sao Hỏa" OptionC="Sao Kim" OptionD="Trạm vũ trụ" Answer="1" />
-	<Question ID="595" Content="下列哪项不是导致青少年肥胖症的因素？" OptionA="吃甜食过多" OptionB="吃肥肉过多" OptionC="吃瘦肉过多" OptionD="吃蔬菜、水果过多" Answer="4" />
-	<Question ID="596" Content="以下哪种做法不会引起近视？" OptionA="趴在桌上看书写字" OptionB="躺在床上看书" OptionC="连续看书1小时休息片刻或远眺" OptionD="" Answer="3" />
-	<Question ID="597" Content="在什么年龄时期最易患缺铁性贫血？" OptionA="婴幼儿时期" OptionB="儿童时期" OptionC="青春发育时期" OptionD="中老年时期" Answer="3" />
-	<Question ID="598" Content="通常情况下，最容易吸收的糖是什么？" OptionA="乳糖" OptionB="葡萄糖" OptionC="蔗糖" OptionD="麦芽糖" Answer="2" />
-	<Question ID="599" Content="看书写字正确坐姿应做到三个一，下面错误的是哪个？" OptionA="眼与书距离1米" OptionB="笔尖与手指距离1寸" OptionC="胸与桌缘距离一拳" OptionD="" Answer="1" />
-	<Question ID="600" Content="人体中氮的唯一来源是哪类营养素？" OptionA="蛋白质" OptionB="碳水化合物" OptionC="脂肪" OptionD="维生素" Answer="1" />
+	<Question ID="595" Content="Yếu tố nào sau đây không phải là nguyên nhân gây béo phì ở thanh thiếu niên?" OptionA="ăn quá nhiều đồ ngọt" OptionB="Ăn quá nhiều chất béo" OptionC="Ăn quá nhiều thịt nạc" OptionD="Ăn quá nhiều rau và trái cây" Answer="4" />
+	<Question ID="596" Content="Những thói quen nào sau đây không gây cận thị?" OptionA="Nằm trên bàn đọc và viết" OptionB="Nằm trên giường đọc sách" OptionC="Đọc sách liên tục 1 tiếng, nghỉ ngơi hoặc nhìn xa" OptionD="" Answer="3" />
+	<Question ID="597" Content="Ở độ tuổi nào bạn dễ bị thiếu máu do thiếu sắt nhất?" OptionA="thời thơ ấu" OptionB="tuổi thơ" OptionC="tuổi dậy thì" OptionD="Người trung niên và người già" Answer="3" />
+	<Question ID="598" Content="Thông thường, loại đường dễ hấp thụ nhất là gì?" OptionA="Lactose" OptionB="Glucose" OptionC="đường sucrose" OptionD="mạch nha" Answer="2" />
+	<Question ID="599" Content="Tư thế ngồi đúng để đọc và viết phải là ba tư thế. Điều nào sau đây là sai?" OptionA="Khoảng cách giữa mắt và sách là 1m" OptionB="Khoảng cách giữa đầu bút và ngón tay là 1 inch" OptionC="Khoảng cách giữa ngực và mép bàn là một cú đấm" OptionD="" Answer="1" />
+	<Question ID="600" Content="Loại chất dinh dưỡng nào là nguồn nitơ duy nhất trong cơ thể con người?" OptionA="chất đạm" OptionB="carbohydrate" OptionC="béo" OptionD="vitamin" Answer="1" />
 </Questions>

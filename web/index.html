@@ -7,7 +7,7 @@
   <link rel="icon" type="image/png" href="/assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
   <script src="/js/moly-audio.js"></script>
   <script src="/js/moly-dock.js"></script>
   <script src="/js/moly-notify.js"></script>
@@ -923,7 +923,7 @@
         </div>
       </div>
 
-      <!-- Khung Đăng Nhập Cư Dân Nhanh (Chuẩn Cổng Game 61.com) -->
+      <!-- Khung Đăng Nhập Cư Dân Nhanh (Chuẩn Cổng Game Moly VN) -->
       <aside class="aqua-panel aqua-panel-warm portal-login-card" aria-label="Cổng Đăng Nhập Cư Dân">
         <div class="portal-login-mascot-row">
           <img src="/assets/game_ui/mole_mascot.png" alt="Chuột Chũi Moly">
@@ -1409,22 +1409,22 @@
               </div>
 
               <!-- Khi CHƯA đăng nhập: Bắt buộc tra cứu & xác thực đúng nhân vật trước khi mua -->
-              <div id="rc-guest-view" style="background: #0f172a; border: 1px solid #334155; border-radius: 8px; padding: 10px 12px; margin-bottom: 10px;">
-                <label class="modal-label" style="font-size: 12px;">Nhập ID Moly của nhân vật cần mua:</label>
+              <div id="rc-guest-view" style="background: rgba(240, 249, 255, 0.94); border: 1.5px solid rgba(56, 189, 248, 0.45); border-radius: 14px; padding: 12px 14px; margin-bottom: 12px; color: #0e3a63;">
+                <label class="modal-label" style="font-size: 13px; color: #0e3a63; font-weight: 700;">Nhập ID Moly của nhân vật cần mua:</label>
                 <div style="display: flex; gap: 8px; margin-bottom: 6px;">
-                  <input type="text" id="recharge-uid-input" class="modal-input" placeholder="VD: 64298193 hoặc 00000000" style="margin-bottom: 0; padding: 7px 10px; font-size: 13px;">
-                  <button type="button" class="nav-btn nav-btn-primary" style="padding: 7px 12px; font-size: 12px; white-space: nowrap;" onclick="verifyRechargeCharacter()"><img src="/assets/icons/game-search.png" class="moly-ui-ico" alt=""> Xác Thực</button>
+                  <input type="text" id="recharge-uid-input" class="modal-input" placeholder="VD: 64298193 hoặc 00000000" style="margin-bottom: 0; padding: 8px 12px; font-size: 14px;">
+                  <button type="button" class="nav-btn nav-btn-primary" style="padding: 8px 14px; font-size: 13px; white-space: nowrap;" onclick="verifyRechargeCharacter()"><img src="/assets/icons/game-search.png" class="moly-ui-ico" alt=""> Xác Thực</button>
                 </div>
                 
-                <div id="rc-target-card" style="display: none; background: rgba(30, 41, 59, 0.95); border: 1px solid #3b82f6; border-radius: 8px; padding: 8px 10px; margin-top: 6px;">
-                  <div style="font-size: 11px; color: #38bdf8; font-weight: bold;">✅ Đã Tìm Thấy Nhân Vật:</div>
+                <div id="rc-target-card" style="display: none; background: #ffffff; border: 1.5px solid #38bdf8; border-radius: 12px; padding: 10px 12px; margin-top: 8px; color: #0e3a63;">
+                  <div style="font-size: 12px; color: #0284c7; font-weight: bold;">✅ Đã Tìm Thấy Nhân Vật:</div>
                   <div style="display: flex; justify-content: space-between; align-items: center; margin: 3px 0;">
-                    <strong id="rc-target-nickname" style="font-size: 13px; color: #fde047;">-</strong>
-                    <span id="rc-target-vip" class="badge" style="background: #7c3aed; color: #fff; padding: 2px 6px; border-radius: 4px; font-size: 10.5px;">VIP 1</span>
+                    <strong id="rc-target-nickname" style="font-size: 14px; color: #c2410c;">-</strong>
+                    <span id="rc-target-vip" class="badge" style="background: #7c3aed; color: #fff; padding: 2px 8px; border-radius: 6px; font-size: 11px;">VIP 1</span>
                   </div>
-                  <div style="font-size: 11px; color: #cbd5e1;">Tài khoản: <span id="rc-target-uname">-</span> &bull; Số Đậu: <span id="rc-target-beans">0</span></div>
+                  <div style="font-size: 12px; color: #36597a;">Tài khoản: <span id="rc-target-uname">-</span> &bull; Số Đậu: <span id="rc-target-beans">0</span></div>
                   
-                  <label style="display: flex; align-items: center; gap: 6px; margin-top: 6px; font-size: 11.5px; color: #a7f3d0; cursor: pointer;">
+                  <label style="display: flex; align-items: center; gap: 6px; margin-top: 6px; font-size: 12px; color: #047857; font-weight: 700; cursor: pointer;">
                     <input type="checkbox" id="rc-confirm-checkbox" onchange="handleTargetConfirmChange(this.checked)"> Tôi xác nhận mua Đậu cho nhân vật này
                   </label>
                 </div>
@@ -1434,15 +1434,15 @@
 
             <!-- CHỌN 3 PHƯƠNG THỨC NẠP ĐẬU -->
             <div style="margin-bottom: 12px;">
-              <label class="modal-label" style="font-size: 12px; font-weight: bold; color: #fde047;">Chọn Phương Thức Nạp:</label>
+              <label class="modal-label" style="font-size: 13px; font-weight: bold;">Chọn Phương Thức Nạp:</label>
               <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin-top: 4px;">
-                <button type="button" id="rc-method-btn-bank" class="nav-btn" style="background: rgba(246, 168, 40, 0.2); color: #fde047; padding: 8px 4px; font-size: 11.5px; font-weight: bold; border: 2px solid #f59e0b; border-radius: 8px;" onclick="switchRechargeMethod('bank')">
+                <button type="button" id="rc-method-btn-bank" class="nav-btn rc-method-btn is-active" onclick="switchRechargeMethod('bank')">
                   <img src="/assets/icons/game-bank.png" class="moly-ui-ico" alt=""> Ngân Hàng
                 </button>
-                <button type="button" id="rc-method-btn-zalopay" class="nav-btn" style="background: #1e293b; color: #94a3b8; padding: 8px 4px; font-size: 11.5px; font-weight: bold; border: 2px solid #334155; border-radius: 8px;" onclick="switchRechargeMethod('zalopay')">
+                <button type="button" id="rc-method-btn-zalopay" class="nav-btn rc-method-btn" onclick="switchRechargeMethod('zalopay')">
                   <img src="/assets/icons/game-android.png" class="moly-ui-ico" alt=""> ZaloPay
                 </button>
-                <button type="button" id="rc-method-btn-card" class="nav-btn" style="background: #1e293b; color: #94a3b8; padding: 8px 4px; font-size: 11.5px; font-weight: bold; border: 2px solid #334155; border-radius: 8px;" onclick="switchRechargeMethod('card')">
+                <button type="button" id="rc-method-btn-card" class="nav-btn rc-method-btn" onclick="switchRechargeMethod('card')">
                   <img src="/assets/icons/game-bank.png" class="moly-ui-ico" alt=""> Thẻ Cào
                 </button>
               </div>
@@ -1626,8 +1626,8 @@
         </div>
         <button class="modal-close" onclick="closeGiftcodeModal()" title="Đóng cửa sổ (ESC)">&times;</button>
       </div>
-      <p style="color: #94a3b8; font-size: 12px; margin-bottom: 12px;">
-        Nhập ID Moly của bạn và Mã quà tặng (Mã tân thủ: <strong style="color: #fde047;">TANTHU2026</strong> (+100 Đậu, VIP 3 ngày), <strong style="color: #fde047;">MOLYVIET</strong> (+200 Đậu, VIP 7 ngày)):
+      <p style="color: #36597a; font-size: 13px; margin-bottom: 12px;">
+        Nhập ID Moly của bạn và Mã quà tặng (Mã tân thủ: <strong style="color: #c2410c;">TANTHU2026</strong> (+100 Đậu, VIP 3 ngày), <strong style="color: #c2410c;">MOLYVIET</strong> (+200 Đậu, VIP 7 ngày)):
       </p>
       <form onsubmit="handleRedeemGiftcode(event)">
         <label class="modal-label">ID Moly Của Bạn</label>
@@ -1667,11 +1667,11 @@
         <input type="number" id="lamu-uid-input" class="modal-input" placeholder="Nhập ID Moly của bạn (VD: 10000001)" style="margin-bottom: 0;">
         <button type="button" class="nav-btn nav-btn-primary" onclick="fetchLamuSpeciesStatus()">Kiểm Tra</button>
       </div>
-      <div id="lamu-status-card" style="display: none; background: #0f172a; border-radius: 8px; padding: 12px; margin-bottom: 12px; border: 1px solid #334155;">
+      <div id="lamu-status-card" style="display: none; background: rgba(240, 249, 255, 0.94); border-radius: 14px; padding: 12px; margin-bottom: 12px; border: 1.5px solid rgba(56, 189, 248, 0.45); color: #0e3a63;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
           <div>
-            <span style="color: #94a3b8; font-size: 12px;">Đang đồng hành:</span>
-            <strong id="lamu-cur-name" style="color: #fde047; font-size: 14px; margin-left: 6px;">-</strong>
+            <span style="color: #36597a; font-size: 12px;">Đang đồng hành:</span>
+            <strong id="lamu-cur-name" style="color: #c2410c; font-size: 14px; margin-left: 6px;">-</strong>
           </div>
           <div>
             <span id="lamu-vip-badge" class="badge" style="background: #7c3aed; color: #fff; padding: 2px 8px; border-radius: 4px; font-size: 11px;">VIP -</span>
@@ -1714,19 +1714,19 @@
         <button type="button" class="nav-btn nav-btn-primary" onclick="handleLookupUser()">Tra Cứu</button>
       </div>
       
-      <div id="lookup-result-card" style="display: none; background: #0f172a; border: 1px solid #334155; border-radius: 8px; padding: 14px; margin-bottom: 10px;">
+      <div id="lookup-result-card" style="display: none; background: rgba(240, 249, 255, 0.94); border: 1.5px solid rgba(56, 189, 248, 0.45); border-radius: 14px; padding: 14px; margin-bottom: 10px; color: #0e3a63;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
           <div>
-            <strong id="lookup-res-nickname" style="font-size: 16px; color: #38bdf8;">-</strong>
-            <div style="font-size: 12px; color: #94a3b8;">Tài khoản: <span id="lookup-res-uname" style="color: #fff;">-</span></div>
+            <strong id="lookup-res-nickname" style="font-size: 16px; color: #0284c7;">-</strong>
+            <div style="font-size: 12px; color: #36597a;">Tài khoản: <span id="lookup-res-uname" style="color: #0e3a63; font-weight: 700;">-</span></div>
           </div>
           <span id="lookup-res-vip" class="badge" style="background: #7c3aed; color: #fff; padding: 4px 10px; border-radius: 6px; font-size: 12px;">VIP -</span>
         </div>
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; font-size: 12px; color: #cbd5e1; border-top: 1px solid #1e293b; padding-top: 8px;">
-          <div>ID Moly: <strong id="lookup-res-uid" style="color: #fde047;">-</strong></div>
-          <div>Đậu Vàng: <strong id="lookup-res-beans" style="color: #fde047;">0</strong> Đậu</div>
-          <div>Điểm Tích Lũy: <strong id="lookup-res-points" style="color: #10b981;">0</strong></div>
-          <div>Trạng thái: <span style="color: #34d399; font-weight: bold;">Hợp lệ</span></div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; font-size: 12px; color: #36597a; border-top: 1px solid rgba(56, 189, 248, 0.3); padding-top: 8px;">
+          <div>ID Moly: <strong id="lookup-res-uid" style="color: #c2410c;">-</strong></div>
+          <div>Đậu Vàng: <strong id="lookup-res-beans" style="color: #c2410c;">0</strong> Đậu</div>
+          <div>Điểm Tích Lũy: <strong id="lookup-res-points" style="color: #047857;">0</strong></div>
+          <div>Trạng thái: <span style="color: #059669; font-weight: bold;">Hợp lệ</span></div>
         </div>
       </div>
       <div id="lookup-error-msg" style="display: none; font-size: 12px; color: #ef4444; margin-bottom: 10px;"></div>
@@ -1741,12 +1741,12 @@
   <!-- ================= MODAL: BẢN TIN VƯƠNG QUỐC (TIN TỨC & HƯỚNG DẪN TÂN THỦ) ================= -->
   <div id="modal-news" class="modal-overlay" onclick="if(event.target===this){closeNewsModal();}">
     <div class="modal-box" style="max-width: 840px; max-height: 88vh; display: flex; flex-direction: column;">
-      <div class="modal-header" style="margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid rgba(255, 255, 255, 0.15);">
+      <div class="modal-header" style="margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid rgba(56, 189, 248, 0.35);">
         <div style="display: flex; align-items: center; gap: 10px;">
-          <button type="button" class="nav-btn" style="background: rgba(255,255,255,0.1); color: #fff; padding: 5px 12px; font-size: 12px; border-radius: 9999px;" onclick="closeNewsModal()">← Trở lại</button>
+          <button type="button" class="nav-btn" style="background: #e2e8f0; color: #0e3a63; padding: 5px 12px; font-size: 13px; border-radius: 9999px;" onclick="closeNewsModal()">← Trở lại</button>
           <div>
-            <h3 style="font-size: 17px; font-weight: 800; color: #ffffff; margin: 0;"><img src="/assets/icons/game-news.png" class="moly-ui-ico" alt=""> BẢN TIN VƯƠNG QUỐC CHUỘT CHŨI (SỐ 128)</h3>
-            <span style="font-size: 11px; color: #94a3b8;">Cập nhật tin tức, sự kiện &amp; cẩm nang hướng dẫn chơi game mới nhất</span>
+            <h3 style="font-size: 18px; font-weight: 800; color: #0e3a63; margin: 0;"><img src="/assets/icons/game-news.png" class="moly-ui-ico" alt=""> BẢN TIN VƯƠNG QUỐC CHUỘT CHŨI (SỐ 128)</h3>
+            <span style="font-size: 12px; color: #36597a;">Cập nhật tin tức, sự kiện &amp; cẩm nang hướng dẫn chơi game mới nhất</span>
           </div>
         </div>
         <button class="modal-close" onclick="closeNewsModal()" title="Đóng cửa sổ (ESC)">&times;</button>
@@ -3033,43 +3033,26 @@
       const viewZalo = document.getElementById("rc-method-zalopay-view");
       const viewCard = document.getElementById("rc-method-card-view");
 
-      // Reset buttons style
-      [btnBank, btnZalo, btnCard].forEach(b => {
-        if (b) {
-          b.style.background = "#1e293b";
-          b.style.color = "#94a3b8";
-          b.style.borderColor = "#334155";
-        }
-      });
+      if (btnBank) btnBank.classList.remove("is-active", "is-active-zalo");
+      if (btnZalo) btnZalo.classList.remove("is-active", "is-active-zalo");
+      if (btnCard) btnCard.classList.remove("is-active", "is-active-zalo");
 
       if (viewBank) viewBank.style.display = "none";
       if (viewZalo) viewZalo.style.display = "none";
       if (viewCard) viewCard.style.display = "none";
 
       if (method === 'bank') {
-        if (btnBank) {
-          btnBank.style.background = "rgba(246, 168, 40, 0.25)";
-          btnBank.style.color = "#fde047";
-          btnBank.style.borderColor = "#f59e0b";
-        }
+        if (btnBank) btnBank.classList.add("is-active");
         if (viewBank) viewBank.style.display = "block";
         if (chipsBox) chipsBox.style.display = "block";
         ensureQrCodeGenerated();
       } else if (method === 'zalopay') {
-        if (btnZalo) {
-          btnZalo.style.background = "rgba(0, 104, 255, 0.25)";
-          btnZalo.style.color = "#60a5fa";
-          btnZalo.style.borderColor = "#0068ff";
-        }
+        if (btnZalo) btnZalo.classList.add("is-active-zalo");
         if (viewZalo) viewZalo.style.display = "block";
         if (chipsBox) chipsBox.style.display = "block";
         ensureQrCodeGenerated();
       } else {
-        if (btnCard) {
-          btnCard.style.background = "#ff7e1b";
-          btnCard.style.color = "#fff";
-          btnCard.style.borderColor = "#ea580c";
-        }
+        if (btnCard) btnCard.classList.add("is-active");
         if (viewCard) viewCard.style.display = "block";
         if (chipsBox) chipsBox.style.display = "none";
       }

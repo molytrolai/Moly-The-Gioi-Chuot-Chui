@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 		<Npc ID="10007" Layer="depthLevel" Name="Bác Bồ Đề" Ex="487" Ey="328" Cmd="s" Param="3" AddTaskOption="1" /> 
@@ -12,43 +12,43 @@
 	<Talks>
 		<Talk ID="999" NpcID="10007" Face="正常" Msg="ZZZ~~~" Option="……" Cmd="act" Param="fatherDayOver" AddTaskOption="1" />
 		
-		<Talk ID="121" NpcID="10228" Face="正常" Msg="嗯，Cư dân Moly，中秋节快乐" Option="送你20个月饼" Cmd="act" Param="getMoonCakePrize" />
-		<Talk ID="122" NpcID="10228" Face="正常" Msg="幸运的月饼给他人带来好运，也会给自己带来好运的，这是我给你的好运礼物，请收下！" Option="Bạn khách sáo quá" Cmd="act" Param="getPrize" />
+		<Talk ID="121" NpcID="10228" Face="正常" Msg="Thôi, Cư dân Moly, Trung thu vui vẻ nhé" Option="Tôi sẽ tặng bạn 20 cái bánh trung thu" Cmd="act" Param="getMoonCakePrize" />
+		<Talk ID="122" NpcID="10228" Face="正常" Msg="Bánh trung thu may mắn mang lại may mắn cho người khác và cũng sẽ mang lại may mắn cho chính bạn. Đây là món quà may mắn của tôi dành cho bạn, hãy nhận nó!" Option="Bạn khách sáo quá" Cmd="act" Param="getPrize" />
 		<Talk ID="123" NpcID="10228" Face="正常" Msg="Không cần khách sáo vậy đâu, bạn đã tặng bánh trung thu cho mình rồi mà" Option="Ừm, được rồi" Cmd="none" Param="" />
 	
-		<Talk ID="1" NpcID="10228" Face="正常" Msg="嚯嚯嚯，你好我是Bác Bồ Đề，你找我有什么事？" Option="我马上去看看~" Cmd="none" Param="1" AddTaskOption="1" />
-		<Talk ID="2" NpcID="10007" Face="正常" Msg="Cư dân Moly，你要好好学习，天天向上，长大也能像大伯一样强！" Option="帮忙打工$报名上课！$Không có việc gì đâu!" Cmd="act$act$none" Param="putao_Work$putao_class$6" AddTaskOption="1" />
+		<Talk ID="1" NpcID="10228" Face="正常" Msg="Ho ho ho, xin chào, tôi là Bác Bồ Đề, bạn muốn gì ở tôi?" Option="Tôi sẽ đi xem ngay~" Cmd="none" Param="1" AddTaskOption="1" />
+		<Talk ID="2" NpcID="10007" Face="正常" Msg="Cư dân Moly, bạn hãy chăm chỉ học tập và tiến bộ mỗi ngày nhé. Khi lớn lên, bạn có thể mạnh mẽ như chú của mình!" Option="Trợ giúp công việc$Đăng ký một lớp học!$Không có việc gì đâu!" Cmd="act$act$none" Param="putao_Work$putao_class$6" AddTaskOption="1" />
 	    
-		<Talk ID="3" NpcID="10007" Face="正常" Msg="嚯嚯嚯，你好我是Bác Bồ Đề，你找我有什么事？" Option="我先逛逛" Cmd="null" Param="none" AddTaskOption="1" />
-		<Talk ID="4" NpcID="10183" Face="正常" Msg="那个……这……这位头发很少，胡子倒很多的老爷爷不会就是Bác Bồ Đề吧？" Option="嘘~~~要懂礼貌！这位就是Bác Bồ Đề！" Cmd="s" Param="5" />
-		<Talk ID="5" NpcID="10007" Face="正常" Msg="{$username}，你带的这是……" Option="这是迪迪拉给我的神秘天使宝宝！它很想来拜访一下Bác Bồ Đề您！" Cmd="s" Param="6" />
-		<Talk ID="6" NpcID="10007" Face="正常" Msg="热烈欢迎！那你一定要带它到庄园四处逛逛，好好款待一下这位小客人！" Option="嘻嘻~~~我知道！一定热情款待！" Cmd="act" Param="putiTalkOver" />
+		<Talk ID="3" NpcID="10007" Face="正常" Msg="Ho ho ho, xin chào, tôi là Bác Bồ Đề, bạn muốn gì ở tôi?" Option="Tôi sẽ đi dạo trước" Cmd="null" Param="none" AddTaskOption="1" />
+		<Talk ID="4" NpcID="10183" Face="正常" Msg="Cái đó... ông già này... ông già tóc rất ít và nhiều râu này không thể là Bác Bồ Đề phải không?" Option="Suỵt~~~ Hãy lịch sự đi! Đây là Bác Bồ Đề!" Cmd="s" Param="5" />
+		<Talk ID="5" NpcID="10007" Face="正常" Msg="{$username}, đây là thứ cậu mang tới..." Option="Đây là thiên thần bí ẩn mà Didira đã tặng cho tôi! Nó rất muốn đến thăm bác Bồ Đề!" Cmd="s" Param="6" />
+		<Talk ID="6" NpcID="10007" Face="正常" Msg="Nhiệt liệt chào mừng! Vậy thì bạn phải mang nó đi khắp trang viên và đối xử thật tốt với vị khách nhỏ này!" Option="Hehe~~~Tôi biết rồi! Phải được chào đón nồng nhiệt!" Cmd="act" Param="putiTalkOver" />
 		
-		<Talk ID="10" NpcID="10007" Face="正常" Msg="亲爱的Cư dân Moly，你知道绘画老师每天要做点什么事吗？" Option="这个……教我们画画呀" Cmd="s" Param="11" />
-		<Talk ID="11" NpcID="10007" Face="正常" Msg="哈哈，除了教画画外，是不是先得为你们准备上课的材料呢？" Option="对哦，我怎么没想到，那要怎么准备呢？快告诉我吧" Cmd="s" Param="12" />
-		<Talk ID="12" NpcID="10007" Face="正常" Msg="恩，你得先去庄园找一下看看哪些图比较适合学生临摹呢？" Option="好类，弱弱问下，有提示吗？" Cmd="s" Param="13" />
-		<Talk ID="13" NpcID="10007" Face="正常" Msg="好吧，看你这么用心，就告诉你吧，在小游戏里找找看噢。" Option="小游戏？临摹绘画有关的？ 那不是摩摩来找茬吗！哈哈" Cmd="act" Param="openSearchGame" />
+		<Talk ID="10" NpcID="10007" Face="正常" Msg="Thưa Cư dân Moly, bạn có biết hàng ngày người thầy dạy vẽ phải làm gì không?" Option="Đây...dạy chúng ta cách vẽ" Cmd="s" Param="11" />
+		<Talk ID="11" NpcID="10007" Face="正常" Msg="Haha, ngoài việc dạy vẽ ra, tôi có cần chuẩn bị tài liệu cho lớp trước không?" Option="Vâng, tại sao tôi không nghĩ ra điều đó? Tôi nên chuẩn bị như thế nào? nói nhanh cho tôi biết" Cmd="s" Param="12" />
+		<Talk ID="12" NpcID="10007" Face="正常" Msg="Thôi, trước tiên phải đến trang viên xem hình nào phù hợp hơn để học sinh sao chép?" Option="Tuyệt vời, tôi tò mò, bạn có lời khuyên nào không?" Cmd="s" Param="13" />
+		<Talk ID="13" NpcID="10007" Face="正常" Msg="Được rồi, thấy cậu chăm chú như vậy, tôi sẽ nói cho cậu biết. Hãy tìm nó trong trò chơi nhỏ." Option="Trò chơi nhỏ? Có liên quan gì đến việc sao chép tranh? Không phải Momo đang tìm rắc rối sao? Haha" Cmd="act" Param="openSearchGame" />
 		
-		<Talk ID="14" NpcID="10007" Face="正常" Msg="亲爱的Cư dân Moly，你知道音乐老师每天要做点什么事吗？" Option="这个……不就教我们唱歌咯" Cmd="s" Param="15" />
-		<Talk ID="15" NpcID="10007" Face="正常" Msg="呵呵，是先要教会学生五线谱，那才算的上真正的音乐呢" Option="哦~说的也是，呵呵，去哪里教他们呢？" Cmd="s" Param="16" />
-		<Talk ID="16" NpcID="10007" Face="正常" Msg="好吧，给你点提示，就在我们庄园里的小游戏中寻找吧" Option="小游戏？ 五线谱音乐？ 哈，我想到了，Lamu艺术课！" Cmd="s" Param="17" />
-		<Talk ID="17" NpcID="10007" Face="正常" Msg="真是个聪明Cư dân Moly，希望你可以成为“好老师”哦" Option="放心吧，我一定会用心学习和教导的！" Cmd="act" Param="musicLesson" />
+		<Talk ID="14" NpcID="10007" Face="正常" Msg="Thưa Cư dân Moly, bạn có biết hằng ngày giáo viên dạy nhạc làm gì không?" Option="Cái này... chỉ dạy chúng tôi cách hát thôi" Cmd="s" Param="15" />
+		<Talk ID="15" NpcID="10007" Face="正常" Msg="Haha, học sinh phải được dạy nhân viên trước thì mới có thể coi là âm nhạc thực sự." Option="Ồ ~ Đúng vậy, haha, tôi có thể dạy họ ở đâu?" Cmd="s" Param="16" />
+		<Talk ID="16" NpcID="10007" Face="正常" Msg="Chà, để tôi cho bạn một số gợi ý, hãy tìm chúng trong các trò chơi nhỏ trong trang viên của chúng tôi." Option="Trò chơi nhỏ? Âm nhạc của nhân viên? Ha, tôi nghĩ ra rồi, lớp nghệ thuật Lamu!" Cmd="s" Param="17" />
+		<Talk ID="17" NpcID="10007" Face="正常" Msg="Thật là một Cư dân Moly thông minh, mong bạn có thể trở thành một “thầy giỏi”" Option="Đừng lo lắng, tôi nhất định sẽ học và dạy bằng cả trái tim!" Cmd="act" Param="musicLesson" />
 		
 		
-		<Talk ID="30" NpcID="10007" Face="正常" Msg="嚯嚯~庄园周年庆到来啦！你真是个乖摩尔，还记得给我送邀请函！" Option="庆怎么能少可大伯您呢！（摩尔爱跳完舞条一支舞蹈）" Cmd="s" Param="31" />
-		<Talk ID="31" NpcID="10007" Face="正常" Msg="舞会邀请函？霍霍大伯耍剑厉害，这跳舞嘛……" Option="大伯，我来教您。" Cmd="act" Param="beginGame" />
+		<Talk ID="30" NpcID="10007" Face="正常" Msg="Hoho~ Ngày kỷ niệm của trang viên đã đến rồi! Cậu ngoan quá, nhớ gửi thiệp mời cho tôi nhé!" Option="Làm sao con có thể nhớ chú được, chú ơi! (Moly thích kết thúc điệu nhảy bằng một điệu nhảy)" Cmd="s" Param="31" />
+		<Talk ID="31" NpcID="10007" Face="正常" Msg="Lời mời vũ hội? Chú Hoắc Hỏa giỏi kiếm thuật, nhưng điệu nhảy này..." Option="Bác ơi để em dạy bác nhé." Cmd="act" Param="beginGame" />
 		<Talk ID="32" NpcID="10007" Face="正常" Msg="Ủa! Thư mời này hình như không phải gửi cho mình, hu hu hu~ Buồn quá đi!" Option="Ngại quá, mình nhầm rồi o(╯□╰)o" Cmd="null" Param="none" />
 		
-		<Talk ID="200" NpcID="10007" Face="正常" Msg=" 哦，是{$username}来啦，有什么事吗？" Option="摩灵世界的泰尼长老想找您聊一聊。" Cmd="s" Param="201" />
-		<Talk ID="201" NpcID="10007" Face="正常" Msg="摩灵世界的大长老？这确实有必要去好好和它聊一聊关于庄园和摩灵世界的事情……{$username}，谢谢你啦。这件事我会记在心上的。" Option="那我先走了，Bác Bồ Đề再见~" Cmd="act" Param="letterTaskOver" />
-		<Talk ID="300" NpcID="10007" Face="正常" Msg="火神杯临近，让我来考考你吧：每年的火神杯都在几月举行？" Option="八月$七月" Cmd="s$s" Param="301$302" />
-		<Talk ID="301" NpcID="10007" Face="正常" Msg="恭喜Cư dân Moly，答对啦。火神杯在每年的八月准时举办." Option="谢谢Bác Bồ Đề。" Cmd="act" Param="questionOver" />
-		<Talk ID="302" NpcID="10007" Face="正常" Msg="太可惜，答错了。Cư dân Moly应该再仔细想想。" Option="我再想想" Cmd="none" Param="ss" />
-		<Talk ID="310" NpcID="10007" Face="正常" Msg="火神杯临近，让我来考考你吧： 竞技比赛的精神是什么？" Option="友谊第一，比赛第二。$比赛第一，友谊第二。" Cmd="s$s" Param="311$312" />
-		<Talk ID="311" NpcID="10007" Face="正常" Msg="恭喜Cư dân Moly，答对啦。友谊比比赛结果更重要。" Option="谢谢Bác Bồ Đề。" Cmd="act" Param="questionOver" />
-		<Talk ID="312" NpcID="10007" Face="正常" Msg="太可惜，答错了。友谊比比赛结果更重要。" Option="哦，我知道啦。" Cmd="none" Param="ss" />
-		<Talk ID="320" NpcID="10007" Face="正常" Msg="火神杯临近，让我来考考你吧：庄园里已经举办过多少届火神杯？" Option="四届$十届" Cmd="s$s" Param="321$322" />
-		<Talk ID="321" NpcID="10007" Face="正常" Msg="恭喜Cư dân Moly，答对啦。火神杯已经举办了四届了。" Option="谢谢Bác Bồ Đề。" Cmd="act" Param="questionOver" />
-		<Talk ID="322" NpcID="10007" Face="正常" Msg="太可惜，答错了。Cư dân Moly应该再仔细想想。" Option="哦，我知道啦。" Cmd="none" Param="ss" />
+		<Talk ID="200" NpcID="10007" Face="正常" Msg="Ồ vâng{$username}Thôi nào, có chuyện gì thế?" Option="Trưởng lão Taini từ Moring World muốn trò chuyện với bạn." Cmd="s" Param="201" />
+		<Talk ID="201" NpcID="10007" Face="正常" Msg="Đại trưởng lão của Moring World? Thực sự cần thiết phải trò chuyện vui vẻ với nó về trang viên và thế giới Moring...{$username}, Cảm ơn. Tôi sẽ ghi nhớ điều này." Option="Vậy tôi đi trước nhé Bác Bồ ĐềTạm biệt~" Cmd="act" Param="letterTaskOver" />
+		<Talk ID="300" NpcID="10007" Face="正常" Msg="Vulcan Cup đang đến gần, để tôi thử thách bạn: Vulcan Cup được tổ chức hàng năm vào tháng nào?" Option="tháng Tám$tháng bảy" Cmd="s$s" Param="301$302" />
+		<Talk ID="301" NpcID="10007" Face="正常" Msg="Chúc mừng Cư dân Moly bạn đã có câu trả lời đúng. Vulcan Cup được tổ chức đúng thời gian vào tháng 8 hàng năm." Option="Cảm ơn Bác Bồ Đề." Cmd="act" Param="questionOver" />
+		<Talk ID="302" NpcID="10007" Face="正常" Msg="Thật đáng tiếc, tôi đã trả lời sai. Cư dân Moly nên suy nghĩ lại." Option="Tôi sẽ nghĩ về nó lần nữa" Cmd="none" Param="ss" />
+		<Talk ID="310" NpcID="10007" Face="正常" Msg="Vulcan Cup đang đến gần, để tôi thử thách bạn: Tinh thần của những trận đấu mang tính cạnh tranh là gì?" Option="Tình bạn là thứ nhất, thứ hai là sự cạnh tranh.$Cạnh tranh đầu tiên, tình bạn thứ hai." Cmd="s$s" Param="311$312" />
+		<Talk ID="311" NpcID="10007" Face="正常" Msg="Chúc mừng Cư dân Moly bạn đã có câu trả lời đúng. Tình bạn quan trọng hơn kết quả trận đấu." Option="Cảm ơn Bác Bồ Đề." Cmd="act" Param="questionOver" />
+		<Talk ID="312" NpcID="10007" Face="正常" Msg="Thật đáng tiếc, tôi đã trả lời sai. Tình bạn quan trọng hơn kết quả trận đấu." Option="Ồ, tôi biết." Cmd="none" Param="ss" />
+		<Talk ID="320" NpcID="10007" Face="正常" Msg="Vulcan Cup đang đến gần, để tôi kiểm tra bạn: Có bao nhiêu Vulcan Cup đã được tổ chức trong trang viên?" Option="buổi thứ tư$buổi thứ mười" Cmd="s$s" Param="321$322" />
+		<Talk ID="321" NpcID="10007" Face="正常" Msg="Chúc mừng Cư dân Moly bạn đã có câu trả lời đúng. Vulcan Cup đã được tổ chức bốn lần." Option="Cảm ơn Bác Bồ Đề." Cmd="act" Param="questionOver" />
+		<Talk ID="322" NpcID="10007" Face="正常" Msg="Thật đáng tiếc, tôi đã trả lời sai. Cư dân Moly nên suy nghĩ lại." Option="Ồ, tôi biết." Cmd="none" Param="ss" />
 	</Talks>
 </Map>

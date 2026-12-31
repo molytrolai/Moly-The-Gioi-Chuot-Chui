@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListAll>   
+ 
+      <item NPCID="47" NPCname="Công chúa Meme" NPCnamess="momo">
+		 <npcTips msg="no" tips="no" changID="no" Job="no" />
+		 
+      </item>
+
+</ListAll>

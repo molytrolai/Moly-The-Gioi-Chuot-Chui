@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 		
@@ -10,6 +10,6 @@
 	
 	<Talks>
 		
-		<Talk ID="99" NpcID="10148" Face="正常" Msg="谢谢你，{$username}，又找到了一颗黑暗种子，送你一些礼物以表谢意！我们一定要阻止零的阴谋！" Option="Đúng vậy! Tuyệt đối không để hắn đạt được mục đích!" Cmd="act" Param="getItemFour" AddTaskOption="1" />
+		<Talk ID="99" NpcID="10148" Face="正常" Msg="cảm ơn bạn,{$username}, Tôi đã tìm thấy một hạt giống bóng tối khác, và tôi sẽ tặng bạn một số quà để bày tỏ lòng biết ơn của mình! Chúng ta phải ngăn chặn âm mưu của Zero!" Option="Đúng vậy! Tuyệt đối không để hắn đạt được mục đích!" Cmd="act" Param="getItemFour" AddTaskOption="1" />
 	</Talks>
 </Map>

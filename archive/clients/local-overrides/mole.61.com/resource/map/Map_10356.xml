@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
-		<Npc ID="10240" Layer="depthLevel" Name="肖恩" Ex="535" Ey="233" Cmd="s" Param="341" Data="7" AddTaskOption="1" />
+		<Npc ID="10240" Layer="depthLevel" Name="Sean" Ex="535" Ey="233" Cmd="s" Param="341" Data="7" AddTaskOption="1" />
 		<Npc ID="10241" Layer="depthLevel" Name="Jesse" Ex="777" Ey="326" Cmd="s" Param="2" Data="8" AddTaskOption="1" />
 	</NpcList>
 	
@@ -17,16 +17,16 @@
 	</Triggers>
 	 
 	<Talks>
-		<Talk ID="1" NpcID="10240" Face="正常" Msg="HI，我叫肖恩。我的座右铭是干一行爱一行。" Option="你是做哪一行的？$我要和你做朋友！" Cmd="s$p" Param="3$PenguinFriendChoosePanel" />
-		<Talk ID="2" NpcID="10241" Face="正常" Msg="给我5Đậu Vàng，我就告诉你浮冰岛海湾的秘密，想知道这个天大的秘密嘛？" Option="我才不会给你呢！" Cmd="none" Param="12" />
-		<Talk ID="3" NpcID="10240" Face="正常" Msg=" 我是盗……不，我是导游。" Option="好吧！" Cmd="none" Param="3" />
+		<Talk ID="1" NpcID="10240" Face="正常" Msg="Xin chào, tên tôi là Sean. Phương châm của tôi là làm những gì bạn làm và yêu những gì bạn làm." Option="Bạn đang làm công việc gì?$Tôi muốn làm bạn với bạn!" Cmd="s$p" Param="3$PenguinFriendChoosePanel" />
+		<Talk ID="2" NpcID="10241" Face="正常" Msg="Hãy cho tôi 5 Đậu Vàng, tôi sẽ kể cho bạn nghe bí mật của vịnh nổi ở Iceland. Bạn có muốn biết bí mật lớn này không?" Option="Tôi sẽ không đưa nó cho bạn!" Cmd="none" Param="12" />
+		<Talk ID="3" NpcID="10240" Face="正常" Msg="Tôi là kẻ trộm... không, tôi là hướng dẫn viên du lịch." Option="Được rồi!" Cmd="none" Param="3" />
 		
-		<Talk ID="341" NpcID="10240" Face="正常" Msg="HI，我叫肖恩。我的座右铭是干一行爱一行。" Option="你是做哪一行的？$我要和你做朋友！" Cmd="s$p" Param="3$PenguinFriendChoosePanel" />
-		<Talk ID="342" NpcID="10240" Face="正常" Msg="HI，我叫肖恩。我的座右铭是干一行爱一行。" Option="肖恩，你是什么专业的？$你是做哪一行的？$我要和你做朋友！" Cmd="s$s$p" Param="343$3$PenguinFriendChoosePanel" />
-		<Talk ID="343" NpcID="10240" Face="正常" Msg="我是数学系的~所以我只喜欢和聪明人交朋友！" Option="完全看不出来。。。" Cmd="act" Param="npcSwapPrize" AddTaskOption="1" Data="7" />
+		<Talk ID="341" NpcID="10240" Face="正常" Msg="Xin chào, tên tôi là Sean. Phương châm của tôi là làm những gì bạn làm và yêu những gì bạn làm." Option="Bạn đang làm công việc gì?$Tôi muốn làm bạn với bạn!" Cmd="s$p" Param="3$PenguinFriendChoosePanel" />
+		<Talk ID="342" NpcID="10240" Face="正常" Msg="Xin chào, tên tôi là Sean. Phương châm của tôi là làm những gì bạn làm và yêu những gì bạn làm." Option="Sean, chuyên ngành của bạn là gì?$Bạn đang làm công việc gì?$Tôi muốn làm bạn với bạn!" Cmd="s$s$p" Param="343$3$PenguinFriendChoosePanel" />
+		<Talk ID="343" NpcID="10240" Face="正常" Msg="Tôi học chuyên ngành toán~nên tôi chỉ thích kết bạn với những người thông minh!" Option="Không thể nói gì cả. . ." Cmd="act" Param="npcSwapPrize" AddTaskOption="1" Data="7" />
 		
-		<Talk ID="344" NpcID="10241" Face="正常" Msg="给我5Đậu Vàng，我就告诉你浮冰岛海湾的秘密，想知道这个天大的秘密嘛？" Option="我才不会给你呢！$Jesse，你还是这么财迷！" Cmd="none$s" Param="12$345" />
-		<Talk ID="345" NpcID="10241" Face="正常" Msg="有钱走遍天下，无钱寸步难行！" Option="真是没救了！" Cmd="act" Param="npcSwapPrize" AddTaskOption="1" Data="8" />
-		<Talk ID="346" NpcID="10241" Face="正常" Msg="给我5Đậu Vàng，我就告诉你浮冰岛海湾的秘密，想知道这个天大的秘密嘛？" Option="我才不会给你呢！" Cmd="none" Param="12" />
+		<Talk ID="344" NpcID="10241" Face="正常" Msg="Hãy cho tôi 5 Đậu Vàng, tôi sẽ kể cho bạn nghe bí mật của vịnh nổi ở Iceland. Bạn có muốn biết bí mật lớn này không?" Option="Tôi sẽ không đưa nó cho bạn!$Jesse, bạn vẫn là một kẻ nghiện tiền!" Cmd="none$s" Param="12$345" />
+		<Talk ID="345" NpcID="10241" Face="正常" Msg="Có tiền thì có thể đi du lịch khắp thế giới, nhưng không có tiền thì không thể di chuyển dù chỉ một inch!" Option="Thật sự là vô vọng!" Cmd="act" Param="npcSwapPrize" AddTaskOption="1" Data="8" />
+		<Talk ID="346" NpcID="10241" Face="正常" Msg="Hãy cho tôi 5 Đậu Vàng, tôi sẽ kể cho bạn nghe bí mật của vịnh nổi ở Iceland. Bạn có muốn biết bí mật lớn này không?" Option="Tôi sẽ không đưa nó cho bạn!" Cmd="none" Param="12" />
 	</Talks>
 </Map>

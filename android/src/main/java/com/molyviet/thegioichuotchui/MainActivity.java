@@ -51,7 +51,7 @@ public class MainActivity extends Activity {
         settings.setDisplayZoomControls(false);
 
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
-            settings.setMixedContentMode(WebSettings.MIXED_CONTENT_ALWAYS_ALLOW);
+            settings.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
         }
 
         webView.setWebViewClient(new WebViewClient() {
@@ -81,7 +81,8 @@ public class MainActivity extends Activity {
 
             @Override
             public void onReceivedSslError(WebView view, SslErrorHandler handler, SslError error) {
-                handler.proceed();
+                handler.cancel();
+                super.onReceivedSslError(view, handler, error);
             }
         });
         webView.setWebChromeClient(new WebChromeClient());

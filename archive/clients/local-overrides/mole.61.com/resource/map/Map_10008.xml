@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
 		
@@ -12,21 +12,21 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="500" NpcID="10311" Face="正常" Msg="神秘的黑衣人把我变成了满头白发的老摩尔，谁来帮我恢复青春。" Option="喂他喝药$Không có việc gì đâu" Cmd="act$none" Param="takeTheMedicine$null" />
-		<Talk ID="501" NpcID="10310" Face="正常" Msg="谢谢你好心的Cư dân Moly。" Option="是谁把你变成这样的？" Cmd="act" Param="backToYouthOver" />
-		<Talk ID="502" NpcID="10310" Face="正常" Msg="我隐约看到她好像有一头长发" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
-		<Talk ID="503" NpcID="10310" Face="正常" Msg="她身上有阵迷人的香气" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
-		<Talk ID="504" NpcID="10310" Face="正常" Msg="听说吸取摩尔的青春可以让他们永葆青春" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
-		<Talk ID="505" NpcID="10310" Face="正常" Msg="神秘黑衣人，好可怕，我不知道，不要问我了,55555" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
-		<Talk ID="506" NpcID="10310" Face="正常" Msg="如果她再出现，我一定会认出她。" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
-		<Talk ID="100" NpcID="10188" Face="正常" Msg="你好Cư dân Moly。" Option="Nhận đồng phục đội$火神杯活动$暗夜游侠队加油" Cmd="act$p$null" Param="getItem$RidingDragonMainPanel$null" AddTaskOption="1" />
+		<Talk ID="500" NpcID="10311" Face="正常" Msg="Người đàn ông bí ẩn mặc đồ đen đã biến tôi thành một ông già Moly với mái tóc trắng. Ai có thể giúp tôi lấy lại tuổi thanh xuân?" Option="Cho nó uống thuốc$Không có việc gì đâu" Cmd="act$none" Param="takeTheMedicine$null" />
+		<Talk ID="501" NpcID="10310" Face="正常" Msg="Cảm ơn lòng tốt của bạn Cư dân Moly." Option="Ai đã biến bạn thành thế này?" Cmd="act" Param="backToYouthOver" />
+		<Talk ID="502" NpcID="10310" Face="正常" Msg="Tôi mơ hồ thấy cô ấy có vẻ để tóc dài" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
+		<Talk ID="503" NpcID="10310" Face="正常" Msg="Cô ấy có mùi thơm quyến rũ" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
+		<Talk ID="504" NpcID="10310" Face="正常" Msg="Tôi nghe nói rằng việc hấp thụ tuổi trẻ của Moly có thể khiến họ trẻ mãi." Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
+		<Talk ID="505" NpcID="10310" Face="正常" Msg="Người đàn ông áo đen bí ẩn đáng sợ quá tôi không biết đừng hỏi tôi 55555" Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
+		<Talk ID="506" NpcID="10310" Face="正常" Msg="Nếu cô ấy xuất hiện lần nữa, tôi chắc chắn sẽ nhận ra cô ấy." Option="Ồ, tôi hiểu rồi." Cmd="act" Param="backToYouthReward" />
+		<Talk ID="100" NpcID="10188" Face="正常" Msg="Xin chào Cư dân Moly." Option="Nhận đồng phục đội$Sự kiện Cúp Vulcan$Cố lên, Biệt Đội Đêm!" Cmd="act$p$null" Param="getItem$RidingDragonMainPanel$null" AddTaskOption="1" />
 		
-		<Talk ID="1" NpcID="10148" Face="正常" Msg="谢谢你，{$username}，又找到了一颗黑暗种子，送你一些礼物以表谢意！我们一定要阻止零的阴谋！" Option="Đúng vậy! Tuyệt đối không để hắn đạt được mục đích!" Cmd="act" Param="getItemTwo" AddTaskOption="1" />
-		<Talk ID="2" NpcID="10014" Face="正常" Msg="海的歌声也抚平不了我的忧伤，寂寞的心事填满我的心房……" Option="了解美人鱼的故事$制造心形五彩珍珠项链$Không có việc gì đâu" Cmd="none" Param="1" AddTaskOption="1" />
+		<Talk ID="1" NpcID="10148" Face="正常" Msg="cảm ơn bạn,{$username}, Tôi đã tìm thấy một hạt giống bóng tối khác, và tôi sẽ tặng bạn một số quà để bày tỏ lòng biết ơn của mình! Chúng ta phải ngăn chặn âm mưu của Zero!" Option="Đúng vậy! Tuyệt đối không để hắn đạt được mục đích!" Cmd="act" Param="getItemTwo" AddTaskOption="1" />
+		<Talk ID="2" NpcID="10014" Face="正常" Msg="Tiếng hát của biển không thể chữa lành nỗi buồn của tôi, và những suy nghĩ cô đơn tràn ngập trái tim tôi..." Option="Tìm hiểu câu chuyện nàng tiên cá$Làm dây chuyền ngọc trai nhiều màu hình trái tim$Không có việc gì đâu" Cmd="none" Param="1" AddTaskOption="1" />
 		
-		<Talk ID="3" NpcID="10013" Face="正常" Msg="快来看看Cô Hoa的压箱宝呀！压箱宝里有宝贝哟！不看不知道，一看吓一跳呀！走过路过千万别错过！" Option="我要买卖东西$Lần sau lại đến nhé！" Cmd="act$none" Param="openAgicalGoods$1" AddTaskOption="1" />
+		<Talk ID="3" NpcID="10013" Face="正常" Msg="Hãy đến và chiêm ngưỡng kho báu đặc biệt của Cô Hoa! Có một kho báu trong hộp kho báu! Không xem thì không biết nhưng khi nhìn thấy bạn sẽ bị sốc đấy! Đừng bỏ lỡ nếu bạn đi ngang qua!" Option="Tôi muốn mua hoặc bán thứ gì đó$Lần sau lại đến nhé！" Cmd="act$none" Param="openAgicalGoods$1" AddTaskOption="1" />
 		
-		<Talk ID="422" NpcID="10249" Face="开心" Msg="这~可不是我干的哦~~~~" Option="Ừm, tôi tin bạn rồi!" Cmd="act" Param="dandanAct" AddTaskOption="1" />
-		<Talk ID="423" NpcID="10249" Face="开心" Msg="这~可不是我干的哦~~~~" Option="Giả vờ dễ thương cũng vô ích thôi! Lần này bị bắt quả tang rồi nhé!" Cmd="act" Param="dandanAct" AddTaskOption="1" />
+		<Talk ID="422" NpcID="10249" Face="开心" Msg="Đây không phải là điều tôi đã làm~~~~" Option="Ừm, tôi tin bạn rồi!" Cmd="act" Param="dandanAct" AddTaskOption="1" />
+		<Talk ID="423" NpcID="10249" Face="开心" Msg="Đây không phải là điều tôi đã làm~~~~" Option="Giả vờ dễ thương cũng vô ích thôi! Lần này bị bắt quả tang rồi nhé!" Cmd="act" Param="dandanAct" AddTaskOption="1" />
 	</Talks>
 </Map>

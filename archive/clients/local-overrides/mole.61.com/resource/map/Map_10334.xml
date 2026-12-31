@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Map>
 	<NpcList>
-		<Npc ID="10202" Layer="depthLevel" Name="零零" Ex="412" Ey="412" Cmd="s" Param="1" />
+		<Npc ID="10202" Layer="depthLevel" Name="không không" Ex="412" Ey="412" Cmd="s" Param="1" />
 		
 		<Npc ID="10206" Layer="depthLevel" Name="Công chúa Momo" Ex="561" Ey="402" Cmd="s" Param="100" />
 		<Npc ID="10207" Layer="depthLevel" Name="Yali" Ex="508" Ey="425" Cmd="s" Param="101" />
@@ -14,18 +14,18 @@
 	</Triggers>
 	
 	<Talks>
-		<Talk ID="1" NpcID="10202" Face="正常" Msg="嗨,Cư dân Moly，马戏团表演正式开始咯，精彩不容错过~" Option="Không có việc gì đâu!" Cmd="act$p$none" Param="2" AddTaskOption="1" />
+		<Talk ID="1" NpcID="10202" Face="正常" Msg="Chào Cư dân Moly, buổi biểu diễn xiếc đã chính thức bắt đầu, hấp dẫn và không thể bỏ lỡ~" Option="Không có việc gì đâu!" Cmd="act$p$none" Param="2" AddTaskOption="1" />
 		
-		<Talk ID="100" NpcID="10206" Face="开心" Msg="我们是充满勇气的激流队，我们的口号是“浩浩荡荡，勇夺第一！”我们不畏惧任何对手，超越自己是比赛的目标！先来决定主场吧~" Option="Tham gia Cúp Hỏa Thần" Cmd="act" Param="sport1" />
-		<Talk ID="8888" NpcID="10206" Face="开心" Msg="你已经是我们水元素队的队员咯！" Option="Tôi muốn nộp huân chương$Nhận băng tay$Nhận đồng phục đội" Cmd="act$act$act" Param="sport2$sport3$sport4" />
+		<Talk ID="100" NpcID="10206" Face="开心" Msg="Chúng tôi là một đội torrent đầy can đảm. Khẩu hiệu của chúng tôi là &quot;Mạnh mẽ và hùng mạnh, giành vị trí đầu tiên!&quot; Chúng tôi không sợ bất kỳ đối thủ nào, và vượt qua chính mình là mục tiêu của trò chơi! Hãy quyết định sân nhà trước nhé~" Option="Tham gia Cúp Hỏa Thần" Cmd="act" Param="sport1" />
+		<Talk ID="8888" NpcID="10206" Face="开心" Msg="Bạn đã là thành viên của nhóm yếu tố nước của chúng tôi!" Option="Tôi muốn nộp huân chương$Nhận băng tay$Nhận đồng phục đội" Cmd="act$act$act" Param="sport2$sport3$sport4" />
 		
-		<Talk ID="101" NpcID="10207" Face="正常" Msg="我们是代表热情的火焰队，我们的口号是“激情似火，冠军归我！”我们的主场一定会是最热火朝天的一个~火元素的各位，都来给火焰队加油哦！ " Option="Tham gia Cúp Hỏa Thần" Cmd="act" Param="sport1" />
-		<Talk ID="8889" NpcID="10207" Face="正常" Msg="你已经是我们火元素队的队员咯！" Option="Tôi muốn nộp huân chương$Nhận băng tay$Nhận đồng phục đội" Cmd="act$act$act" Param="sport2$sport3$sport4" />
+		<Talk ID="101" NpcID="10207" Face="正常" Msg="Chúng tôi là đội Flames đại diện cho niềm đam mê. Khẩu hiệu của chúng tôi là &quot;Đam mê như lửa, chức vô địch thuộc về tôi!&quot; Sân nhà của chúng ta chắc chắn sẽ là sân nóng nhất. Mọi người thuộc yếu tố lửa hãy đến cổ vũ cho đội Ngọn lửa nhé!" Option="Tham gia Cúp Hỏa Thần" Cmd="act" Param="sport1" />
+		<Talk ID="8889" NpcID="10207" Face="正常" Msg="Bạn đã là thành viên của nhóm yếu tố lửa của chúng tôi!" Option="Tôi muốn nộp huân chương$Nhận băng tay$Nhận đồng phục đội" Cmd="act$act$act" Param="sport2$sport3$sport4" />
 		
-		<Talk ID="102" NpcID="10208" Face="正常" Msg="我们是风驰电掣的疾风队，我们的口号是“八面威风，必胜无疑！”这场比赛的起跑线就在主场，我们疾风队可不能输在起跑线上呀！ " Option="Tham gia Cúp Hỏa Thần" Cmd="act" Param="sport1" />
-		<Talk ID="8890" NpcID="10208" Face="正常" Msg="你已经是我们风元素队的队员咯！" Option="Tôi muốn nộp huân chương$Nhận băng tay$Nhận đồng phục đội" Cmd="act$act$act" Param="sport2$sport3$sport4" />
+		<Talk ID="102" NpcID="10208" Face="正常" Msg="Chúng tôi là nhóm Windrush có tốc độ phát triển nhanh và khẩu hiệu của chúng tôi là &quot;Mạnh mẽ từ mọi phía, chắc chắn sẽ thắng!&quot; Vạch xuất phát của trận đấu này là trên sân nhà và chúng tôi, đội Windrush, không thể thua ngay tại vạch xuất phát!" Option="Tham gia Cúp Hỏa Thần" Cmd="act" Param="sport1" />
+		<Talk ID="8890" NpcID="10208" Face="正常" Msg="Bạn đã là thành viên của nhóm yếu tố gió của chúng tôi!" Option="Tôi muốn nộp huân chương$Nhận băng tay$Nhận đồng phục đội" Cmd="act$act$act" Param="sport2$sport3$sport4" />
 		
-		<Talk ID="103" NpcID="10209" Face="正常" Msg="我们是永不言弃的大地队，我们的口号是“希望之队，冠军之队！”低调不代表弱小，选择主场只是一个开始，我们要证明自己的功底！" Option="Tham gia Cúp Hỏa Thần" Cmd="act" Param="sport1" />
-		<Talk ID="8891" NpcID="10209" Face="正常" Msg="你已经是我们土元素队的队员咯！" Option="Tôi muốn nộp huân chương$Nhận băng tay$Nhận đồng phục đội" Cmd="act$act$act" Param="sport2$sport3$sport4" />
+		<Talk ID="103" NpcID="10209" Face="正常" Msg="Chúng tôi là Đội Trái đất không bao giờ bỏ cuộc. Khẩu hiệu của chúng tôi là &quot;Đội hy vọng, Đội vô địch!&quot; Sống khiêm tốn không có nghĩa là yếu đuối. Việc chọn sân nhà chỉ là bước khởi đầu. Chúng ta phải chứng minh kỹ năng của mình!" Option="Tham gia Cúp Hỏa Thần" Cmd="act" Param="sport1" />
+		<Talk ID="8891" NpcID="10209" Face="正常" Msg="Bạn đã là thành viên của nhóm nguyên tố đất của chúng tôi!" Option="Tôi muốn nộp huân chương$Nhận băng tay$Nhận đồng phục đội" Cmd="act$act$act" Param="sport2$sport3$sport4" />
 	</Talks>
 </Map>
