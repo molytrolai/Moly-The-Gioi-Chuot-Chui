@@ -1,16 +1,16 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Map>
-	<NpcList>
-		
-	</NpcList>
-	
-	<Triggers>
-	</Triggers>
-	
-	<Talks>
-		
-		<Talk ID="2" NpcID="10097" Face="正常" Msg="Những người trẻ tuổi di chuyển nhanh chóng. Lần tới nếu có việc gì, nhất định tôi sẽ nhờ bạn giúp đỡ, hahaha! Tôi sẽ đến ngay khi tôi đi!" Option="感觉是把我们当壮丁啊~囧rz" Cmd="act" Param="transTaskOver" AddTaskOption="1" />
-		
-		
-	</Talks>
+<?xml version="1.0" encoding="UTF-8"?>
+<Map>
+	<NpcList>
+		
+	</NpcList>
+	
+	<Triggers>
+	</Triggers>
+	
+	<Talks>
+		
+		<Talk ID="2" NpcID="10097" Face="正常" Msg="Những người trẻ tuổi di chuyển nhanh chóng. Lần tới nếu có việc gì, nhất định tôi sẽ nhờ bạn giúp đỡ, hahaha! Tôi sẽ đến ngay khi tôi đi!" Option="Cảm giác như họ bắt tụi mình đi làm phu dịch vậy~ T_T" Cmd="act" Param="transTaskOver" AddTaskOption="1" />
+		
+		
+	</Talks>
 </Map>

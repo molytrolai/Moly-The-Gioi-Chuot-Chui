@@ -1,24 +1,24 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Map>
-	<NpcList>
-		<Npc ID="10097" Layer="depthLevel" Name="Chiến binh rồng" Ex="696" Ey="346" Cmd="s" Param="431" Data="4" />
-	</NpcList>
-	
-	<Triggers>
-		<Trigger ResName="getOff" Layer="controlLevel" Ex="684" Ey="325" Cmd="act" Param="getOff" Tips="Xuống xe" /> 
-	</Triggers>
-	
-	<Talks>
-		<Talk ID="1" NpcID="10097" Face="正常" Msg="Những người bạn mũi đỏ, nhờ có các bạn mà hệ thống thoát nước của &quot;Ryuou Maru&quot; cuối cùng đã được thông thoáng!" Option="Sửa chữa đường ống nước là một miếng bánh!" Cmd="s" Param="2" AddTaskOption="1" />
-		<Talk ID="2" NpcID="10097" Face="正常" Msg="Ừm (X." Option="Muốn tôi giúp không? Tôi đã sửa chữa một con tàu vũ trụ!" Cmd="s" Param="3" AddTaskOption="1" />
-		<Talk ID="3" NpcID="10097" Face="正常" Msg="Con ơi, mẹ có thể tự mình sửa được! Các bạn trẻ không cần phải nhàn rỗi. Tôi đang thiếu rất nhiều phụ tùng xe máy. Bạn có thể tìm cách lấy một ít cho tôi!" Option="Phụ tùng xe máy? Bộ Giao thông vận tải sẽ có thể có được nó!" Cmd="act" Param="goGame4" AddTaskOption="1" />
-		
-		<Talk ID="4" NpcID="10097" Face="正常" Msg="为了迎接7月28日的夏日盛典，本车现免费接送游客。" Option="Chọn trang web" Cmd="act" Param="Ride" AddTaskOption="1" />
-		
-		<Talk ID="11" NpcID="10097" Face="正常" Cmd="none" Param="1" AddTaskOption="1" Option="" Msg="" />
-		
-		<Talk ID="431" NpcID="10097" Face="正常" Msg="为了迎接7月28日的夏日盛典，本车现免费接送游客。" Option="Chọn trang web" Cmd="act" Param="Ride" AddTaskOption="1" />
-		<Talk ID="432" NpcID="10097" Face="正常" Msg="为了迎接7月28日的夏日盛典，本车现免费接送游客。" Option="Chiến binh rồng, cảm ơn vì đã làm việc chăm chỉ!$Chọn trang web" Cmd="s$act" Param="433$Ride" AddTaskOption="1" />
-		<Talk ID="433" NpcID="10097" Face="正常" Msg="Haha, không khó đâu Cư dân Moly, nếu bạn muốn đến thiên đường dưới nước hãy nói với tôi bất cứ lúc nào, tôi nhất định sẽ đưa bạn đến đích an toàn!" Option="Được rồi, cảm ơn Chiến binh rồng!" Cmd="act" Param="npcSwapPrize" AddTaskOption="1" Data="4" />
-	</Talks>
+<?xml version="1.0" encoding="UTF-8"?>
+<Map>
+	<NpcList>
+		<Npc ID="10097" Layer="depthLevel" Name="Chiến binh rồng" Ex="696" Ey="346" Cmd="s" Param="431" Data="4" />
+	</NpcList>
+	
+	<Triggers>
+		<Trigger ResName="getOff" Layer="controlLevel" Ex="684" Ey="325" Cmd="act" Param="getOff" Tips="Xuống xe" /> 
+	</Triggers>
+	
+	<Talks>
+		<Talk ID="1" NpcID="10097" Face="正常" Msg="Những người bạn mũi đỏ, nhờ có các bạn mà hệ thống thoát nước của &quot;Ryuou Maru&quot; cuối cùng đã được thông thoáng!" Option="Sửa chữa đường ống nước là một miếng bánh!" Cmd="s" Param="2" AddTaskOption="1" />
+		<Talk ID="2" NpcID="10097" Face="正常" Msg="Ừm (X." Option="Muốn tôi giúp không? Tôi đã sửa chữa một con tàu vũ trụ!" Cmd="s" Param="3" AddTaskOption="1" />
+		<Talk ID="3" NpcID="10097" Face="正常" Msg="Con ơi, mẹ có thể tự mình sửa được! Các bạn trẻ không cần phải nhàn rỗi. Tôi đang thiếu rất nhiều phụ tùng xe máy. Bạn có thể tìm cách lấy một ít cho tôi!" Option="Phụ tùng xe máy? Bộ Giao thông vận tải sẽ có thể có được nó!" Cmd="act" Param="goGame4" AddTaskOption="1" />
+		
+		<Talk ID="4" NpcID="10097" Face="正常" Msg="Chào mừng Đại lễ Mùa Hè 28/7, chuyến xe này đưa đón du khách hoàn toàn miễn phí!" Option="Chọn trang web" Cmd="act" Param="Ride" AddTaskOption="1" />
+		
+		<Talk ID="11" NpcID="10097" Face="正常" Cmd="none" Param="1" AddTaskOption="1" Option="" Msg="" />
+		
+		<Talk ID="431" NpcID="10097" Face="正常" Msg="Chào mừng Đại lễ Mùa Hè 28/7, chuyến xe này đưa đón du khách hoàn toàn miễn phí!" Option="Chọn trang web" Cmd="act" Param="Ride" AddTaskOption="1" />
+		<Talk ID="432" NpcID="10097" Face="正常" Msg="Chào mừng Đại lễ Mùa Hè 28/7, chuyến xe này đưa đón du khách hoàn toàn miễn phí!" Option="Chiến binh rồng, cảm ơn vì đã làm việc chăm chỉ!$Chọn trang web" Cmd="s$act" Param="433$Ride" AddTaskOption="1" />
+		<Talk ID="433" NpcID="10097" Face="正常" Msg="Haha, không khó đâu Cư dân Moly, nếu bạn muốn đến thiên đường dưới nước hãy nói với tôi bất cứ lúc nào, tôi nhất định sẽ đưa bạn đến đích an toàn!" Option="Được rồi, cảm ơn Chiến binh rồng!" Cmd="act" Param="npcSwapPrize" AddTaskOption="1" Data="4" />
+	</Talks>
 </Map>
